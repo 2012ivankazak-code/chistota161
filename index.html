@@ -63,10 +63,14 @@
     </script>
 
     <style>
-        body {
+        html, body {
             background-color: #F6F2EA;
             color: #3A2618;
             overflow-x: hidden;
+            max-width: 100%;
+        }
+        img {
+            max-width: 100%;
         }
 
         /* Кастомный ползунок площади */
@@ -154,7 +158,7 @@
                     </div>
                     <div class="leading-none">
                         <span class="block text-[10px] uppercase tracking-[0.2em] text-brand-taupe font-semibold mb-0.5">клининговая компания</span>
-                        <span class="font-serif italic font-bold text-2xl text-brand-choco tracking-tight">«Чистота.161»</span>
+                        <span class="font-serif italic font-bold text-xl sm:text-2xl text-brand-choco tracking-tight">«Чистота.161»</span>
                     </div>
                 </a>
 
@@ -169,28 +173,28 @@
                 </nav>
 
                 <!-- Правая панель: Телефон + плашки WA / TG / MAX + Заказать звонок -->
-                <div class="hidden md:flex items-center gap-2.5">
-                    <a href="tel:+79281972388" class="text-sm font-bold text-brand-choco hover:text-brand-sage transition-colors whitespace-nowrap mr-1">
+                <div class="hidden md:flex items-center gap-2 lg:gap-2.5">
+                    <a href="tel:+79281972388" class="text-xs lg:text-sm font-bold text-brand-choco hover:text-brand-sage transition-colors whitespace-nowrap mr-0.5 lg:mr-1">
                         +7 (928) 197-23-88
                     </a>
 
                     <!-- WhatsApp -->
-                    <a href="https://wa.me/79281972388?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%98%D0%BD%D1%82%D0%B5%D1%80%D0%B5%D1%81%D1%83%D0%B5%D1%82%20%D1%83%D0%B1%D0%BE%D1%80%D0%BA%D0%B0%20%D0%B2%20%D0%A7%D0%B8%D1%81%D1%82%D0%BE%D1%82%D0%B0.161" target="_blank" rel="noopener noreferrer" title="Написать в WhatsApp (+7 928 197-23-88)" class="px-2.5 py-2 rounded-xl bg-brand-sagePastel/80 hover:bg-brand-sage hover:text-white text-brand-choco text-xs font-bold transition-colors">
+                    <a href="https://wa.me/79281972388?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%98%D0%BD%D1%82%D0%B5%D1%80%D0%B5%D1%81%D1%83%D0%B5%D1%82%20%D1%83%D0%B1%D0%BE%D1%80%D0%BA%D0%B0%20%D0%B2%20%D0%A7%D0%B8%D1%81%D1%82%D0%BE%D1%82%D0%B0.161" target="_blank" rel="noopener noreferrer" title="Написать в WhatsApp (+7 928 197-23-88)" class="hidden lg:inline-flex px-2.5 py-2 rounded-xl bg-brand-sagePastel/80 hover:bg-brand-sage hover:text-white text-brand-choco text-xs font-bold transition-colors">
                         WhatsApp
                     </a>
 
                     <!-- Telegram -->
-                    <a href="https://t.me/+79281972388" target="_blank" rel="noopener noreferrer" title="Написать в Telegram (+7 928 197-23-88)" class="px-2.5 py-2 rounded-xl bg-brand-beige hover:bg-brand-choco hover:text-white text-brand-choco text-xs font-bold transition-colors">
+                    <a href="https://t.me/+79281972388" target="_blank" rel="noopener noreferrer" title="Написать в Telegram (+7 928 197-23-88)" class="hidden lg:inline-flex px-2.5 py-2 rounded-xl bg-brand-beige hover:bg-brand-choco hover:text-white text-brand-choco text-xs font-bold transition-colors">
                         Telegram
                     </a>
 
                     <!-- MAX -->
-                    <button type="button" onclick="openMaxModal()" title="Связаться в мессенджере MAX (+7 928 197-23-88)" class="px-2.5 py-2 rounded-xl bg-brand-choco hover:bg-brand-sage text-white text-xs font-bold transition-colors">
+                    <button type="button" onclick="openMaxModal()" title="Связаться в мессенджере MAX (+7 928 197-23-88)" class="hidden lg:inline-flex px-2.5 py-2 rounded-xl bg-brand-choco hover:bg-brand-sage text-white text-xs font-bold transition-colors">
                         MAX
                     </button>
 
                     <!-- Заказать звонок -->
-                    <button type="button" onclick="openLeadModal('Заказать обратный звонок', 'Оставьте телефон — менеджер «Чистота.161» перезвонит за 5 минут.')" class="px-4 py-2.5 rounded-xl bg-brand-sage hover:bg-brand-sageDark text-white text-xs font-semibold shadow-sm transition-all whitespace-nowrap">
+                    <button type="button" onclick="openLeadModal('Заказать обратный звонок', 'Оставьте телефон — менеджер «Чистота.161» перезвонит за 5 минут.')" class="px-3.5 lg:px-4 py-2.5 rounded-xl bg-brand-sage hover:bg-brand-sageDark text-white text-xs font-semibold shadow-sm transition-all whitespace-nowrap">
                         Заказать звонок
                     </button>
                 </div>
@@ -334,7 +338,7 @@
                             <!-- Два портрета команды с мгновенным SVG-рендером и привязкой к оригинальным файлам -->
                             <div class="grid grid-cols-2 gap-3 mb-4">
                                 <div onclick="openPhotoById('tech')" class="group cursor-pointer rounded-2xl overflow-hidden border border-brand-border bg-brand-beige flex flex-col">
-                                    <div class="photo-stage h-56 sm:h-64">
+                                    <div class="photo-stage h-44 sm:h-56 lg:h-64">
                                         <img id="hero-img-tech" data-photo-key="tech" alt="Ведущий технолог Чистота.161">
                                     </div>
                                     <div class="p-2.5 bg-white border-t border-brand-border text-center">
@@ -343,7 +347,7 @@
                                     </div>
                                 </div>
                                 <div onclick="openPhotoById('manager')" class="group cursor-pointer rounded-2xl overflow-hidden border border-brand-border bg-brand-beige flex flex-col">
-                                    <div class="photo-stage h-56 sm:h-64">
+                                    <div class="photo-stage h-44 sm:h-56 lg:h-64">
                                         <img id="hero-img-manager" data-photo-key="manager" alt="Руководитель сервиса Чистота.161">
                                     </div>
                                     <div class="p-2.5 bg-white border-t border-brand-border text-center">
@@ -857,6 +861,7 @@
                                 <button type="submit" class="w-full py-4 rounded-xl bg-brand-sage hover:bg-brand-sageDark text-white font-semibold text-sm shadow-md transition-all">
                                     Получить КП и образец договора
                                 </button>
+<p class="text-[11px] text-brand-taupe text-center leading-snug pt-1">Нажимая кнопку, вы соглашаетесь с <button type="button" onclick="openPrivacyModal()" class="underline hover:text-brand-choco font-medium">Политикой конфиденциальности</button>.</p>
                             </form>
                         </div>
                     </div>
@@ -1006,7 +1011,7 @@
                     </div>
 
                     <!-- Правая панель: Итоговая смета и отправка -->
-                    <div class="lg:col-span-5 rounded-3xl bg-brand-beige border border-brand-border p-6 sm:p-8 shadow-elevated sticky top-24">
+                    <div class="lg:col-span-5 rounded-3xl bg-brand-beige border border-brand-border p-5 sm:p-8 shadow-elevated lg:sticky lg:top-24">
                         <div class="flex items-center justify-between pb-4 mb-5 border-b border-brand-border">
                             <span class="text-xs font-bold uppercase tracking-wider text-brand-taupe">Предварительный расчет</span>
                             <span class="px-3 py-1 rounded-full bg-brand-sage text-white text-xs font-semibold">Фикс цена на старте</span>
@@ -1042,7 +1047,7 @@
                         <!-- Выбор способа связи -->
                         <div class="mb-4">
                             <span class="block text-xs font-bold uppercase tracking-wider text-brand-taupe mb-2">Способ связи (+7 928 197-23-88):</span>
-                            <div class="grid grid-cols-4 gap-1.5">
+                            <div class="grid grid-cols-2 sm:grid-cols-4 gap-2 sm:gap-1.5">
                                 <button type="button" onclick="setContactMethod('WhatsApp')" id="comm-WhatsApp" class="comm-btn py-2 px-1.5 rounded-xl text-xs font-semibold border bg-brand-choco text-white border-brand-choco transition-colors">
                                     WhatsApp
                                 </button>
@@ -1063,6 +1068,7 @@
                             <button type="submit" class="w-full py-4 rounded-xl bg-brand-sage hover:bg-brand-sageDark text-white font-semibold text-sm shadow-md transition-all">
                                 Зафиксировать цену и отправить расчет
                             </button>
+<p class="text-[11px] text-brand-taupe text-center leading-snug pt-1">Нажимая кнопку, вы соглашаетесь с <button type="button" onclick="openPrivacyModal()" class="underline hover:text-brand-choco font-medium">Политикой конфиденциальности</button>.</p>
                         </form>
                     </div>
 
@@ -1112,7 +1118,7 @@
                     
                     <!-- Ведущий технолог -->
                     <div class="rounded-3xl bg-white border border-brand-border p-6 sm:p-8 shadow-soft flex flex-col sm:flex-row gap-6 items-center sm:items-start">
-                        <div onclick="openPhotoById('tech')" class="group cursor-pointer w-44 sm:w-48 rounded-2xl overflow-hidden bg-brand-beige border border-brand-border shrink-0 flex flex-col">
+                        <div onclick="openPhotoById('tech')" class="group cursor-pointer w-full max-w-[220px] sm:w-48 rounded-2xl overflow-hidden bg-brand-beige border border-brand-border shrink-0 flex flex-col">
                             <div class="photo-stage h-56 sm:h-60">
                                 <img id="team-img-tech" data-photo-key="tech" alt="Ведущий технолог Чистота.161">
                             </div>
@@ -1140,7 +1146,7 @@
 
                     <!-- Руководитель сервиса -->
                     <div class="rounded-3xl bg-white border border-brand-border p-6 sm:p-8 shadow-soft flex flex-col sm:flex-row gap-6 items-center sm:items-start">
-                        <div onclick="openPhotoById('manager')" class="group cursor-pointer w-44 sm:w-48 rounded-2xl overflow-hidden bg-brand-beige border border-brand-border shrink-0 flex flex-col">
+                        <div onclick="openPhotoById('manager')" class="group cursor-pointer w-full max-w-[220px] sm:w-48 rounded-2xl overflow-hidden bg-brand-beige border border-brand-border shrink-0 flex flex-col">
                             <div class="photo-stage h-56 sm:h-60">
                                 <img id="team-img-manager" data-photo-key="manager" alt="Руководитель отдела сервиса Чистота.161">
                             </div>
@@ -1229,6 +1235,7 @@
                                     <button type="submit" class="w-full py-4 rounded-xl bg-brand-sage hover:bg-brand-sageDark text-white font-semibold text-sm shadow-sm transition-colors">
                                         Жду звонка специалиста
                                     </button>
+<p class="text-[11px] text-brand-taupe text-center leading-snug pt-1">Нажимая кнопку, вы соглашаетесь с <button type="button" onclick="openPrivacyModal()" class="underline hover:text-brand-choco font-medium">Политикой конфиденциальности</button>.</p>
                                 </form>
                             </div>
                         </div>
@@ -1236,14 +1243,38 @@
                     </div>
                 </div>
 
-                <!-- Скрываемый справочник для веб-мастера по размещению исходных JPG на хостинге -->
+                <!-- Скрываемый справочник по размещению пронумерованных фото рядом с index.html -->
                 <details class="mt-8 rounded-2xl bg-brand-beige/60 border border-brand-border p-4 text-xs text-brand-taupe">
                     <summary class="cursor-pointer font-semibold text-brand-choco">
-                        Для веб-мастера: привязка исходных файлов фотографий при выгрузке на хостинг (22 файла)
+                        Схема нумерации фотографий (1.jpg – 22.jpg рядом с index.html)
                     </summary>
                     <p class="mt-2 leading-relaxed">
-                        В режиме изолированного предпросмотра используются детализированные векторные превью-карточки, чтобы избежать ошибок 404. При публикации сайта на сервер поместите ваши 22 исходных JPG-файла в папку <code class="px-1.5 py-0.5 rounded bg-white text-brand-choco">images/</code> рядом с <code class="px-1.5 py-0.5 rounded bg-white text-brand-choco">index.html</code> — сайт автоматически подхватит их по атрибуту <code class="px-1.5 py-0.5 rounded bg-white text-brand-choco">data-original-file</code> (или вы можете подставить любое своё фото прямо в окне просмотра кнопкой «Загрузить своё фото с устройства»).
+                        Сайт автоматически подхватывает файлы <code class="px-1.5 py-0.5 rounded bg-white text-brand-choco">1.jpg</code> – <code class="px-1.5 py-0.5 rounded bg-white text-brand-choco">22.jpg</code>, лежащие в одной папке с <code class="px-1.5 py-0.5 rounded bg-white text-brand-choco">index.html</code> (или в подпапке <code class="px-1.5 py-0.5 rounded bg-white text-brand-choco">images/</code>). Если какого-то файла нет, отображается встроенное векторное превью.
                     </p>
+                    <div class="mt-3 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-1.5 font-mono text-[11px] text-brand-choco">
+                        <div><strong>1.jpg</strong> — Ведущий технолог</div>
+                        <div><strong>2.jpg</strong> — Руководитель сервиса</div>
+                        <div><strong>3.jpg</strong> — Гостиная с мраморным полом</div>
+                        <div><strong>4.jpg</strong> — Потолочное освещение</div>
+                        <div><strong>5.jpg</strong> — Душевая кабина и ванна</div>
+                        <div><strong>6.jpg</strong> — Бежево-древесная кухня</div>
+                        <div><strong>7.jpg</strong> — Ванная с керамогранитом</div>
+                        <div><strong>8.jpg</strong> — Комната с 3D-стеной</div>
+                        <div><strong>9.jpg</strong> — Клапан HOPPE (ДО)</div>
+                        <div><strong>10.jpg</strong> — Клапан HOPPE (ПОСЛЕ)</div>
+                        <div><strong>11.jpg</strong> — Современная кухня</div>
+                        <div><strong>12.jpg</strong> — Обеденная зона</div>
+                        <div><strong>13.jpg</strong> — Гостиная с панорамным окном</div>
+                        <div><strong>14.jpg</strong> — Серо-белая кухня</div>
+                        <div><strong>15.jpg</strong> — Морозилка (ДО)</div>
+                        <div><strong>16.jpg</strong> — Морозилка (ПОСЛЕ)</div>
+                        <div><strong>17.jpg</strong> — Полки холодильника (ДО)</div>
+                        <div><strong>18.jpg</strong> — Полки холодильника (ПОСЛЕ)</div>
+                        <div><strong>19.jpg</strong> — Оконный профиль (ДО)</div>
+                        <div><strong>20.jpg</strong> — Оконный профиль (ПОСЛЕ)</div>
+                        <div><strong>21.jpg</strong> — Чёрная мойка (ДО)</div>
+                        <div><strong>22.jpg</strong> — Чёрная мойка (ПОСЛЕ)</div>
+                    </div>
                 </details>
 
             </div>
@@ -1276,16 +1307,19 @@
                 </div>
             </div>
 
-            <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-brand-beige/60">
+            <div class="pt-6 flex flex-col md:flex-row items-center justify-between gap-4 text-xs text-brand-beige/70 text-center md:text-left">
                 <p>© 2018–2026 Клининговая компания «Чистота.161». Убрали +2 700 квартир и объектов.</p>
-                <p>Все клинеры с действующими мед. книжками • Работаем 24/7 по договору и NDA.</p>
+                <div class="flex flex-wrap items-center justify-center gap-4">
+                    <button type="button" onclick="openPrivacyModal()" class="underline hover:text-white transition-colors">Политика конфиденциальности</button>
+                    <button type="button" onclick="openCookieSettingsModal()" class="underline hover:text-white transition-colors">Настройки cookie</button>
+                </div>
             </div>
         </div>
     </footer>
 
     <!-- ==================== МОДАЛЬНЫЙ ЛАЙТБОКС ПРОСМОТРА ФОТО (НАЗАД / ВПЕРЕД / ЗАГРУЗИТЬ ФОТО) ==================== -->
     <div id="lightbox-modal" onclick="closeLightbox()" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-brand-choco/85 backdrop-blur-sm">
-        <div onclick="event.stopPropagation()" class="relative max-w-3xl w-full rounded-3xl bg-brand-cream border border-brand-border overflow-hidden shadow-elevated">
+        <div onclick="event.stopPropagation()" class="relative max-w-3xl w-full max-h-[92vh] overflow-y-auto rounded-3xl bg-brand-cream border border-brand-border shadow-elevated">
             <button type="button" onclick="closeLightbox()" aria-label="Закрыть окно" class="absolute top-4 right-4 z-20 w-10 h-10 rounded-full bg-brand-choco text-white flex items-center justify-center hover:bg-brand-sage transition-colors">
                 <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
@@ -1380,7 +1414,7 @@
 
     <!-- ==================== МОДАЛЬНОЕ ОКНО: ЗАЯВКА / ОБРАТНЫЙ ЗВОНОК ==================== -->
     <div id="lead-modal" onclick="closeLeadModal()" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-brand-choco/60 backdrop-blur-sm">
-        <div onclick="event.stopPropagation()" class="relative w-full max-w-md rounded-3xl bg-brand-cream border border-brand-border p-6 sm:p-8 shadow-elevated">
+        <div onclick="event.stopPropagation()" class="relative w-full max-w-md max-h-[90vh] overflow-y-auto rounded-3xl bg-brand-cream border border-brand-border p-6 sm:p-8 shadow-elevated">
             <button type="button" onclick="closeLeadModal()" aria-label="Закрыть окно" class="absolute top-5 right-5 w-9 h-9 rounded-full bg-white border border-brand-border text-brand-choco flex items-center justify-center hover:bg-brand-beige transition-colors">
                 <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
@@ -1406,6 +1440,7 @@
                 <button type="submit" class="w-full py-4 rounded-xl bg-brand-sage hover:bg-brand-sageDark text-white font-semibold text-sm shadow-md transition-colors">
                     Отправить заявку
                 </button>
+<p class="text-[11px] text-brand-taupe text-center leading-snug pt-1">Нажимая кнопку, вы соглашаетесь с <button type="button" onclick="openPrivacyModal()" class="underline hover:text-brand-choco font-medium">Политикой конфиденциальности</button>.</p>
             </form>
         </div>
     </div>
@@ -1435,6 +1470,113 @@
             <button type="button" onclick="closeCrmToast()" class="w-full py-3.5 rounded-xl bg-brand-choco hover:bg-brand-taupe text-white font-semibold text-sm transition-colors">
                 Понятно, вернуться на сайт
             </button>
+        </div>
+    </div>
+
+
+    <!-- ==================== МОДАЛЬНОЕ ОКНО: ПОЛИТИКА КОНФИДЕНЦИАЛЬНОСТИ (152-ФЗ) ==================== -->
+    <div id="privacy-modal" onclick="closePrivacyModal()" class="fixed inset-0 z-[70] hidden items-center justify-center p-4 bg-brand-choco/75 backdrop-blur-sm">
+        <div onclick="event.stopPropagation()" class="relative w-full max-w-2xl max-h-[88vh] flex flex-col rounded-3xl bg-brand-cream border border-brand-border shadow-elevated overflow-hidden">
+            <div class="flex items-center justify-between gap-4 p-5 sm:p-6 border-b border-brand-border bg-white">
+                <div>
+                    <span class="inline-block px-3 py-0.5 rounded-full bg-brand-sagePastel text-brand-choco text-[11px] font-bold uppercase tracking-wider mb-1">152-ФЗ • Конфиденциальность и NDA</span>
+                    <h3 class="font-serif text-xl sm:text-2xl font-bold text-brand-choco">Политика конфиденциальности</h3>
+                </div>
+                <button type="button" onclick="closePrivacyModal()" aria-label="Закрыть политику конфиденциальности" class="w-9 h-9 rounded-full bg-brand-cream border border-brand-border text-brand-choco flex items-center justify-center hover:bg-brand-beige transition-colors shrink-0">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
+                    </svg>
+                </button>
+            </div>
+
+            <div class="p-5 sm:p-6 overflow-y-auto space-y-4 text-xs sm:text-sm text-brand-taupe leading-relaxed">
+                <p><strong class="text-brand-choco">1. Общие положения.</strong> Настоящая Политика конфиденциальности определяет порядок обработки и защиты персональных данных пользователей сайта клининговой компании «Чистота.161» (г. Ростов-на-Дону) в соответствии с Федеральным законом РФ от 27.07.2006 № 152-ФЗ «О персональных данных».</p>
+
+                <p><strong class="text-brand-choco">2. Какие данные мы обрабатываем.</strong> Мы собираем только те сведения, которые вы добровольно указываете в формах на сайте: имя или наименование компании (ИНН), контактный номер телефона, параметры помещения и комментарии к заказу, а также обезличенные технические данные (файлы cookie, тип устройства и браузера) для корректной работы сайта.</p>
+
+                <p><strong class="text-brand-choco">3. Цели обработки данных.</strong> Персональные данные используются исключительно для расчёта стоимости клининговых услуг, обратной связи, подготовки коммерческого предложения (КП), заключения договора (в том числе соглашения о конфиденциальности NDA) и повышения качества сервиса.</p>
+
+                <p><strong class="text-brand-choco">4. Использование файлов cookie.</strong> Сайт использует необходимые технические cookie (для сохранения вашего выбора согласия и корректного отображения интерфейса) и, при вашем согласии, функциональные/аналитические cookie. Вы можете изменить настройки cookie в любой момент через ссылку «Настройки cookie» в нижней части сайта или в параметрах вашего браузера.</p>
+
+                <p><strong class="text-brand-choco">5. Защита и передача данных.</strong> Компания «Чистота.161» принимает необходимые организационные и технические меры для защиты персональных данных от неправомерного доступа. Данные не передаются третьим лицам, за исключением случаев, предусмотренных законодательством РФ или необходимых для исполнения заявки.</p>
+
+                <p><strong class="text-brand-choco">6. Права пользователя и контакты.</strong> Вы вправе запросить уточнение, блокирование или удаление ваших персональных данных, а также отозвать согласие на их обработку, связавшись с нами по телефонам <a href="tel:+79281972388" class="text-brand-choco font-semibold underline">+7 (928) 197-23-88</a> или <a href="tel:+79525745177" class="text-brand-choco font-semibold underline">+7 (952) 574-51-77</a>.</p>
+            </div>
+
+            <div class="p-4 sm:p-5 border-t border-brand-border bg-white flex flex-col sm:flex-row items-stretch sm:items-center justify-end gap-2.5">
+                <button type="button" onclick="closePrivacyModal(); openCookieSettingsModal();" class="px-4 py-2.5 rounded-xl bg-brand-cream hover:bg-brand-beige border border-brand-border text-brand-choco text-xs font-semibold transition-colors">
+                    Настроить cookie
+                </button>
+                <button type="button" onclick="closePrivacyModal()" class="px-5 py-2.5 rounded-xl bg-brand-sage hover:bg-brand-sageDark text-white text-xs sm:text-sm font-semibold transition-colors">
+                    Понятно, закрыть
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== МОДАЛЬНОЕ ОКНО: НАСТРОЙКИ COOKIE ==================== -->
+    <div id="cookie-settings-modal" onclick="closeCookieSettingsModal()" class="fixed inset-0 z-[70] hidden items-center justify-center p-4 bg-brand-choco/75 backdrop-blur-sm">
+        <div onclick="event.stopPropagation()" class="relative w-full max-w-md max-h-[90vh] overflow-y-auto rounded-3xl bg-brand-cream border border-brand-border p-6 sm:p-7 shadow-elevated">
+            <button type="button" onclick="closeCookieSettingsModal()" aria-label="Закрыть настройки cookie" class="absolute top-4 right-4 w-9 h-9 rounded-full bg-white border border-brand-border text-brand-choco flex items-center justify-center hover:bg-brand-beige transition-colors">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
+                </svg>
+            </button>
+
+            <span class="inline-block px-3 py-1 rounded-full bg-brand-sagePastel text-brand-choco text-xs font-bold mb-3">Управление файлами cookie</span>
+            <h3 class="font-serif text-xl sm:text-2xl font-bold text-brand-choco mb-2">Настройки cookie</h3>
+            <p class="text-xs text-brand-taupe mb-5 leading-relaxed">
+                Выберите категории файлов cookie, которые вы разрешаете использовать на сайте «Чистота.161».
+            </p>
+
+            <div class="space-y-3 mb-6">
+                <div class="flex items-start justify-between gap-3 p-3.5 rounded-2xl bg-white border border-brand-border">
+                    <div>
+                        <p class="text-xs sm:text-sm font-bold text-brand-choco">Необходимые cookie</p>
+                        <p class="text-[11px] text-brand-taupe mt-0.5">Обеспечивают работу сайта, форм и сохранение вашего выбора.</p>
+                    </div>
+                    <span class="px-2.5 py-1 rounded-lg bg-brand-sagePastel text-brand-choco text-[11px] font-bold shrink-0">Всегда вкл.</span>
+                </div>
+
+                <label class="flex items-start justify-between gap-3 p-3.5 rounded-2xl bg-white border border-brand-border cursor-pointer">
+                    <div>
+                        <p class="text-xs sm:text-sm font-bold text-brand-choco">Функциональные и аналитические</p>
+                        <p class="text-[11px] text-brand-taupe mt-0.5">Помогают запоминать настройки калькулятора и улучшать удобство сайта.</p>
+                    </div>
+                    <input type="checkbox" id="cookie-analytics-toggle" checked class="w-5 h-5 mt-0.5 accent-brand-sage rounded shrink-0">
+                </label>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+                <button type="button" onclick="saveCustomCookieSettings()" class="py-3 px-4 rounded-xl bg-white hover:bg-brand-beige border border-brand-border text-brand-choco font-semibold text-xs sm:text-sm transition-colors">
+                    Сохранить выбор
+                </button>
+                <button type="button" onclick="acceptCookies('all')" class="py-3 px-4 rounded-xl bg-brand-sage hover:bg-brand-sageDark text-white font-semibold text-xs sm:text-sm transition-colors">
+                    Принять все
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== COOKIE-БАННЕР (АДАПТИВНЫЙ) ==================== -->
+    <div id="cookie-banner" role="dialog" aria-label="Уведомление об использовании файлов cookie" class="fixed bottom-3 left-3 right-3 sm:bottom-5 sm:left-5 sm:right-5 z-[55] hidden">
+        <div class="max-w-5xl mx-auto rounded-2xl sm:rounded-3xl bg-brand-choco/95 backdrop-blur-md text-brand-cream border border-white/15 p-4 sm:p-5 shadow-elevated flex flex-col lg:flex-row lg:items-center justify-between gap-4">
+            <div class="text-xs sm:text-sm leading-relaxed text-brand-beige/95">
+                <span class="font-semibold text-white">Мы используем файлы cookie.</span>
+                Они помогают сайту работать быстрее, сохранять настройки калькулятора и улучшать сервис. Продолжая работу, вы соглашаетесь с
+                <button type="button" onclick="openPrivacyModal()" class="underline text-brand-sagePastel hover:text-white font-medium">Политикой конфиденциальности</button>.
+            </div>
+            <div class="flex flex-wrap sm:flex-nowrap items-center gap-2 shrink-0">
+                <button type="button" onclick="openCookieSettingsModal()" class="flex-1 sm:flex-none px-3.5 py-2.5 rounded-xl bg-white/10 hover:bg-white/20 text-brand-cream text-xs font-semibold transition-colors whitespace-nowrap">
+                    Настроить
+                </button>
+                <button type="button" onclick="acceptCookies('essential')" class="flex-1 sm:flex-none px-3.5 py-2.5 rounded-xl bg-white/15 hover:bg-white/25 text-white text-xs font-semibold transition-colors whitespace-nowrap">
+                    Только необходимые
+                </button>
+                <button type="button" onclick="acceptCookies('all')" class="w-full sm:w-auto px-5 py-2.5 rounded-xl bg-brand-sage hover:bg-brand-sageDark text-white text-xs font-bold shadow-sm transition-colors whitespace-nowrap">
+                    Принять все
+                </button>
+            </div>
         </div>
     </div>
 
@@ -1807,11 +1949,11 @@
             `)
         };
 
-        // 3. Единый каталог 10 кейсов для галереи в начале сайта
+        // 3. Единый каталог 10 кейсов для галереи (номерные файлы 1.jpg – 22.jpg рядом с index.html)
         const CASES_DATA = [
             {
                 id: 'case1',
-                file: 'photo_2026-11-23_18-48-20.jpg',
+                file: '4.jpg',
                 cat: 'room',
                 badge: 'Квартира • После ремонта',
                 title: 'Потолочное освещение и геометрия после уборки',
@@ -1819,7 +1961,7 @@
             },
             {
                 id: 'case2',
-                file: 'photo_2026-11-23_18-48-27.jpg',
+                file: '8.jpg',
                 cat: 'room',
                 badge: 'Комната • Генеральная',
                 title: 'Комната с декоративной 3D-стеной и кондиционером',
@@ -1827,7 +1969,7 @@
             },
             {
                 id: 'case3',
-                file: 'photo_2026-11-23_18-48-34.jpg',
+                file: '7.jpg',
                 cat: 'bath',
                 badge: 'Санузел • Без разводов',
                 title: 'Ванная комната с керамогранитом и зеркалами',
@@ -1835,7 +1977,7 @@
             },
             {
                 id: 'case4',
-                file: 'photo_2026-11-23_18-49-07.jpg',
+                file: '11.jpg',
                 cat: 'kitchen',
                 badge: 'Кухня • Генеральная',
                 title: 'Современная кухня и обеденная зона',
@@ -1843,7 +1985,7 @@
             },
             {
                 id: 'case5',
-                file: 'photo_2026-11-23_18-48-24.jpg',
+                file: '3.jpg',
                 cat: 'room',
                 badge: 'Гостиная • После ремонта',
                 title: 'Просторная гостиная с мраморным полом',
@@ -1851,7 +1993,7 @@
             },
             {
                 id: 'case6',
-                file: 'photo_2026-11-23_18-48-41.jpg',
+                file: '6.jpg',
                 cat: 'kitchen',
                 badge: 'Кухня • После ремонта',
                 title: 'Кухня в бежево-древесных тонах после клининга',
@@ -1859,7 +2001,7 @@
             },
             {
                 id: 'case7',
-                file: 'photo_2026-11-23_18-49-18.jpg',
+                file: '12.jpg',
                 cat: 'detail',
                 badge: 'Детали • Обеденная зона',
                 title: 'Обеденная зона с глянцевым столом и хромированными стульями',
@@ -1867,7 +2009,7 @@
             },
             {
                 id: 'case8',
-                file: 'photo_2026-11-23_18-49-10.jpg',
+                file: '13.jpg',
                 cat: 'room',
                 badge: 'Гостиная • Комплекс',
                 title: 'Гостиная с панорамным окном и мягкой мебелью',
@@ -1875,7 +2017,7 @@
             },
             {
                 id: 'case9',
-                file: 'photo_2026-11-23_18-49-12.jpg',
+                file: '14.jpg',
                 cat: 'kitchen',
                 badge: 'Кухня • Детальная мойка',
                 title: 'Классическая серо-белая кухня после генеральной уборки',
@@ -1883,7 +2025,7 @@
             },
             {
                 id: 'case10',
-                file: 'photo_2026-11-23_18-48-39.jpg',
+                file: '5.jpg',
                 cat: 'bath',
                 badge: 'Ванная • Анти-налёт',
                 title: 'Душевая кабина и ванна с каменной отделкой',
@@ -1897,58 +2039,58 @@
                 tag: 'Кейс 1 • Мытьё холодильника (от 1 000 ₽)',
                 title: 'Морозильная камера холодильника: удаление въевшихся загрязнений и наледи',
                 beforeId: 'ba1_before',
-                beforeFile: 'photo_2026-11-23_19-13-44.jpg',
+                beforeFile: '15.jpg',
                 beforeCaption: 'Состояние морозильной камеры до приезда клинера',
                 afterId: 'ba1_after',
-                afterFile: 'photo_2026-11-23_19-13-49.jpg',
+                afterFile: '16.jpg',
                 afterCaption: 'Белоснежный пластик, решётка и дезинфекция без запаха'
             },
             {
                 tag: 'Кейс 2 • Внутренние полки и контейнеры холодильника',
                 title: 'Очистка ящиков, решёток и стенок холодильной камеры',
                 beforeId: 'ba2_before',
-                beforeFile: 'photo_2026-11-23_19-13-51.jpg',
+                beforeFile: '17.jpg',
                 beforeCaption: 'Следы пролитых продуктов и наледь в контейнере холодильника',
                 afterId: 'ba2_after',
-                afterFile: 'photo_2026-11-23_19-13-54.jpg',
+                afterFile: '18.jpg',
                 afterCaption: 'Все полки, направляющие и прозрачный ящик вымыты насухо'
             },
             {
                 tag: 'Кейс 3 • Детальная мойка оконных рам, фурнитуры и пазов',
                 title: 'Оконный профиль, запорная планка, уплотнитель и москитная сетка',
                 beforeId: 'ba3_before',
-                beforeFile: 'photo_2026-11-23_19-14-04.jpg',
+                beforeFile: '19.jpg',
                 beforeCaption: 'Уличная пыль и грязь в пазах рамы, на уплотнителе и металлической фурнитуре',
                 afterId: 'ba3_after',
-                afterFile: 'photo_2026-11-23_19-14-07.jpg',
+                afterFile: '20.jpg',
                 afterCaption: 'Идеально чистые пазы рамы, уплотнитель, фурнитура и москитная сетка'
             },
             {
                 tag: 'Кейс 4 • Кухонная мойка и нержавеющая фурнитура',
                 title: 'Удаление жирового налёта и потемнений со слива и сетки чёрной мойки',
                 beforeId: 'ba4_before',
-                beforeFile: 'photo_2026-11-23_19-14-40.jpg',
+                beforeFile: '21.jpg',
                 beforeCaption: 'Налёт и загрязнения в отверстиях сита и выпуске кухонной мойки',
                 afterId: 'ba4_after',
-                afterFile: 'photo_2026-11-23_19-14-47.jpg',
+                afterFile: '22.jpg',
                 afterCaption: 'Зеркальная нержавейка без налёта и бережно очищенный чёрный камень'
             },
             {
                 tag: 'Кейс 5 • Удаление водного и мочевого камня (от 1 000 ₽)',
                 title: 'Донный клапан HOPPE и чаша: снятие застарелого известкового налёта и ржавчины',
                 beforeId: 'ba5_before',
-                beforeFile: 'photo_2026-11-23_19-15-19.jpg',
+                beforeFile: '9.jpg',
                 beforeCaption: 'Плотный жёлтый известковый камень вокруг клапана и мутный хром',
                 afterId: 'ba5_after',
-                afterFile: 'photo_2026-11-23_19-15-17.jpg',
+                afterFile: '10.jpg',
                 afterCaption: 'Полное удаление камня без царапин, зеркальный хром HOPPE и белая поверхность'
             }
         ];
 
-        // Полный плоский список всех 22 фото для навигации «Назад / Вперед» в лайтбоксе
+        // Полный плоский список всех 22 фото (пронумерованные файлы 1.jpg – 22.jpg рядом с index.html)
         const ALL_GALLERY_ITEMS = [
-            { key: 'tech', file: 'photo_2026-11-23_19-02-44.jpg', title: 'Ведущий технолог «Чистота.161»', desc: 'Технологический контроль качества, аудит сложных поверхностей и подбор безопасной химии.' },
-            { key: 'manager', file: 'photo_2026-11-23_19-02-50.jpg', title: 'Руководитель отдела сервиса «Чистота.161»', desc: 'Координация бригад 24/7, контроль мед. книжек клинеров и сопровождение B2B/B2C клиентов.' },
+            { key: 'tech', file: '1.jpg', title: 'Ведущий технолог «Чистота.161»', desc: 'Технологический контроль качества, аудит сложных поверхностей и подбор безопасной химии.' },
+            { key: 'manager', file: '2.jpg', title: 'Руководитель отдела сервиса «Чистота.161»', desc: 'Координация бригад 24/7, контроль мед. книжек клинеров и сопровождение B2B/B2C клиентов.' },
             ...CASES_DATA.map(c => ({ key: c.id, file: c.file, title: c.title, desc: c.desc })),
             ...BEFORE_AFTER_DATA.flatMap(p => [
                 { key: p.beforeId, file: p.beforeFile, title: `${p.title} — ДО`, desc: p.beforeCaption },
@@ -1956,15 +2098,41 @@
             ])
         ];
 
+        const PHOTO_FILES = Object.fromEntries(ALL_GALLERY_ITEMS.map(item => [item.key, item.file]));
+        const PHOTO_OVERRIDES = {};
         let currentLightboxIndex = 0;
 
-        // Инициализация изображений: мгновенная подстановка встроенного SVG-кадра без 404 ошибок
+        // Автоматическая подстановка фото 1.jpg – 22.jpg рядом с index.html (с резервом images/ и SVG-превью)
+        function applyPhotoSource(img, key) {
+            if (!img) return;
+            if (PHOTO_OVERRIDES[key]) {
+                img.onerror = null;
+                img.src = PHOTO_OVERRIDES[key];
+                return;
+            }
+            const fileName = PHOTO_FILES[key];
+            if (!fileName) {
+                img.onerror = null;
+                img.src = PHOTO_MAP[key] || '';
+                return;
+            }
+            const candidates = ['./' + fileName, 'images/' + fileName, PHOTO_MAP[key] || ''];
+            let step = 0;
+            img.onerror = function() {
+                step += 1;
+                if (step < candidates.length) {
+                    img.src = candidates[step];
+                } else {
+                    img.onerror = null;
+                }
+            };
+            img.src = candidates[0];
+        }
+
         function initAllImages() {
             document.querySelectorAll('img[data-photo-key]').forEach(img => {
                 const key = img.getAttribute('data-photo-key');
-                if (PHOTO_MAP[key]) {
-                    img.src = PHOTO_MAP[key];
-                }
+                applyPhotoSource(img, key);
             });
         }
 
@@ -1974,8 +2142,8 @@
             if (!grid) return;
             grid.innerHTML = CASES_DATA.map((item, idx) => `
                 <div data-cat="${item.cat}" onclick="openPhotoById('${item.id}')" class="group cursor-pointer rounded-3xl bg-white border border-brand-border overflow-hidden shadow-card hover:shadow-elevated transition-all duration-200 flex flex-col ${idx === 9 ? 'sm:col-span-2 lg:col-span-1' : ''}">
-                    <div class="photo-stage h-64">
-                        <img data-photo-key="${item.id}" data-original-file="images/${item.file}" alt="${item.title}">
+                    <div class="photo-stage h-56 sm:h-64">
+                        <img data-photo-key="${item.id}" data-original-file="${item.file}" alt="${item.title}">
                         <span class="absolute top-3 left-3 px-2.5 py-1 rounded-lg ${item.cat === 'kitchen' || item.cat === 'bath' ? 'bg-brand-sage' : 'bg-brand-choco'} text-white text-[11px] font-bold shadow-sm">${item.badge}</span>
                         <span class="absolute bottom-3 right-3 px-2.5 py-1 rounded-lg bg-white/90 text-brand-choco text-[11px] font-semibold opacity-0 group-hover:opacity-100 transition-opacity">Увеличить</span>
                     </div>
@@ -2004,15 +2172,15 @@
                     </div>
                     <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
                         <div onclick="openPhotoById('${pair.beforeId}')" class="group cursor-pointer rounded-2xl border border-brand-border overflow-hidden bg-brand-beige flex flex-col">
-                            <div class="photo-stage h-72 sm:h-80">
-                                <img data-photo-key="${pair.beforeId}" data-original-file="images/${pair.beforeFile}" alt="${pair.title} ДО">
+                            <div class="photo-stage h-56 sm:h-72 lg:h-80">
+                                <img data-photo-key="${pair.beforeId}" data-original-file="${pair.beforeFile}" alt="${pair.title} ДО">
                                 <span class="absolute top-3 left-3 px-3 py-1 rounded-lg bg-brand-choco text-white text-xs font-bold shadow">ДО</span>
                             </div>
                             <p class="p-3 bg-brand-cream text-xs text-brand-taupe font-medium text-center">${pair.beforeCaption}</p>
                         </div>
                         <div onclick="openPhotoById('${pair.afterId}')" class="group cursor-pointer rounded-2xl border-2 border-brand-sage overflow-hidden bg-brand-beige flex flex-col">
-                            <div class="photo-stage h-72 sm:h-80">
-                                <img data-photo-key="${pair.afterId}" data-original-file="images/${pair.afterFile}" alt="${pair.title} ПОСЛЕ">
+                            <div class="photo-stage h-56 sm:h-72 lg:h-80">
+                                <img data-photo-key="${pair.afterId}" data-original-file="${pair.afterFile}" alt="${pair.title} ПОСЛЕ">
                                 <span class="absolute top-3 left-3 px-3 py-1 rounded-lg bg-brand-sage text-white text-xs font-bold shadow">ПОСЛЕ</span>
                             </div>
                             <p class="p-3 bg-brand-sagePastel/60 text-xs text-brand-choco font-semibold text-center">${pair.afterCaption}</p>
@@ -2057,8 +2225,9 @@
         function updateLightboxContent() {
             const item = ALL_GALLERY_ITEMS[currentLightboxIndex];
             if (!item) return;
-            document.getElementById('lightbox-img').src = PHOTO_MAP[item.key] || '';
-            document.getElementById('lightbox-file-tag').textContent = `Файл: images/${item.file} (${currentLightboxIndex + 1} из ${ALL_GALLERY_ITEMS.length})`;
+            const lbImg = document.getElementById('lightbox-img');
+            applyPhotoSource(lbImg, item.key);
+            document.getElementById('lightbox-file-tag').textContent = `Файл: ${item.file} (${currentLightboxIndex + 1} из ${ALL_GALLERY_ITEMS.length})`;
             document.getElementById('lightbox-title').textContent = item.title;
             document.getElementById('lightbox-desc').textContent = item.desc;
         }
@@ -2141,7 +2310,7 @@
             reader.onload = function(e) {
                 const item = ALL_GALLERY_ITEMS[currentLightboxIndex];
                 if (!item) return;
-                PHOTO_MAP[item.key] = e.target.result;
+                PHOTO_OVERRIDES[item.key] = e.target.result;
                 updateLightboxContent();
                 initAllImages();
             };
@@ -2474,6 +2643,79 @@
             showCrmToast(summary);
         }
 
+
+        // Политика конфиденциальности и управление файлами cookie
+        const COOKIE_CONSENT_NAME = 'chistota161_cookie_consent';
+
+        function setBrowserCookie(name, value, days) {
+            const maxAge = days * 24 * 60 * 60;
+            document.cookie = `${name}=${encodeURIComponent(value)}; max-age=${maxAge}; path=/; SameSite=Lax`;
+        }
+
+        function getStoredCookieConsent() {
+            try {
+                const fromStorage = localStorage.getItem(COOKIE_CONSENT_NAME);
+                if (fromStorage) return fromStorage;
+            } catch (e) {}
+            const match = document.cookie.match(new RegExp('(?:^|; )' + COOKIE_CONSENT_NAME + '=([^;]*)'));
+            return match ? decodeURIComponent(match[1]) : null;
+        }
+
+        function initCookieBanner() {
+            const banner = document.getElementById('cookie-banner');
+            if (!banner) return;
+            const consent = getStoredCookieConsent();
+            if (!consent) {
+                banner.classList.remove('hidden');
+            }
+        }
+
+        function acceptCookies(level) {
+            setBrowserCookie(COOKIE_CONSENT_NAME, level, 365);
+            try {
+                localStorage.setItem(COOKIE_CONSENT_NAME, level);
+            } catch (e) {}
+            const banner = document.getElementById('cookie-banner');
+            if (banner) banner.classList.add('hidden');
+            closeCookieSettingsModal();
+        }
+
+        function openCookieSettingsModal() {
+            const modal = document.getElementById('cookie-settings-modal');
+            const toggle = document.getElementById('cookie-analytics-toggle');
+            if (!modal) return;
+            const current = getStoredCookieConsent();
+            if (toggle) toggle.checked = current !== 'essential';
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        }
+
+        function closeCookieSettingsModal() {
+            const modal = document.getElementById('cookie-settings-modal');
+            if (!modal) return;
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        }
+
+        function saveCustomCookieSettings() {
+            const toggle = document.getElementById('cookie-analytics-toggle');
+            acceptCookies(toggle && toggle.checked ? 'all' : 'essential');
+        }
+
+        function openPrivacyModal() {
+            const modal = document.getElementById('privacy-modal');
+            if (!modal) return;
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        }
+
+        function closePrivacyModal() {
+            const modal = document.getElementById('privacy-modal');
+            if (!modal) return;
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        }
+
         // Инициализация всех обработчиков после загрузки DOM
         document.addEventListener('DOMContentLoaded', () => {
             renderPortfolioGrid();
@@ -2481,6 +2723,7 @@
             initAllImages();
             renderSubtypes();
             recalculatePrice();
+            initCookieBanner();
 
             // Мобильное меню
             const mobileMenuBtn = document.getElementById('mobile-menu-btn');
@@ -2531,6 +2774,8 @@
                         closeUploadKeyModal();
                         return;
                     }
+                    closePrivacyModal();
+                    closeCookieSettingsModal();
                     closeLightbox();
                     closeMaxModal();
                     closeLeadModal();
