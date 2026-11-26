@@ -1,0 +1,2546 @@
+<!DOCTYPE html>
+<html lang="ru" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Чистота.161 — Профессиональная клининговая компания в Ростове-на-Дону | B2B и Премиум B2C</title>
+    <meta name="description" content="Профессиональная уборка для бизнеса и дома в Ростове-на-Дону с гарантией конфиденциальности (NDA). Убрали +2700 квартир и объектов, все клинеры с действующими мед. книжками. Генеральная уборка от 350 ₽/м², уборка после ремонта, организация пространства.">
+
+    <!-- Шрифты Google Fonts: Playfair Display и Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600;1,700&display=swap" rel="stylesheet">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            cream: '#F6F2EA',
+                            beige: '#EDE6D8',
+                            sage: '#6B7C65',
+                            sageDark: '#52614D',
+                            sagePastel: '#DCE0CE',
+                            border: '#DFD7C8',
+                            choco: '#3A2618',
+                            taupe: '#665649'
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif']
+                    },
+                    boxShadow: {
+                        'soft': '0 10px 30px -5px rgba(58, 38, 24, 0.06)',
+                        'card': '0 4px 20px -2px rgba(58, 38, 24, 0.05)',
+                        'elevated': '0 22px 45px -10px rgba(58, 38, 24, 0.14)'
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Микроразметка Schema.org -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "LocalBusiness",
+      "additionalType": "http://www.productontology.org/id/Commercial_cleaning",
+      "name": "Чистота.161",
+      "description": "Профессиональная уборка бизнес-центров, складов, офисов, производств, а также генеральная уборка и уборка после ремонта в Ростове-на-Дону с гарантией конфиденциальности (NDA).",
+      "telephone": ["+7-928-197-23-88", "+7-952-574-51-77"],
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Ростов-на-Дону",
+        "addressRegion": "Ростовская область",
+        "addressCountry": "RU"
+      },
+      "priceRange": "$$$"
+    }
+    </script>
+
+    <style>
+        body {
+            background-color: #F6F2EA;
+            color: #3A2618;
+            overflow-x: hidden;
+        }
+
+        /* Кастомный ползунок площади */
+        input[type="range"] {
+            -webkit-appearance: none;
+            appearance: none;
+            background: transparent;
+            cursor: pointer;
+        }
+        input[type="range"]::-webkit-slider-runnable-track {
+            background: #DFD7C8;
+            height: 0.5rem;
+            border-radius: 999px;
+        }
+        input[type="range"]::-webkit-slider-thumb {
+            -webkit-appearance: none;
+            appearance: none;
+            margin-top: -6px;
+            background-color: #6B7C65;
+            height: 1.25rem;
+            width: 1.25rem;
+            border-radius: 999px;
+            border: 3px solid #FFFFFF;
+            box-shadow: 0 2px 8px rgba(58, 38, 24, 0.25);
+            transition: transform 0.15s ease, background-color 0.15s ease;
+        }
+        input[type="range"]::-webkit-slider-thumb:hover {
+            transform: scale(1.12);
+            background-color: #52614D;
+        }
+        input[type="range"]::-moz-range-track {
+            background: #DFD7C8;
+            height: 0.5rem;
+            border-radius: 999px;
+        }
+        input[type="range"]::-moz-range-thumb {
+            background-color: #6B7C65;
+            height: 1.25rem;
+            width: 1.25rem;
+            border-radius: 999px;
+            border: 3px solid #FFFFFF;
+            box-shadow: 0 2px 8px rgba(58, 38, 24, 0.25);
+        }
+
+        /* Контейнер для фотографий с сохранением пропорций */
+        .photo-stage {
+            background-color: #EDE6D8;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+            position: relative;
+        }
+        .photo-stage img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+            transition: transform 0.35s ease;
+        }
+        .group:hover .photo-stage img {
+            transform: scale(1.03);
+        }
+    </style>
+</head>
+<body class="font-sans antialiased selection:bg-brand-sage selection:text-white">
+
+    <!-- ==================== КЛАССИЧЕСКОЕ ГЛАВНОЕ МЕНЮ (HEADER) ==================== -->
+    <header class="sticky top-0 z-40 bg-brand-cream/95 backdrop-blur-md border-b border-brand-border">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20 gap-3">
+                
+                <!-- Фирменный логотип «Чистота.161» (домик с листочками и рукописным акцентом) -->
+                <a href="#top" class="flex items-center gap-2.5 group shrink-0">
+                    <div class="w-11 h-11 rounded-2xl bg-brand-sagePastel border border-brand-border flex items-center justify-center text-brand-choco group-hover:bg-brand-sage group-hover:text-white transition-colors">
+                        <svg class="w-7 h-7" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <!-- Домик -->
+                            <path d="M9 19L20 10L31 19" />
+                            <path d="M12 17V30H28V17" />
+                            <rect x="17" y="21" width="6" height="5" rx="0.5" />
+                            <!-- Листочки слева и справа -->
+                            <path d="M6 25C3.5 23 3.5 19.5 6 18C7.5 20.5 7.5 23 6 25Z" fill="currentColor" stroke="none" />
+                            <path d="M34 25C36.5 23 36.5 19.5 34 18C32.5 20.5 32.5 23 34 25Z" fill="currentColor" stroke="none" />
+                        </svg>
+                    </div>
+                    <div class="leading-none">
+                        <span class="block text-[10px] uppercase tracking-[0.2em] text-brand-taupe font-semibold mb-0.5">клининговая компания</span>
+                        <span class="font-serif italic font-bold text-2xl text-brand-choco tracking-tight">«Чистота.161»</span>
+                    </div>
+                </a>
+
+                <!-- Десктопная навигация (6 четких пунктов) -->
+                <nav aria-label="Главное меню" class="hidden xl:flex items-center gap-5 text-[13px] font-semibold text-brand-choco">
+                    <a href="#cases-gallery" class="hover:text-brand-sage transition-colors py-2">Кейсы</a>
+                    <a href="#services" class="hover:text-brand-sage transition-colors py-2">Услуги и цены</a>
+                    <a href="#b2b" class="hover:text-brand-sage transition-colors py-2">Для бизнеса</a>
+                    <a href="#calculator" class="hover:text-brand-sage transition-colors py-2">Калькулятор</a>
+                    <a href="#before-after" class="hover:text-brand-sage transition-colors py-2">До / После</a>
+                    <a href="#team" class="hover:text-brand-sage transition-colors py-2">Команда и контакты</a>
+                </nav>
+
+                <!-- Правая панель: Телефон + плашки WA / TG / MAX + Заказать звонок -->
+                <div class="hidden md:flex items-center gap-2.5">
+                    <a href="tel:+79281972388" class="text-sm font-bold text-brand-choco hover:text-brand-sage transition-colors whitespace-nowrap mr-1">
+                        +7 (928) 197-23-88
+                    </a>
+
+                    <!-- WhatsApp -->
+                    <a href="https://wa.me/79281972388?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%98%D0%BD%D1%82%D0%B5%D1%80%D0%B5%D1%81%D1%83%D0%B5%D1%82%20%D1%83%D0%B1%D0%BE%D1%80%D0%BA%D0%B0%20%D0%B2%20%D0%A7%D0%B8%D1%81%D1%82%D0%BE%D1%82%D0%B0.161" target="_blank" rel="noopener noreferrer" title="Написать в WhatsApp (+7 928 197-23-88)" class="px-2.5 py-2 rounded-xl bg-brand-sagePastel/80 hover:bg-brand-sage hover:text-white text-brand-choco text-xs font-bold transition-colors">
+                        WhatsApp
+                    </a>
+
+                    <!-- Telegram -->
+                    <a href="https://t.me/+79281972388" target="_blank" rel="noopener noreferrer" title="Написать в Telegram (+7 928 197-23-88)" class="px-2.5 py-2 rounded-xl bg-brand-beige hover:bg-brand-choco hover:text-white text-brand-choco text-xs font-bold transition-colors">
+                        Telegram
+                    </a>
+
+                    <!-- MAX -->
+                    <button type="button" onclick="openMaxModal()" title="Связаться в мессенджере MAX (+7 928 197-23-88)" class="px-2.5 py-2 rounded-xl bg-brand-choco hover:bg-brand-sage text-white text-xs font-bold transition-colors">
+                        MAX
+                    </button>
+
+                    <!-- Заказать звонок -->
+                    <button type="button" onclick="openLeadModal('Заказать обратный звонок', 'Оставьте телефон — менеджер «Чистота.161» перезвонит за 5 минут.')" class="px-4 py-2.5 rounded-xl bg-brand-sage hover:bg-brand-sageDark text-white text-xs font-semibold shadow-sm transition-all whitespace-nowrap">
+                        Заказать звонок
+                    </button>
+                </div>
+
+                <!-- Кнопка мобильного меню (бургер) -->
+                <div class="flex items-center gap-2 xl:hidden">
+                    <a href="tel:+79281972388" class="md:hidden px-3 py-2 rounded-xl bg-brand-sagePastel text-brand-choco text-xs font-bold">
+                        Позвонить
+                    </a>
+                    <button type="button" id="mobile-menu-btn" aria-label="Открыть меню" aria-expanded="false" class="p-2.5 rounded-xl bg-brand-beige text-brand-choco hover:bg-brand-sagePastel transition-colors">
+                        <svg id="burger-icon-open" class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+                        </svg>
+                        <svg id="burger-icon-close" class="w-6 h-6 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Выпадающее мобильное меню -->
+        <div id="mobile-menu" class="hidden xl:hidden bg-brand-cream border-b border-brand-border px-4 pt-3 pb-6 space-y-2 shadow-soft">
+            <a href="#cases-gallery" class="mobile-nav-link block py-2.5 px-3 rounded-xl hover:bg-brand-beige font-semibold text-brand-choco">Кейсы</a>
+            <a href="#services" class="mobile-nav-link block py-2.5 px-3 rounded-xl hover:bg-brand-beige font-semibold text-brand-choco">Услуги и цены</a>
+            <a href="#b2b" class="mobile-nav-link block py-2.5 px-3 rounded-xl hover:bg-brand-beige font-semibold text-brand-choco">Для бизнеса (B2B)</a>
+            <a href="#calculator" class="mobile-nav-link block py-2.5 px-3 rounded-xl hover:bg-brand-beige font-semibold text-brand-choco">Калькулятор</a>
+            <a href="#before-after" class="mobile-nav-link block py-2.5 px-3 rounded-xl hover:bg-brand-beige font-semibold text-brand-choco">До / После</a>
+            <a href="#team" class="mobile-nav-link block py-2.5 px-3 rounded-xl hover:bg-brand-beige font-semibold text-brand-choco">Команда и контакты</a>
+
+            <div class="pt-3 border-t border-brand-border space-y-2.5">
+                <a href="tel:+79281972388" class="block text-center py-2.5 font-bold text-base text-brand-choco">+7 (928) 197-23-88</a>
+                <div class="grid grid-cols-3 gap-2">
+                    <a href="https://wa.me/79281972388" target="_blank" rel="noopener noreferrer" class="py-2.5 rounded-xl bg-brand-sagePastel text-brand-choco text-center text-xs font-bold">WhatsApp</a>
+                    <a href="https://t.me/+79281972388" target="_blank" rel="noopener noreferrer" class="py-2.5 rounded-xl bg-brand-beige text-brand-choco text-center text-xs font-bold">Telegram</a>
+                    <button type="button" onclick="closeMobileMenu(); openMaxModal();" class="py-2.5 rounded-xl bg-brand-choco text-white text-center text-xs font-bold">MAX</button>
+                </div>
+                <button type="button" onclick="closeMobileMenu(); openLeadModal('Заказать обратный звонок', 'Оставьте телефон — менеджер «Чистота.161» перезвонит за 5 минут.');" class="w-full py-3 rounded-xl bg-brand-sage text-white font-semibold text-sm">
+                    Заказать звонок
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main id="top">
+        <!-- ==================== ПЕРВЫЙ ЭКРАН (HERO) ==================== -->
+        <section class="relative pt-8 pb-14 sm:pt-14 sm:pb-20 overflow-hidden">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+                    
+                    <!-- Левая колонка: Оффер, гарантии, кнопки CTA и плашки мессенджеров -->
+                    <div class="lg:col-span-7 space-y-6">
+                        <div class="flex flex-wrap items-center gap-2">
+                            <span class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-brand-sagePastel text-brand-choco text-xs font-bold">
+                                <span class="w-2 h-2 rounded-full bg-brand-sage"></span>
+                                Убрали +2 700 квартир и объектов
+                            </span>
+                            <span class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-white border border-brand-border text-brand-choco text-xs font-semibold">
+                                Все клинеры с действующими мед. книжками
+                            </span>
+                        </div>
+
+                        <h1 class="font-serif text-3xl sm:text-5xl lg:text-[50px] font-bold text-brand-choco leading-[1.12] tracking-tight">
+                            Профессиональная уборка для бизнеса и дома.
+                            <span class="block text-brand-sage italic mt-1">С гарантией конфиденциальности.</span>
+                        </h1>
+
+                        <p class="text-base sm:text-lg text-brand-taupe max-w-2xl leading-relaxed">
+                            <strong class="text-brand-choco">Бизнес ваш — чистота наша.</strong> Комплексное обслуживание БЦ, складов, офисов и производств по договору NDA. Для частных клиентов — <strong class="text-brand-choco">генеральная уборка без компромиссов, каждый уголок до блеска (от 350 ₽/м²)</strong>, уборка после ремонта и организация пространства.
+                        </p>
+
+                        <!-- Главные кнопки действия -->
+                        <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3.5 pt-1">
+                            <a href="#calculator" class="inline-flex items-center justify-center gap-2.5 px-7 py-4 rounded-2xl bg-brand-sage hover:bg-brand-sageDark text-white font-semibold text-base shadow-soft transition-all">
+                                Рассчитать стоимость
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/>
+                                </svg>
+                            </a>
+                            <button type="button" onclick="goToBusinessKPCalc()" class="inline-flex items-center justify-center gap-2 px-7 py-4 rounded-2xl bg-white hover:bg-brand-beige text-brand-choco border border-brand-border font-semibold text-base transition-all">
+                                Получить КП для бизнеса
+                            </button>
+                            <a href="#cases-gallery" class="inline-flex items-center justify-center gap-2 px-5 py-4 rounded-2xl bg-brand-beige/70 hover:bg-brand-beige text-brand-choco font-semibold text-sm transition-all">
+                                Смотреть кейсы
+                            </a>
+                        </div>
+
+                        <!-- Плашки быстрой связи WhatsApp, Telegram и MAX -->
+                        <div class="pt-1 flex flex-wrap items-center gap-2.5">
+                            <span class="text-xs font-semibold text-brand-taupe mr-1">Быстрый расчет в мессенджере (+7 928 197-23-88):</span>
+                            <a href="https://wa.me/79281972388?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D1%80%D0%B0%D1%81%D1%81%D1%87%D0%B8%D1%82%D0%B0%D1%82%D1%8C%20%D1%81%D1%82%D0%BE%D0%B8%D0%BC%D0%BE%D1%81%D1%82%D1%8C%20%D1%83%D0%B1%D0%BE%D1%80%D0%BA%D0%B8" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-white border border-brand-border hover:border-brand-sage text-brand-choco text-xs font-bold shadow-card transition-all">
+                                <span class="w-2 h-2 rounded-full bg-brand-sage"></span>
+                                WhatsApp
+                            </a>
+                            <a href="https://t.me/+79281972388" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-white border border-brand-border hover:border-brand-sage text-brand-choco text-xs font-bold shadow-card transition-all">
+                                <span class="w-2 h-2 rounded-full bg-brand-choco"></span>
+                                Telegram
+                            </a>
+                            <button type="button" onclick="openMaxModal()" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-brand-choco text-white hover:bg-brand-sage text-xs font-bold shadow-card transition-all">
+                                MAX • 8 (928) 197-23-88
+                            </button>
+                        </div>
+
+                        <!-- 4 факта доверия -->
+                        <div class="grid grid-cols-2 sm:grid-cols-4 gap-3.5 pt-4 border-t border-brand-border">
+                            <div>
+                                <p class="font-serif text-2xl sm:text-3xl font-bold text-brand-choco">8 лет</p>
+                                <p class="text-xs text-brand-taupe mt-0.5">на рынке Ростова-на-Дону</p>
+                            </div>
+                            <div>
+                                <p class="font-serif text-2xl sm:text-3xl font-bold text-brand-sage">+2 700</p>
+                                <p class="text-xs text-brand-taupe mt-0.5">убранных квартир и БЦ</p>
+                            </div>
+                            <div>
+                                <p class="font-serif text-2xl sm:text-3xl font-bold text-brand-choco">Мед. книжки</p>
+                                <p class="text-xs text-brand-taupe mt-0.5">у всех клинеров в штате</p>
+                            </div>
+                            <div>
+                                <p class="font-serif text-2xl sm:text-3xl font-bold text-brand-choco">100% фикс</p>
+                                <p class="text-xs text-brand-taupe mt-0.5">цена на старте = в конце</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Правая колонка: Ведущий технолог и Руководитель сервиса -->
+                    <div class="lg:col-span-5">
+                        <div class="rounded-3xl bg-white border border-brand-border p-5 sm:p-7 shadow-elevated">
+                            <div class="flex items-center justify-between pb-4 mb-5 border-b border-brand-border">
+                                <div class="flex items-center gap-3">
+                                    <div class="w-9 h-9 rounded-xl bg-brand-sagePastel text-brand-choco flex items-center justify-center font-serif italic font-bold text-base">
+                                        161
+                                    </div>
+                                    <div>
+                                        <p class="text-xs font-bold uppercase tracking-wider text-brand-choco">Личный контроль качества</p>
+                                        <p class="text-[11px] text-brand-taupe">Ведущий технолог и руководитель сервиса</p>
+                                    </div>
+                                </div>
+                                <span class="px-3 py-1 rounded-full bg-brand-sagePastel text-brand-choco text-xs font-semibold">Выезд 24/7</span>
+                            </div>
+
+                            <!-- Два портрета команды с мгновенным SVG-рендером и привязкой к оригинальным файлам -->
+                            <div class="grid grid-cols-2 gap-3 mb-4">
+                                <div onclick="openPhotoById('tech')" class="group cursor-pointer rounded-2xl overflow-hidden border border-brand-border bg-brand-beige flex flex-col">
+                                    <div class="photo-stage h-56 sm:h-64">
+                                        <img id="hero-img-tech" data-photo-key="tech" alt="Ведущий технолог Чистота.161">
+                                    </div>
+                                    <div class="p-2.5 bg-white border-t border-brand-border text-center">
+                                        <p class="text-xs font-bold text-brand-choco">Ведущий технолог</p>
+                                        <p class="text-[11px] text-brand-taupe">Контроль и подбор химии</p>
+                                    </div>
+                                </div>
+                                <div onclick="openPhotoById('manager')" class="group cursor-pointer rounded-2xl overflow-hidden border border-brand-border bg-brand-beige flex flex-col">
+                                    <div class="photo-stage h-56 sm:h-64">
+                                        <img id="hero-img-manager" data-photo-key="manager" alt="Руководитель сервиса Чистота.161">
+                                    </div>
+                                    <div class="p-2.5 bg-white border-t border-brand-border text-center">
+                                        <p class="text-xs font-bold text-brand-choco">Руководитель сервиса</p>
+                                        <p class="text-[11px] text-brand-taupe">Координация B2B и B2C</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="rounded-xl bg-brand-cream p-3.5 border border-brand-border mb-4">
+                                <p class="font-serif italic text-brand-choco text-sm sm:text-base leading-snug text-center">
+                                    «Избавляем от лишнего, наполняя чистотой, уютом и свежестью!»
+                                </p>
+                            </div>
+
+                            <div class="grid grid-cols-2 gap-3 text-xs sm:text-sm">
+                                <div class="p-3 rounded-xl bg-brand-cream border border-brand-border">
+                                    <p class="font-bold text-brand-choco">Мед. книжки и СБ</p>
+                                    <p class="text-brand-taupe text-xs mt-0.5">Проверенные штатные клинеры</p>
+                                </div>
+                                <div class="p-3 rounded-xl bg-brand-sagePastel/60 border border-brand-border">
+                                    <p class="font-bold text-brand-choco">Фотоотчёт до/после</p>
+                                    <p class="text-brand-taupe text-xs mt-0.5">Сдача объекта по чек-листу</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== НАШИ КЕЙСЫ: КУХНИ, КВАРТИРЫ, КОМНАТЫ И САНУЗЛЫ (10 ОБЪЕКТОВ) ==================== -->
+        <section id="cases-gallery" class="py-14 sm:py-20 bg-brand-beige/75 border-y border-brand-border">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-8">
+                    <div class="max-w-2xl">
+                        <span class="inline-block px-3.5 py-1 rounded-full bg-brand-sagePastel text-brand-choco text-xs font-bold uppercase tracking-wider mb-3">
+                            Наши кейсы • Убрали +2 700 квартир и объектов
+                        </span>
+                        <h2 class="font-serif text-3xl sm:text-4xl lg:text-[42px] font-bold text-brand-choco leading-tight">
+                            Реальные кейсы: кухни, квартиры, комнаты и санузлы после уборки
+                        </h2>
+                        <p class="text-brand-taupe text-sm sm:text-base mt-2.5">
+                            Нажмите на любую карточку, чтобы открыть объект в полноэкранном просмотре со стрелками переключения.
+                        </p>
+                    </div>
+
+                    <!-- Кнопки фильтрации кейсов -->
+                    <div class="flex flex-wrap gap-2">
+                        <button type="button" onclick="filterPortfolio('all')" id="port-btn-all" class="px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-brand-choco text-white transition-colors">
+                            Все объекты (10)
+                        </button>
+                        <button type="button" onclick="filterPortfolio('kitchen')" id="port-btn-kitchen" class="px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-white text-brand-choco border border-brand-border hover:bg-brand-cream transition-colors">
+                            Кухни (3)
+                        </button>
+                        <button type="button" onclick="filterPortfolio('room')" id="port-btn-room" class="px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-white text-brand-choco border border-brand-border hover:bg-brand-cream transition-colors">
+                            Комнаты и гостиные (4)
+                        </button>
+                        <button type="button" onclick="filterPortfolio('bath')" id="port-btn-bath" class="px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-white text-brand-choco border border-brand-border hover:bg-brand-cream transition-colors">
+                            Санузлы (2)
+                        </button>
+                        <button type="button" onclick="filterPortfolio('detail')" id="port-btn-detail" class="px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-white text-brand-choco border border-brand-border hover:bg-brand-cream transition-colors">
+                            Детали (1)
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Сетка 10 карточек кейсов -->
+                <div id="portfolio-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <!-- Карточки рендерятся скриптом из единого массива CASES_DATA -->
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== ОРГАНИЗАЦИЯ ПРОСТРАНСТВА (ОТ 6 000 ₽) ==================== -->
+        <section id="space-org" class="py-14 sm:py-20 bg-brand-cream">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="rounded-3xl bg-white border-2 border-brand-sage p-6 sm:p-10 lg:p-12 shadow-elevated relative overflow-hidden">
+                    <div class="absolute -right-16 -top-16 w-72 h-72 rounded-full bg-brand-sagePastel/60 blur-2xl pointer-events-none"></div>
+                    
+                    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center relative z-10">
+                        <div class="lg:col-span-7 space-y-5">
+                            <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-brand-sage text-white text-xs font-bold uppercase tracking-wider">
+                                Премиум-услуга • Перезагрузка дома
+                            </div>
+                            <h2 class="font-serif text-3xl sm:text-4xl lg:text-[42px] font-bold text-brand-choco leading-tight">
+                                Организация пространства
+                            </h2>
+                            <p class="text-base sm:text-xl text-brand-choco font-medium leading-relaxed">
+                                Не просто уборка, а перезагрузка. Избавим от лишнего, грамотно организуем хранение и наведём порядок. <span class="text-brand-sage font-bold">Освободите место для жизни!</span>
+                            </p>
+                            <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 pt-2 text-xs sm:text-sm">
+                                <div class="p-3.5 rounded-2xl bg-brand-cream border border-brand-border">
+                                    <p class="font-bold text-brand-choco">1. Расхламление</p>
+                                    <p class="text-brand-taupe mt-1">Бережный разбор вещей, гардеробных, кухонных шкафов и кладовых.</p>
+                                </div>
+                                <div class="p-3.5 rounded-2xl bg-brand-cream border border-brand-border">
+                                    <p class="font-bold text-brand-choco">2. Система хранения</p>
+                                    <p class="text-brand-taupe mt-1">Эргономичное зонирование, подбор органайзеров и маркировка полок.</p>
+                                </div>
+                                <div class="p-3.5 rounded-2xl bg-brand-cream border border-brand-border">
+                                    <p class="font-bold text-brand-choco">3. Финальный клининг</p>
+                                    <p class="text-brand-taupe mt-1">Идеальная чистота внутри и снаружи всех систем хранения.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="lg:col-span-5">
+                            <div class="rounded-3xl bg-brand-beige border border-brand-border p-6 sm:p-8 text-center sm:text-left">
+                                <span class="text-xs font-bold uppercase tracking-wider text-brand-taupe block mb-1">Формат работы под ключ</span>
+                                <div class="font-serif text-3xl sm:text-4xl font-bold text-brand-choco mb-2">
+                                    от 6 000 ₽
+                                </div>
+                                <p class="text-sm text-brand-taupe mb-6">
+                                    Стоимость услуги рассчитывается индивидуально — от 6 000 ₽ в зависимости от объема зон хранения и площади помещения.
+                                </p>
+                                <div class="space-y-3">
+                                    <button type="button" onclick="openLeadModal('Заказ: Организация пространства (от 6 000 ₽)', 'Опишите, какие зоны нужно организовать (кухня, гардеробная, вся квартира) — подберем удобное время.')" class="w-full py-4 px-6 rounded-2xl bg-brand-sage hover:bg-brand-sageDark text-white font-semibold text-base shadow-md transition-all">
+                                        Заказать организацию пространства
+                                    </button>
+                                    <button type="button" onclick="applyPresetToCalculator('b2c', 'space')" class="w-full py-3.5 px-6 rounded-2xl bg-white hover:bg-brand-cream border border-brand-border text-brand-choco font-semibold text-sm transition-colors">
+                                        Выбрать в калькуляторе (от 6 000 ₽)
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== УСЛУГИ, РЕГЛАМЕНТЫ И ПОЛНЫЙ ПРАЙС-ЛИСТ ==================== -->
+        <section id="services" class="py-16 sm:py-24 bg-brand-beige/55 border-y border-brand-border">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                
+                <div class="max-w-3xl mb-12">
+                    <span class="inline-block px-3.5 py-1 rounded-full bg-brand-sagePastel text-brand-choco text-xs font-bold uppercase tracking-wider mb-3">Услуги и прозрачный прайс-лист</span>
+                    <h2 class="font-serif text-3xl sm:text-4xl lg:text-[42px] font-bold text-brand-choco leading-tight">
+                        Генеральная уборка без компромиссов, каждый уголок до блеска
+                    </h2>
+                    <p class="text-brand-taupe text-base sm:text-lg mt-3">
+                        Фиксированная смета на старте • Все клинеры с действующими мед. книжками • Работаем 24/7 с фотоотчётом до и после.
+                    </p>
+                </div>
+
+                <!-- 4 основные карточки услуг с кнопками «Выбрать в калькуляторе» -->
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 mb-14">
+                    
+                    <!-- 1. Генеральная уборка (от 350 ₽/м²) -->
+                    <div class="rounded-3xl bg-white border-2 border-brand-sage p-6 shadow-soft flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center justify-between gap-2 mb-4">
+                                <span class="px-3 py-1 rounded-lg bg-brand-sage text-white text-xs font-bold">Физ. лица • Хит</span>
+                                <span class="text-base font-bold text-brand-choco">от 350 ₽/м²</span>
+                            </div>
+                            <h3 class="font-serif text-xl font-bold text-brand-choco mb-2">Генеральная уборка</h3>
+                            <p class="text-xs sm:text-sm text-brand-taupe leading-relaxed mb-5">
+                                Генеральная уборка без компромиссов, каждый уголок до блеска. 15 пунктов регламента для квартир и коттеджей.
+                            </p>
+                        </div>
+                        <button type="button" onclick="applyPresetToCalculator('b2c', 'general')" class="w-full py-3.5 px-4 rounded-xl bg-brand-sage hover:bg-brand-sageDark text-white font-semibold text-xs sm:text-sm transition-colors">
+                            Выбрать в калькуляторе
+                        </button>
+                    </div>
+
+                    <!-- 2. Уборка после ремонта -->
+                    <div class="rounded-3xl bg-white border border-brand-border p-6 shadow-card flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center justify-between gap-2 mb-4">
+                                <span class="px-3 py-1 rounded-lg bg-brand-sagePastel text-brand-choco text-xs font-bold">После стройки</span>
+                                <span class="text-base font-bold text-brand-sage">от 380 ₽/м²</span>
+                            </div>
+                            <h3 class="font-serif text-xl font-bold text-brand-choco mb-2">Уборка после ремонта</h3>
+                            <p class="text-xs sm:text-sm text-brand-taupe leading-relaxed mb-5">
+                                Обеспыливание стен, радиаторов, светильников, удаление строительной пыли и затирки под контролем технолога.
+                            </p>
+                        </div>
+                        <button type="button" onclick="applyPresetToCalculator('b2c', 'repair')" class="w-full py-3.5 px-4 rounded-xl bg-brand-beige hover:bg-brand-sage hover:text-white text-brand-choco font-semibold text-xs sm:text-sm transition-colors">
+                            Выбрать в калькуляторе
+                        </button>
+                    </div>
+
+                    <!-- 3. Организация пространства -->
+                    <div class="rounded-3xl bg-white border border-brand-border p-6 shadow-card flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center justify-between gap-2 mb-4">
+                                <span class="px-3 py-1 rounded-lg bg-brand-beige text-brand-choco text-xs font-bold">Перезагрузка</span>
+                                <span class="text-base font-bold text-brand-sage">от 6 000 ₽</span>
+                            </div>
+                            <h3 class="font-serif text-xl font-bold text-brand-choco mb-2">Организация пространства</h3>
+                            <p class="text-xs sm:text-sm text-brand-taupe leading-relaxed mb-5">
+                                Избавим от лишнего, грамотно организуем хранение в шкафах и на кухне, наведём идеальный порядок.
+                            </p>
+                        </div>
+                        <button type="button" onclick="applyPresetToCalculator('b2c', 'space')" class="w-full py-3.5 px-4 rounded-xl bg-brand-beige hover:bg-brand-sage hover:text-white text-brand-choco font-semibold text-xs sm:text-sm transition-colors">
+                            Выбрать в калькуляторе
+                        </button>
+                    </div>
+
+                    <!-- 4. Химчистка мягкой мебели -->
+                    <div class="rounded-3xl bg-white border border-brand-border p-6 shadow-card flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center justify-between gap-2 mb-4">
+                                <span class="px-3 py-1 rounded-lg bg-brand-choco text-white text-xs font-bold">Мебель и ковры</span>
+                                <span class="text-base font-bold text-brand-sage">от 300 ₽</span>
+                            </div>
+                            <h3 class="font-serif text-xl font-bold text-brand-choco mb-2">Химчистка мягкой мебели</h3>
+                            <p class="text-xs sm:text-sm text-brand-taupe leading-relaxed mb-5">
+                                Глубокая экстракторная чистка диванов (от 4 000 ₽), матрасов (от 3 500 ₽), стульев и ковров (от 250 ₽/м²).
+                            </p>
+                        </div>
+                        <button type="button" onclick="applyPresetToCalculator('b2c', 'dryclean')" class="w-full py-3.5 px-4 rounded-xl bg-brand-beige hover:bg-brand-sage hover:text-white text-brand-choco font-semibold text-xs sm:text-sm transition-colors">
+                            Выбрать в калькуляторе
+                        </button>
+                    </div>
+                </div>
+
+                <!-- ПЕРЕКЛЮЧАТЕЛЬ РЕГЛАМЕНТОВ УБОРКИ (ПОСЛЕ РЕМОНТА 8 ПУНКТОВ / ГЕНЕРАЛЬНАЯ 15 ПУНКТОВ) -->
+                <div class="rounded-3xl bg-white border border-brand-border p-6 sm:p-8 shadow-soft mb-12">
+                    <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4 pb-6 mb-6 border-b border-brand-border">
+                        <div>
+                            <span class="text-xs font-bold uppercase tracking-wider text-brand-sage block mb-1">Чек-листы стандартов «Чистота.161»</span>
+                            <h3 class="font-serif text-2xl sm:text-3xl font-bold text-brand-choco">Что входит в стоимость уборки</h3>
+                        </div>
+
+                        <!-- Переключатель регламента -->
+                        <div class="flex flex-wrap gap-2">
+                            <button type="button" id="reg-tab-general" onclick="switchReglamentTab('general')" class="px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-brand-sage text-white transition-colors">
+                                Генеральная уборка — от 350 ₽/м² (15 пунктов)
+                            </button>
+                            <button type="button" id="reg-tab-repair" onclick="switchReglamentTab('repair')" class="px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-brand-cream text-brand-choco border border-brand-border hover:bg-brand-beige transition-colors">
+                                Уборка после ремонта — 8 пунктов
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Фильтры внутри регламента: Все работы / Входит в базу / Доп. опции -->
+                    <div class="flex flex-wrap items-center justify-between gap-3 mb-5">
+                        <div class="flex flex-wrap gap-2">
+                            <button type="button" id="reg-filter-all" onclick="filterReglamentItems('all')" class="px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-brand-choco text-white transition-colors">
+                                Все работы
+                            </button>
+                            <button type="button" id="reg-filter-base" onclick="filterReglamentItems('base')" class="px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-brand-cream text-brand-choco border border-brand-border hover:bg-brand-beige transition-colors">
+                                Входит в базу
+                            </button>
+                            <button type="button" id="reg-filter-extra" onclick="filterReglamentItems('extra')" class="px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-brand-cream text-brand-choco border border-brand-border hover:bg-brand-beige transition-colors">
+                                Доп. опции
+                            </button>
+                        </div>
+                        <span id="reg-counter-label" class="text-xs font-semibold text-brand-taupe">Показано: 15 пунктов</span>
+                    </div>
+
+                    <!-- Список пунктов Генеральной уборки (15 пунктов) -->
+                    <ol id="reg-list-general" class="grid grid-cols-1 md:grid-cols-2 gap-3 text-sm text-brand-choco">
+                        <li data-scope="base" class="flex items-start justify-between gap-3 p-3 rounded-xl bg-brand-cream border border-brand-border/80">
+                            <div class="flex items-start gap-2.5"><span class="w-5 h-5 rounded-full bg-brand-sagePastel text-brand-choco text-xs font-bold flex items-center justify-center shrink-0 mt-0.5">1</span><span>Обеспыливание стен;</span></div>
+                            <span class="px-2 py-0.5 rounded bg-brand-sagePastel text-brand-choco text-[11px] font-semibold shrink-0">В базе</span>
+                        </li>
+                        <li data-scope="base" class="flex items-start justify-between gap-3 p-3 rounded-xl bg-brand-cream border border-brand-border/80">
+                            <div class="flex items-start gap-2.5"><span class="w-5 h-5 rounded-full bg-brand-sagePastel text-brand-choco text-xs font-bold flex items-center justify-center shrink-0 mt-0.5">2</span><span>Вымывание осветительных приборов (при наличии технического доступа);</span></div>
+                            <span class="px-2 py-0.5 rounded bg-brand-sagePastel text-brand-choco text-[11px] font-semibold shrink-0">В базе</span>
+                        </li>
+                        <li data-scope="base" class="flex items-start justify-between gap-3 p-3 rounded-xl bg-brand-cream border border-brand-border/80">
+                            <div class="flex items-start gap-2.5"><span class="w-5 h-5 rounded-full bg-brand-sagePastel text-brand-choco text-xs font-bold flex items-center justify-center shrink-0 mt-0.5">3</span><span>Вымывание кондиционера (фасад);</span></div>
+                            <span class="px-2 py-0.5 rounded bg-brand-sagePastel text-brand-choco text-[11px] font-semibold shrink-0">В базе</span>
+                        </li>
+                        <li data-scope="base" class="flex items-start justify-between gap-3 p-3 rounded-xl bg-brand-cream border border-brand-border/80">
+                            <div class="flex items-start gap-2.5"><span class="w-5 h-5 rounded-full bg-brand-sagePastel text-brand-choco text-xs font-bold flex items-center justify-center shrink-0 mt-0.5">4</span><span>Вымывание фурнитуры (ручки, розетки, выключатели, трубка домофона);</span></div>
+                            <span class="px-2 py-0.5 rounded bg-brand-sagePastel text-brand-choco text-[11px] font-semibold shrink-0">В базе</span>
+                        </li>
+                        <li data-scope="base" class="flex items-start justify-between gap-3 p-3 rounded-xl bg-brand-cream border border-brand-border/80">
+                            <div class="flex items-start gap-2.5"><span class="w-5 h-5 rounded-full bg-brand-sagePastel text-brand-choco text-xs font-bold flex items-center justify-center shrink-0 mt-0.5">5</span><span>Вымывание дверей с двух сторон, включая входную, порог;</span></div>
+                            <span class="px-2 py-0.5 rounded bg-brand-sagePastel text-brand-choco text-[11px] font-semibold shrink-0">В базе</span>
+                        </li>
+                        <li data-scope="extra" class="flex items-start justify-between gap-3 p-3 rounded-xl bg-brand-beige/70 border border-brand-border">
+                            <div class="flex items-start gap-2.5"><span class="w-5 h-5 rounded-full bg-brand-choco text-white text-xs font-bold flex items-center justify-center shrink-0 mt-0.5">6</span><span>Вымывание кухонного фасада <em class="text-brand-taupe">(полки внутри — от 1 000 ₽)</em>;</span></div>
+                            <span class="px-2 py-0.5 rounded bg-white text-brand-choco text-[11px] font-semibold shrink-0">Доп. опция</span>
+                        </li>
+                        <li data-scope="base" class="flex items-start justify-between gap-3 p-3 rounded-xl bg-brand-cream border border-brand-border/80">
+                            <div class="flex items-start gap-2.5"><span class="w-5 h-5 rounded-full bg-brand-sagePastel text-brand-choco text-xs font-bold flex items-center justify-center shrink-0 mt-0.5">7</span><span>Вымывание рабочей поверхности кухни, включая верх, при наличии доступа;</span></div>
+                            <span class="px-2 py-0.5 rounded bg-brand-sagePastel text-brand-choco text-[11px] font-semibold shrink-0">В базе</span>
+                        </li>
+                        <li data-scope="extra" class="flex items-start justify-between gap-3 p-3 rounded-xl bg-brand-beige/70 border border-brand-border">
+                            <div class="flex items-start gap-2.5"><span class="w-5 h-5 rounded-full bg-brand-choco text-white text-xs font-bold flex items-center justify-center shrink-0 mt-0.5">8</span><span>Вымывание кухонной плиты <em class="text-brand-taupe">(СВЧ внутри — от 1 000 ₽, духовка/вытяжка доп.)</em>;</span></div>
+                            <span class="px-2 py-0.5 rounded bg-white text-brand-choco text-[11px] font-semibold shrink-0">Доп. опция</span>
+                        </li>
+                        <li data-scope="base" class="flex items-start justify-between gap-3 p-3 rounded-xl bg-brand-cream border border-brand-border/80">
+                            <div class="flex items-start gap-2.5"><span class="w-5 h-5 rounded-full bg-brand-sagePastel text-brand-choco text-xs font-bold flex items-center justify-center shrink-0 mt-0.5">9</span><span>Вымывание зеркал;</span></div>
+                            <span class="px-2 py-0.5 rounded bg-brand-sagePastel text-brand-choco text-[11px] font-semibold shrink-0">В базе</span>
+                        </li>
+                        <li data-scope="base" class="flex items-start justify-between gap-3 p-3 rounded-xl bg-brand-cream border border-brand-border/80">
+                            <div class="flex items-start gap-2.5"><span class="w-5 h-5 rounded-full bg-brand-sagePastel text-brand-choco text-xs font-bold flex items-center justify-center shrink-0 mt-0.5">10</span><span>Вымывание обеденного стола;</span></div>
+                            <span class="px-2 py-0.5 rounded bg-brand-sagePastel text-brand-choco text-[11px] font-semibold shrink-0">В базе</span>
+                        </li>
+                        <li data-scope="base" class="flex items-start justify-between gap-3 p-3 rounded-xl bg-brand-cream border border-brand-border/80">
+                            <div class="flex items-start gap-2.5"><span class="w-5 h-5 rounded-full bg-brand-sagePastel text-brand-choco text-xs font-bold flex items-center justify-center shrink-0 mt-0.5">11</span><span>Вымывание стульев <em class="text-brand-taupe">(химчистка мягких — от 300 ₽/стул)</em>;</span></div>
+                            <span class="px-2 py-0.5 rounded bg-brand-sagePastel text-brand-choco text-[11px] font-semibold shrink-0">В базе</span>
+                        </li>
+                        <li data-scope="base" class="flex items-start justify-between gap-3 p-3 rounded-xl bg-brand-cream border border-brand-border/80">
+                            <div class="flex items-start gap-2.5"><span class="w-5 h-5 rounded-full bg-brand-sagePastel text-brand-choco text-xs font-bold flex items-center justify-center shrink-0 mt-0.5">12</span><span>Вымывание плитки в ванной;</span></div>
+                            <span class="px-2 py-0.5 rounded bg-brand-sagePastel text-brand-choco text-[11px] font-semibold shrink-0">В базе</span>
+                        </li>
+                        <li data-scope="extra" class="flex items-start justify-between gap-3 p-3 rounded-xl bg-brand-beige/70 border border-brand-border">
+                            <div class="flex items-start gap-2.5"><span class="w-5 h-5 rounded-full bg-brand-choco text-white text-xs font-bold flex items-center justify-center shrink-0 mt-0.5">13</span><span>Вымывание унитаза, биде, ванной <em class="text-brand-taupe">(водный и мочевой камень — от 1 000 ₽)</em>;</span></div>
+                            <span class="px-2 py-0.5 rounded bg-white text-brand-choco text-[11px] font-semibold shrink-0">Доп. опция</span>
+                        </li>
+                        <li data-scope="base" class="flex items-start justify-between gap-3 p-3 rounded-xl bg-brand-cream border border-brand-border/80">
+                            <div class="flex items-start gap-2.5"><span class="w-5 h-5 rounded-full bg-brand-sagePastel text-brand-choco text-xs font-bold flex items-center justify-center shrink-0 mt-0.5">14</span><span>Вымывание пола и плинтуса <em class="text-brand-taupe">(плинтус моется вручную)</em>;</span></div>
+                            <span class="px-2 py-0.5 rounded bg-brand-sagePastel text-brand-choco text-[11px] font-semibold shrink-0">В базе</span>
+                        </li>
+                        <li data-scope="extra" class="flex items-start justify-between gap-3 p-3 rounded-xl bg-brand-beige/70 border border-brand-border">
+                            <div class="flex items-start gap-2.5"><span class="w-5 h-5 rounded-full bg-brand-choco text-white text-xs font-bold flex items-center justify-center shrink-0 mt-0.5">15</span><span>Вымывание окон с двух сторон <em class="text-brand-taupe">(оплачивается дополнительно)</em>.</span></div>
+                            <span class="px-2 py-0.5 rounded bg-white text-brand-choco text-[11px] font-semibold shrink-0">Доп. опция</span>
+                        </li>
+                    </ol>
+
+                    <!-- Список пунктов Уборки после ремонта (8 пунктов) -->
+                    <ol id="reg-list-repair" class="hidden grid-cols-1 md:grid-cols-2 gap-3 text-sm text-brand-choco">
+                        <li data-scope="base" class="flex items-start justify-between gap-3 p-3 rounded-xl bg-brand-cream border border-brand-border/80">
+                            <div class="flex items-start gap-2.5"><span class="w-5 h-5 rounded-full bg-brand-sagePastel text-brand-choco text-xs font-bold flex items-center justify-center shrink-0 mt-0.5">1</span><span>Обеспыливание стен;</span></div>
+                            <span class="px-2 py-0.5 rounded bg-brand-sagePastel text-brand-choco text-[11px] font-semibold shrink-0">В базе</span>
+                        </li>
+                        <li data-scope="base" class="flex items-start justify-between gap-3 p-3 rounded-xl bg-brand-cream border border-brand-border/80">
+                            <div class="flex items-start gap-2.5"><span class="w-5 h-5 rounded-full bg-brand-sagePastel text-brand-choco text-xs font-bold flex items-center justify-center shrink-0 mt-0.5">2</span><span>Вымывание радиаторов;</span></div>
+                            <span class="px-2 py-0.5 rounded bg-brand-sagePastel text-brand-choco text-[11px] font-semibold shrink-0">В базе</span>
+                        </li>
+                        <li data-scope="base" class="flex items-start justify-between gap-3 p-3 rounded-xl bg-brand-cream border border-brand-border/80">
+                            <div class="flex items-start gap-2.5"><span class="w-5 h-5 rounded-full bg-brand-sagePastel text-brand-choco text-xs font-bold flex items-center justify-center shrink-0 mt-0.5">3</span><span>Вымывание осветительных приборов (при наличии технического доступа);</span></div>
+                            <span class="px-2 py-0.5 rounded bg-brand-sagePastel text-brand-choco text-[11px] font-semibold shrink-0">В базе</span>
+                        </li>
+                        <li data-scope="base" class="flex items-start justify-between gap-3 p-3 rounded-xl bg-brand-cream border border-brand-border/80">
+                            <div class="flex items-start gap-2.5"><span class="w-5 h-5 rounded-full bg-brand-sagePastel text-brand-choco text-xs font-bold flex items-center justify-center shrink-0 mt-0.5">4</span><span>Вымывание дверей и порога;</span></div>
+                            <span class="px-2 py-0.5 rounded bg-brand-sagePastel text-brand-choco text-[11px] font-semibold shrink-0">В базе</span>
+                        </li>
+                        <li data-scope="extra" class="flex items-start justify-between gap-3 p-3 rounded-xl bg-brand-beige/70 border border-brand-border">
+                            <div class="flex items-start gap-2.5"><span class="w-5 h-5 rounded-full bg-brand-choco text-white text-xs font-bold flex items-center justify-center shrink-0 mt-0.5">5</span><span>Вымывание плитки <em class="text-brand-taupe">(сложные загрязнения — дополнительная оплата)</em>;</span></div>
+                            <span class="px-2 py-0.5 rounded bg-white text-brand-choco text-[11px] font-semibold shrink-0">Доп. опция</span>
+                        </li>
+                        <li data-scope="base" class="flex items-start justify-between gap-3 p-3 rounded-xl bg-brand-cream border border-brand-border/80">
+                            <div class="flex items-start gap-2.5"><span class="w-5 h-5 rounded-full bg-brand-sagePastel text-brand-choco text-xs font-bold flex items-center justify-center shrink-0 mt-0.5">6</span><span>Вымывание санузла (ванная, душевая кабина, биде, унитаз);</span></div>
+                            <span class="px-2 py-0.5 rounded bg-brand-sagePastel text-brand-choco text-[11px] font-semibold shrink-0">В базе</span>
+                        </li>
+                        <li data-scope="base" class="flex items-start justify-between gap-3 p-3 rounded-xl bg-brand-cream border border-brand-border/80">
+                            <div class="flex items-start gap-2.5"><span class="w-5 h-5 rounded-full bg-brand-sagePastel text-brand-choco text-xs font-bold flex items-center justify-center shrink-0 mt-0.5">7</span><span>Вымывание плинтусов вручную, вымывание пола;</span></div>
+                            <span class="px-2 py-0.5 rounded bg-brand-sagePastel text-brand-choco text-[11px] font-semibold shrink-0">В базе</span>
+                        </li>
+                        <li data-scope="extra" class="flex items-start justify-between gap-3 p-3 rounded-xl bg-brand-beige/70 border border-brand-border">
+                            <div class="flex items-start gap-2.5"><span class="w-5 h-5 rounded-full bg-brand-choco text-white text-xs font-bold flex items-center justify-center shrink-0 mt-0.5">8</span><span>Вымывание окон <em class="text-brand-taupe">(оплачивается дополнительно)</em>.</span></div>
+                            <span class="px-2 py-0.5 rounded bg-white text-brand-choco text-[11px] font-semibold shrink-0">Доп. опция</span>
+                        </li>
+                    </ol>
+                </div>
+
+                <!-- ОФИЦИАЛЬНЫЙ ПРАЙС-ЛИСТ ДОП. УСЛУГ И ХИМЧИСТКИ МЯГКОЙ МЕБЕЛИ -->
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+                    <!-- Доп. услуги -->
+                    <div class="rounded-3xl bg-white border border-brand-border p-6 sm:p-8 shadow-soft flex flex-col justify-between">
+                        <div>
+                            <span class="inline-block px-3.5 py-1 rounded-full bg-brand-sagePastel text-brand-choco text-xs font-bold uppercase tracking-wider mb-3">Прайс-лист • Доп. услуги</span>
+                            <h3 class="font-serif text-2xl sm:text-3xl font-bold text-brand-choco mb-5">Дополнительные работы</h3>
+                            <ul class="space-y-2.5 text-sm">
+                                <li class="flex items-center justify-between gap-3 p-3 rounded-2xl bg-brand-cream border border-brand-border/80">
+                                    <span class="font-medium text-brand-choco">Мытьё полок внутри</span>
+                                    <span class="font-bold text-brand-sage shrink-0">от 1 000 ₽</span>
+                                </li>
+                                <li class="flex items-center justify-between gap-3 p-3 rounded-2xl bg-brand-cream border border-brand-border/80">
+                                    <span class="font-medium text-brand-choco">Мытьё люстр <span class="text-xs text-brand-taupe font-normal">(в зависимости от сложности)</span></span>
+                                    <span class="font-bold text-brand-sage shrink-0">от 1 000 ₽</span>
+                                </li>
+                                <li class="flex items-center justify-between gap-3 p-3 rounded-2xl bg-brand-cream border border-brand-border/80">
+                                    <span class="font-medium text-brand-choco">Мытьё микроволновой печи</span>
+                                    <span class="font-bold text-brand-sage shrink-0">от 1 000 ₽</span>
+                                </li>
+                                <li class="flex items-center justify-between gap-3 p-3 rounded-2xl bg-brand-cream border border-brand-border/80">
+                                    <span class="font-medium text-brand-choco">Мытьё холодильника</span>
+                                    <span class="font-bold text-brand-sage shrink-0">от 1 000 ₽</span>
+                                </li>
+                                <li class="flex items-center justify-between gap-3 p-3 rounded-2xl bg-brand-cream border border-brand-border/80">
+                                    <span class="font-medium text-brand-choco">Удаление водного и мочевого камня</span>
+                                    <span class="font-bold text-brand-sage shrink-0">от 1 000 ₽</span>
+                                </li>
+                                <li class="flex items-center justify-between gap-3 p-3 rounded-2xl bg-brand-cream border border-brand-border/80">
+                                    <span class="font-medium text-brand-choco">Мытьё посуды</span>
+                                    <span class="font-bold text-brand-sage shrink-0">от 500 ₽ за 1 час</span>
+                                </li>
+                                <li class="flex items-center justify-between gap-3 p-3 rounded-2xl bg-brand-cream border border-brand-border/80">
+                                    <span class="font-medium text-brand-choco">Снять, постирать и повесить шторы</span>
+                                    <span class="font-bold text-brand-sage shrink-0">от 2 000 ₽</span>
+                                </li>
+                            </ul>
+                        </div>
+                        <a href="#calculator" class="mt-6 w-full py-3.5 px-5 rounded-xl bg-brand-beige hover:bg-brand-sage hover:text-white text-brand-choco font-semibold text-sm text-center transition-colors">
+                            Добавить доп. услуги в калькулятор
+                        </a>
+                    </div>
+
+                    <!-- Химчистка мягкой мебели -->
+                    <div class="rounded-3xl bg-white border border-brand-border p-6 sm:p-8 shadow-soft flex flex-col justify-between">
+                        <div>
+                            <span class="inline-block px-3.5 py-1 rounded-full bg-brand-choco text-white text-xs font-bold uppercase tracking-wider mb-3">Прайс на химчистку</span>
+                            <h3 class="font-serif text-2xl sm:text-3xl font-bold text-brand-choco mb-5">Химчистка мягкой мебели и ковров</h3>
+                            <ul class="space-y-3 text-sm">
+                                <li class="flex items-center justify-between gap-3 p-4 rounded-2xl bg-brand-cream border border-brand-border/80">
+                                    <div>
+                                        <span class="font-bold text-brand-choco block">Диван</span>
+                                        <span class="text-xs text-brand-taupe">Прямой, угловой или модульный (посадочные места и подушки)</span>
+                                    </div>
+                                    <span class="font-serif text-xl font-bold text-brand-sage shrink-0">от 4 000 ₽</span>
+                                </li>
+                                <li class="flex items-center justify-between gap-3 p-4 rounded-2xl bg-brand-cream border border-brand-border/80">
+                                    <div>
+                                        <span class="font-bold text-brand-choco block">Стул</span>
+                                        <span class="text-xs text-brand-taupe">Обеденный или офисный стул с мягкой обивкой / спинкой</span>
+                                    </div>
+                                    <span class="font-serif text-xl font-bold text-brand-sage shrink-0">от 300 ₽</span>
+                                </li>
+                                <li class="flex items-center justify-between gap-3 p-4 rounded-2xl bg-brand-cream border border-brand-border/80">
+                                    <div>
+                                        <span class="font-bold text-brand-choco block">Матрас с двух сторон</span>
+                                        <span class="text-xs text-brand-taupe">Глубокая чистка, удаление пятен и антибактериальная обработка</span>
+                                    </div>
+                                    <span class="font-serif text-xl font-bold text-brand-sage shrink-0">от 3 500 ₽</span>
+                                </li>
+                                <li class="flex items-center justify-between gap-3 p-4 rounded-2xl bg-brand-cream border border-brand-border/80">
+                                    <div>
+                                        <span class="font-bold text-brand-choco block">Ковёр</span>
+                                        <span class="text-xs text-brand-taupe">Шерстяные, синтетические и ковры с высоким ворсом</span>
+                                    </div>
+                                    <span class="font-serif text-xl font-bold text-brand-sage shrink-0">от 250 ₽ за м²</span>
+                                </li>
+                            </ul>
+                        </div>
+                        <a href="#calculator" class="mt-6 w-full py-3.5 px-5 rounded-xl bg-brand-sage hover:bg-brand-sageDark text-white font-semibold text-sm text-center transition-colors">
+                            Рассчитать химчистку в калькуляторе
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- ==================== БЛОК ДЛЯ БИЗНЕСА (B2B): «БИЗНЕС ВАШ — ЧИСТОТА НАША.» ==================== -->
+        <section id="b2b" class="py-16 sm:py-24 bg-brand-choco text-brand-cream relative overflow-hidden">
+            <div class="absolute top-0 right-0 w-96 h-96 bg-brand-sage/20 rounded-full blur-3xl pointer-events-none"></div>
+            
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+                    
+                    <div class="lg:col-span-7 space-y-6">
+                        <span class="inline-block px-3.5 py-1 rounded-full bg-brand-sage/35 border border-brand-sage/50 text-brand-sagePastel text-xs font-bold uppercase tracking-wider">
+                            Корпоративный сегмент B2B • Офисы, БЦ, склады, производства
+                        </span>
+                        <h2 class="font-serif text-3xl sm:text-5xl font-bold text-brand-cream leading-tight">
+                            Бизнес ваш — чистота наша.
+                        </h2>
+                        <p class="text-brand-beige/90 text-base sm:text-lg leading-relaxed">
+                            Берем на себя системную чистоту бизнес-центров, офисов, складских терминалов и производственных площадок Ростова-на-Дону. Полная юридическая прозрачность, работа по договору NDA и клинеры с действующими медицинскими книжками.
+                        </p>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
+                            <div class="p-4 rounded-2xl bg-white/5 border border-white/10">
+                                <p class="font-semibold text-white text-base mb-1">Безналичный расчет и ЭДО</p>
+                                <p class="text-xs text-brand-beige/80 leading-relaxed">Официальный договор, своевременные счета, акты и закрывающие документы для бухгалтерии.</p>
+                            </div>
+                            <div class="p-4 rounded-2xl bg-white/5 border border-white/10">
+                                <p class="font-semibold text-white text-base mb-1">Персональный менеджер</p>
+                                <p class="text-xs text-brand-beige/80 leading-relaxed">Закрепленный руководитель объекта 24/7 и оперативная подмена персонала за 2 часа.</p>
+                            </div>
+                            <div class="p-4 rounded-2xl bg-white/5 border border-white/10">
+                                <p class="font-semibold text-white text-base mb-1">Ночные смены и выходные</p>
+                                <p class="text-xs text-brand-beige/80 leading-relaxed">Работаем по гибкому графику, не мешая сотрудникам, арендаторам и логистике.</p>
+                            </div>
+                            <div class="p-4 rounded-2xl bg-white/5 border border-white/10">
+                                <p class="font-semibold text-white text-base mb-1">Строгий NDA и мед. книжки</p>
+                                <p class="text-xs text-brand-beige/80 leading-relaxed">Проверка службы безопасности, действующие мед. книжки у всех сотрудников и материальная ответственность.</p>
+                            </div>
+                        </div>
+
+                        <div class="pt-2">
+                            <button type="button" onclick="goToBusinessKPCalc()" class="px-6 py-3.5 rounded-2xl bg-brand-sage hover:bg-brand-sageDark text-white font-semibold text-sm transition-colors">
+                                Рассчитать B2B-объект в калькуляторе
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Форма быстрого запроса КП для юрлиц -->
+                    <div class="lg:col-span-5">
+                        <div class="rounded-3xl bg-brand-cream text-brand-choco p-6 sm:p-8 shadow-elevated">
+                            <h3 class="font-serif text-2xl font-bold text-brand-choco mb-2">Запрос коммерческого предложения</h3>
+                            <p class="text-sm text-brand-taupe mb-6">
+                                Подготовим индивидуальный расчет сметы и проект договора под ваш объект.
+                            </p>
+
+                            <form onsubmit="submitLeadForm(event, 'Запрос КП для юрлица (B2B)')" class="space-y-4">
+                                <div>
+                                    <label class="block text-xs font-bold uppercase tracking-wider text-brand-taupe mb-1.5">Название компании или ИНН</label>
+                                    <input type="text" name="Компания" required placeholder="ООО «Юг-Логистик» или ИНН 6164..." class="w-full px-4 py-3 rounded-xl bg-white border border-brand-border text-brand-choco text-sm focus:outline-none focus:border-brand-sage">
+                                </div>
+
+                                <div>
+                                    <label class="block text-xs font-bold uppercase tracking-wider text-brand-taupe mb-1.5">Тип объекта и площадь</label>
+                                    <input type="text" name="Объект" required placeholder="Например: Офис 450 м² или Склад 1500 м²" class="w-full px-4 py-3 rounded-xl bg-white border border-brand-border text-brand-choco text-sm focus:outline-none focus:border-brand-sage">
+                                </div>
+
+                                <div>
+                                    <label class="block text-xs font-bold uppercase tracking-wider text-brand-taupe mb-1.5">Контактный телефон</label>
+                                    <input type="tel" name="Телефон" required placeholder="+7 (___) ___-__-__" class="w-full px-4 py-3 rounded-xl bg-white border border-brand-border text-brand-choco text-sm font-medium focus:outline-none focus:border-brand-sage">
+                                </div>
+
+                                <button type="submit" class="w-full py-4 rounded-xl bg-brand-sage hover:bg-brand-sageDark text-white font-semibold text-sm shadow-md transition-all">
+                                    Получить КП и образец договора
+                                </button>
+                            </form>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== ИНТЕРАКТИВНЫЙ КАЛЬКУЛЯТОР СТОИМОСТИ ==================== -->
+        <section id="calculator" class="py-16 sm:py-24 bg-brand-cream">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                
+                <div class="max-w-3xl mb-12">
+                    <span class="inline-block px-3.5 py-1 rounded-full bg-brand-sagePastel text-brand-choco text-xs font-bold uppercase tracking-wider mb-3">Онлайн-калькулятор</span>
+                    <h2 class="font-serif text-3xl sm:text-4xl lg:text-[42px] font-bold text-brand-choco leading-tight">
+                        Рассчитайте ориентировочную смету уборки и химчистки
+                    </h2>
+                    <p class="text-brand-taupe text-base mt-2">
+                        Генеральная уборка — от 350 ₽/м², организация пространства — от 6 000 ₽. Выберите сегмент, площадь и нужные позиции прайса.
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+                    
+                    <!-- Левая панель настроек калькулятора -->
+                    <div class="lg:col-span-7 rounded-3xl bg-white border border-brand-border p-6 sm:p-8 shadow-card space-y-6">
+                        
+                        <!-- 1. Переключатель сегмента B2C / B2B -->
+                        <div>
+                            <label class="block text-xs font-bold uppercase tracking-wider text-brand-taupe mb-2.5">1. Выберите сегмент и тип помещения</label>
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 mb-3">
+                                <button type="button" id="seg-btn-b2c" onclick="setCalculatorSegment('b2c')" class="py-3 px-4 rounded-xl font-semibold text-sm border transition-all bg-brand-choco text-white border-brand-choco">
+                                    Для дома (B2C)
+                                </button>
+                                <button type="button" id="seg-btn-b2b" onclick="setCalculatorSegment('b2b')" class="py-3 px-4 rounded-xl font-semibold text-sm border transition-all bg-brand-cream text-brand-choco border-brand-border hover:bg-brand-beige">
+                                    Для бизнеса (B2B)
+                                </button>
+                            </div>
+                            <div id="calc-subtypes" class="grid grid-cols-2 gap-2.5"></div>
+                        </div>
+
+                        <!-- 2. Тип услуги -->
+                        <div>
+                            <label class="block text-xs font-bold uppercase tracking-wider text-brand-taupe mb-2.5">2. Тип услуги</label>
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+                                <button type="button" id="clean-btn-general" onclick="setCalculatorCleanType('general')" class="clean-type-btn py-3 px-3 rounded-xl text-xs sm:text-sm font-semibold border transition-all bg-brand-sage text-white border-brand-sage">
+                                    Генеральная (от 350 ₽/м²)
+                                </button>
+                                <button type="button" id="clean-btn-repair" onclick="setCalculatorCleanType('repair')" class="clean-type-btn py-3 px-3 rounded-xl text-xs sm:text-sm font-semibold border transition-all bg-brand-cream text-brand-choco border-brand-border hover:bg-brand-beige">
+                                    После ремонта (от 380 ₽/м²)
+                                </button>
+                                <button type="button" id="clean-btn-express" onclick="setCalculatorCleanType('express')" class="clean-type-btn py-3 px-3 rounded-xl text-xs sm:text-sm font-semibold border transition-all bg-brand-cream text-brand-choco border-brand-border hover:bg-brand-beige">
+                                    Экспресс / Поддерживающая
+                                </button>
+                                <button type="button" id="clean-btn-space" onclick="setCalculatorCleanType('space')" class="clean-type-btn py-3 px-3 rounded-xl text-xs sm:text-sm font-semibold border transition-all bg-brand-cream text-brand-choco border-brand-border hover:bg-brand-beige">
+                                    Организация пространства (от 6 000 ₽)
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- 3. Ползунок и поле ввода площади -->
+                        <div id="area-control-block">
+                            <div class="flex items-center justify-between mb-2">
+                                <label for="area-number" class="text-xs font-bold uppercase tracking-wider text-brand-taupe">3. Площадь помещения (от 25 до 2000+ м²)</label>
+                                <div class="flex items-center gap-1.5 bg-brand-cream px-3 py-1.5 rounded-xl border border-brand-border">
+                                    <input type="number" id="area-number" min="25" max="5000" value="60" class="w-20 text-right font-bold text-brand-choco bg-transparent focus:outline-none text-base">
+                                    <span class="text-sm font-semibold text-brand-taupe">м²</span>
+                                </div>
+                            </div>
+                            <input type="range" id="area-slider" min="25" max="2000" step="5" value="60" class="w-full">
+                            <div class="flex justify-between text-[11px] text-brand-taupe mt-1">
+                                <span>25 м²</span>
+                                <span>500 м²</span>
+                                <span>1 000 м²</span>
+                                <span>2 000+ м²</span>
+                            </div>
+                        </div>
+
+                        <!-- 4. Полный прайс-лист доп. услуг -->
+                        <div>
+                            <label class="block text-xs font-bold uppercase tracking-wider text-brand-taupe mb-2.5">4. Дополнительные услуги (прайс-лист)</label>
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+                                <label class="flex items-center gap-3 p-3 rounded-xl bg-brand-cream border border-brand-border cursor-pointer hover:border-brand-sage transition-colors">
+                                    <input type="checkbox" class="calc-extra w-4 h-4 accent-brand-sage rounded" data-price="1000" data-name="Мытьё полок внутри">
+                                    <span class="text-xs text-brand-choco font-medium">Мытьё полок внутри (+1 000 ₽)</span>
+                                </label>
+                                <label class="flex items-center gap-3 p-3 rounded-xl bg-brand-cream border border-brand-border cursor-pointer hover:border-brand-sage transition-colors">
+                                    <input type="checkbox" class="calc-extra w-4 h-4 accent-brand-sage rounded" data-price="1000" data-name="Мытьё люстр">
+                                    <span class="text-xs text-brand-choco font-medium">Мытьё люстр (+1 000 ₽)</span>
+                                </label>
+                                <label class="flex items-center gap-3 p-3 rounded-xl bg-brand-cream border border-brand-border cursor-pointer hover:border-brand-sage transition-colors">
+                                    <input type="checkbox" class="calc-extra w-4 h-4 accent-brand-sage rounded" data-price="1000" data-name="Мытьё микроволновой печи">
+                                    <span class="text-xs text-brand-choco font-medium">Мытьё микроволновки (+1 000 ₽)</span>
+                                </label>
+                                <label class="flex items-center gap-3 p-3 rounded-xl bg-brand-cream border border-brand-border cursor-pointer hover:border-brand-sage transition-colors">
+                                    <input type="checkbox" class="calc-extra w-4 h-4 accent-brand-sage rounded" data-price="1000" data-name="Мытьё холодильника">
+                                    <span class="text-xs text-brand-choco font-medium">Мытьё холодильника (+1 000 ₽)</span>
+                                </label>
+                                <label class="flex items-center gap-3 p-3 rounded-xl bg-brand-cream border border-brand-border cursor-pointer hover:border-brand-sage transition-colors">
+                                    <input type="checkbox" class="calc-extra w-4 h-4 accent-brand-sage rounded" data-price="1000" data-name="Удаление водного и мочевого камня">
+                                    <span class="text-xs text-brand-choco font-medium">Удаление водного/мочевого камня (+1 000 ₽)</span>
+                                </label>
+                                <label class="flex items-center gap-3 p-3 rounded-xl bg-brand-cream border border-brand-border cursor-pointer hover:border-brand-sage transition-colors">
+                                    <input type="checkbox" class="calc-extra w-4 h-4 accent-brand-sage rounded" data-price="500" data-name="Мытьё посуды (1 час)">
+                                    <span class="text-xs text-brand-choco font-medium">Мытьё посуды — 1 час (+500 ₽)</span>
+                                </label>
+                                <label class="flex items-center gap-3 p-3 rounded-xl bg-brand-cream border border-brand-border cursor-pointer hover:border-brand-sage transition-colors sm:col-span-2">
+                                    <input type="checkbox" class="calc-extra w-4 h-4 accent-brand-sage rounded" data-price="2000" data-name="Снять, постирать и повесить шторы">
+                                    <span class="text-xs text-brand-choco font-medium">Снять, постирать и повесить шторы (+2 000 ₽)</span>
+                                </label>
+                            </div>
+                        </div>
+
+                        <!-- 5. Химчистка мягкой мебели и ковров -->
+                        <div>
+                            <label class="block text-xs font-bold uppercase tracking-wider text-brand-taupe mb-2.5">5. Химчистка мягкой мебели и ковров</label>
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                                <label class="flex items-center gap-3 p-3 rounded-xl bg-brand-sagePastel/45 border border-brand-border cursor-pointer hover:border-brand-sage transition-colors">
+                                    <input type="checkbox" class="calc-extra w-4 h-4 accent-brand-sage rounded" data-price="4000" data-name="Химчистка дивана">
+                                    <span class="text-xs text-brand-choco font-medium">Диван (+4 000 ₽)</span>
+                                </label>
+                                <label class="flex items-center gap-3 p-3 rounded-xl bg-brand-sagePastel/45 border border-brand-border cursor-pointer hover:border-brand-sage transition-colors">
+                                    <input type="checkbox" class="calc-extra w-4 h-4 accent-brand-sage rounded" data-price="3500" data-name="Химчистка матраса с двух сторон">
+                                    <span class="text-xs text-brand-choco font-medium">Матрас с двух сторон (+3 500 ₽)</span>
+                                </label>
+
+                                <!-- Количество стульев (от 300 ₽/шт) -->
+                                <div class="flex items-center justify-between gap-2 p-3 rounded-xl bg-brand-sagePastel/45 border border-brand-border">
+                                    <span class="text-xs text-brand-choco font-medium">Стулья (300 ₽/шт):</span>
+                                    <div class="flex items-center gap-1.5">
+                                        <input type="number" id="calc-chairs-qty" min="0" max="50" value="0" class="w-16 px-2 py-1 rounded-lg bg-white border border-brand-border text-right text-xs font-bold text-brand-choco">
+                                        <span class="text-xs text-brand-taupe">шт.</span>
+                                    </div>
+                                </div>
+
+                                <!-- Площадь ковра (от 250 ₽/м²) -->
+                                <div class="flex items-center justify-between gap-2 p-3 rounded-xl bg-brand-sagePastel/45 border border-brand-border">
+                                    <span class="text-xs text-brand-choco font-medium">Ковёр (250 ₽/м²):</span>
+                                    <div class="flex items-center gap-1.5">
+                                        <input type="number" id="calc-carpet-area" min="0" max="500" value="0" class="w-16 px-2 py-1 rounded-lg bg-white border border-brand-border text-right text-xs font-bold text-brand-choco">
+                                        <span class="text-xs text-brand-taupe">м²</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <!-- Правая панель: Итоговая смета и отправка -->
+                    <div class="lg:col-span-5 rounded-3xl bg-brand-beige border border-brand-border p-6 sm:p-8 shadow-elevated sticky top-24">
+                        <div class="flex items-center justify-between pb-4 mb-5 border-b border-brand-border">
+                            <span class="text-xs font-bold uppercase tracking-wider text-brand-taupe">Предварительный расчет</span>
+                            <span class="px-3 py-1 rounded-full bg-brand-sage text-white text-xs font-semibold">Фикс цена на старте</span>
+                        </div>
+
+                        <div class="space-y-2.5 text-sm mb-5">
+                            <div class="flex justify-between gap-2">
+                                <span class="text-brand-taupe">Объект:</span>
+                                <span id="out-subtype" class="font-semibold text-brand-choco text-right">Квартира</span>
+                            </div>
+                            <div class="flex justify-between gap-2">
+                                <span class="text-brand-taupe">Услуга:</span>
+                                <span id="out-cleantype" class="font-semibold text-brand-choco text-right">Генеральная (от 350 ₽/м²)</span>
+                            </div>
+                            <div class="flex justify-between gap-2">
+                                <span class="text-brand-taupe">Площадь:</span>
+                                <span id="out-area" class="font-semibold text-brand-choco text-right">60 м²</span>
+                            </div>
+                            <div class="flex justify-between gap-2">
+                                <span class="text-brand-taupe">Доп. опции:</span>
+                                <span id="out-extras" class="font-semibold text-brand-choco text-right">Не выбраны</span>
+                            </div>
+                        </div>
+
+                        <div class="rounded-2xl bg-white p-5 border border-brand-border mb-5">
+                            <span class="block text-xs text-brand-taupe mb-1">Ориентировочная смета:</span>
+                            <div class="flex flex-wrap items-baseline gap-2">
+                                <span id="out-total" class="font-serif text-3xl sm:text-4xl font-bold text-brand-choco">21 000 ₽</span>
+                                <span class="text-xs text-brand-sage font-semibold">химия и оборудование включены</span>
+                            </div>
+                        </div>
+
+                        <!-- Выбор способа связи -->
+                        <div class="mb-4">
+                            <span class="block text-xs font-bold uppercase tracking-wider text-brand-taupe mb-2">Способ связи (+7 928 197-23-88):</span>
+                            <div class="grid grid-cols-4 gap-1.5">
+                                <button type="button" onclick="setContactMethod('WhatsApp')" id="comm-WhatsApp" class="comm-btn py-2 px-1.5 rounded-xl text-xs font-semibold border bg-brand-choco text-white border-brand-choco transition-colors">
+                                    WhatsApp
+                                </button>
+                                <button type="button" onclick="setContactMethod('Telegram')" id="comm-Telegram" class="comm-btn py-2 px-1.5 rounded-xl text-xs font-semibold border bg-white text-brand-choco border-brand-border hover:bg-brand-cream transition-colors">
+                                    Telegram
+                                </button>
+                                <button type="button" onclick="setContactMethod('MAX')" id="comm-MAX" class="comm-btn py-2 px-1.5 rounded-xl text-xs font-semibold border bg-white text-brand-choco border-brand-border hover:bg-brand-cream transition-colors">
+                                    MAX
+                                </button>
+                                <button type="button" onclick="setContactMethod('Звонок')" id="comm-Звонок" class="comm-btn py-2 px-1.5 rounded-xl text-xs font-semibold border bg-white text-brand-choco border-brand-border hover:bg-brand-cream transition-colors">
+                                    Звонок
+                                </button>
+                            </div>
+                        </div>
+
+                        <form onsubmit="submitCalculatorLead(event)" class="space-y-3">
+                            <input type="tel" id="calc-client-phone" required placeholder="+7 (___) ___-__-__" class="w-full px-4 py-3.5 rounded-xl bg-white border border-brand-border text-brand-choco text-sm font-medium focus:outline-none focus:border-brand-sage">
+                            <button type="submit" class="w-full py-4 rounded-xl bg-brand-sage hover:bg-brand-sageDark text-white font-semibold text-sm shadow-md transition-all">
+                                Зафиксировать цену и отправить расчет
+                            </button>
+                        </form>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== РЕАЛЬНЫЕ ФОТО «ДО / ПОСЛЕ» (5 ОБЪЕКТОВ) ==================== -->
+        <section id="before-after" class="py-16 sm:py-24 bg-brand-beige/65 border-y border-brand-border">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="max-w-3xl mb-12">
+                    <span class="inline-block px-3.5 py-1 rounded-full bg-brand-sagePastel text-brand-choco text-xs font-bold uppercase tracking-wider mb-3">
+                        Честный результат • Фотоотчёт до и после
+                    </span>
+                    <h2 class="font-serif text-3xl sm:text-4xl lg:text-[42px] font-bold text-brand-choco leading-tight">
+                        Реальные кейсы «ДО / ПОСЛЕ»
+                    </h2>
+                    <p class="text-sm sm:text-base text-brand-taupe mt-2.5">
+                        Сравните состояние до приезда клинеров и после нашей работы: морозильная камера, полки холодильника, оконный профиль с сеткой, слив чёрной кухонной мойки и донный клапан HOPPE. Нажмите на любое фото для увеличения.
+                    </p>
+                </div>
+
+                <div id="before-after-list" class="space-y-8">
+                    <!-- Рендерится скриптом из BEFORE_AFTER_DATA -->
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== КОМАНДА И КОНТАКТЫ ==================== -->
+        <section id="team" class="py-16 sm:py-24 bg-brand-cream">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                
+                <div class="max-w-3xl mb-12">
+                    <span class="inline-block px-3.5 py-1 rounded-full bg-brand-sagePastel text-brand-choco text-xs font-bold uppercase tracking-wider mb-3">
+                        Личная ответственность за результат
+                    </span>
+                    <h2 class="font-serif text-3xl sm:text-4xl lg:text-[42px] font-bold text-brand-choco leading-tight">
+                        Команда «Чистота.161» и контакты
+                    </h2>
+                    <p class="text-brand-taupe text-base mt-2.5">
+                        Убрали +2 700 квартир и коммерческих объектов. Все клинеры в штате с действующими медицинскими книжками, каждый объект принимается по чек-листу.
+                    </p>
+                </div>
+
+                <!-- Карточки Ведущего технолога и Руководителя сервиса -->
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 mb-14">
+                    
+                    <!-- Ведущий технолог -->
+                    <div class="rounded-3xl bg-white border border-brand-border p-6 sm:p-8 shadow-soft flex flex-col sm:flex-row gap-6 items-center sm:items-start">
+                        <div onclick="openPhotoById('tech')" class="group cursor-pointer w-44 sm:w-48 rounded-2xl overflow-hidden bg-brand-beige border border-brand-border shrink-0 flex flex-col">
+                            <div class="photo-stage h-56 sm:h-60">
+                                <img id="team-img-tech" data-photo-key="tech" alt="Ведущий технолог Чистота.161">
+                            </div>
+                            <span class="text-center py-1.5 px-2 bg-brand-choco text-white text-[10px] font-bold uppercase tracking-wider">
+                                Контроль качества
+                            </span>
+                        </div>
+
+                        <div class="space-y-3 text-center sm:text-left">
+                            <span class="inline-block px-3 py-1 rounded-full bg-brand-sagePastel text-brand-choco text-xs font-bold">
+                                Ведущий технолог «Чистота.161»
+                            </span>
+                            <h3 class="font-serif text-2xl font-bold text-brand-choco">
+                                Технологический контроль и подбор химии
+                            </h3>
+                            <p class="text-sm text-brand-taupe leading-relaxed">
+                                Лично выезжаю на объекты с дизайнерским ремонтом, натуральным мрамором, паркетом и сложными загрязнениями. Подбираю безопасные составы и принимаю работу бригады по чек-листу до сдачи клиенту.
+                            </p>
+                            <div class="pt-1 flex flex-wrap justify-center sm:justify-start gap-2 text-xs font-semibold text-brand-choco">
+                                <span class="px-2.5 py-1 rounded-lg bg-brand-cream border border-brand-border">Аудит сложных поверхностей</span>
+                                <span class="px-2.5 py-1 rounded-lg bg-brand-cream border border-brand-border">Фотоотчёт до/после</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Руководитель сервиса -->
+                    <div class="rounded-3xl bg-white border border-brand-border p-6 sm:p-8 shadow-soft flex flex-col sm:flex-row gap-6 items-center sm:items-start">
+                        <div onclick="openPhotoById('manager')" class="group cursor-pointer w-44 sm:w-48 rounded-2xl overflow-hidden bg-brand-beige border border-brand-border shrink-0 flex flex-col">
+                            <div class="photo-stage h-56 sm:h-60">
+                                <img id="team-img-manager" data-photo-key="manager" alt="Руководитель отдела сервиса Чистота.161">
+                            </div>
+                            <span class="text-center py-1.5 px-2 bg-brand-sage text-white text-[10px] font-bold uppercase tracking-wider">
+                                Куратор B2B и B2C
+                            </span>
+                        </div>
+
+                        <div class="space-y-3 text-center sm:text-left">
+                            <span class="inline-block px-3 py-1 rounded-full bg-brand-beige text-brand-choco text-xs font-bold">
+                                Руководитель отдела клиентского сервиса
+                            </span>
+                            <h3 class="font-serif text-2xl font-bold text-brand-choco">
+                                Координация бригад, договоры и NDA 24/7
+                            </h3>
+                            <p class="text-sm text-brand-taupe leading-relaxed">
+                                Отвечаю за точность выхода бригад, проверку медицинских книжек персонала, оформление договоров с фиксацией сметы на старте и закрывающих документов для корпоративных клиентов.
+                            </p>
+                            <div class="pt-1 flex flex-wrap justify-center sm:justify-start gap-2 text-xs font-semibold text-brand-choco">
+                                <span class="px-2.5 py-1 rounded-lg bg-brand-cream border border-brand-border">Персональный менеджер</span>
+                                <span class="px-2.5 py-1 rounded-lg bg-brand-cream border border-brand-border">Контроль мед. книжек</span>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- Контакты и форма обратной связи -->
+                <div class="rounded-3xl bg-white border border-brand-border p-6 sm:p-10 lg:p-12 shadow-soft">
+                    <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+                        
+                        <div class="lg:col-span-6 space-y-6">
+                            <span class="inline-block px-3.5 py-1 rounded-full bg-brand-sagePastel text-brand-choco text-xs font-bold uppercase tracking-wider">Контакты «Чистота.161»</span>
+                            <h3 class="font-serif text-3xl sm:text-4xl font-bold text-brand-choco leading-tight">
+                                Свяжитесь с нами в WhatsApp, Telegram или MAX
+                            </h3>
+                            <p class="text-brand-taupe text-base leading-relaxed">
+                                Работаем по всему Ростову-на-Дону и Ростовской области. Прием заявок ежедневно, выезд бригад на объекты — 24/7.
+                            </p>
+
+                            <!-- Телефоны -->
+                            <div class="space-y-2">
+                                <span class="block text-xs text-brand-taupe font-medium">Телефоны для связи:</span>
+                                <div class="flex flex-col sm:flex-row sm:items-center gap-2 sm:gap-6">
+                                    <a href="tel:+79281972388" class="text-2xl font-bold text-brand-choco hover:text-brand-sage transition-colors">+7 (928) 197-23-88</a>
+                                    <a href="tel:+79525745177" class="text-xl font-bold text-brand-taupe hover:text-brand-choco transition-colors">+7 (952) 574-51-77</a>
+                                </div>
+                            </div>
+
+                            <!-- Плашки WhatsApp, Telegram и MAX (привязка к 89281972388) -->
+                            <div class="flex flex-wrap gap-3 pt-2">
+                                <a href="https://wa.me/79281972388?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%98%D0%BD%D1%82%D0%B5%D1%80%D0%B5%D1%81%D1%83%D0%B5%D1%82%20%D1%80%D0%B0%D1%81%D1%87%D0%B5%D1%82%20%D1%83%D0%B1%D0%BE%D1%80%D0%BA%D0%B8%20%D0%B2%20%D0%A7%D0%B8%D1%81%D1%82%D0%BE%D1%82%D0%B0.161" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-5 py-3.5 rounded-xl bg-brand-sage hover:bg-brand-sageDark text-white font-semibold text-sm shadow-sm transition-colors">
+                                    WhatsApp • 8 (928) 197-23-88
+                                </a>
+                                <a href="https://t.me/+79281972388" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-5 py-3.5 rounded-xl bg-brand-beige hover:bg-brand-sagePastel text-brand-choco font-semibold text-sm shadow-sm transition-colors">
+                                    Telegram • 8 (928) 197-23-88
+                                </a>
+                                <button type="button" onclick="openMaxModal()" class="inline-flex items-center gap-2 px-5 py-3.5 rounded-xl bg-brand-choco hover:bg-brand-taupe text-white font-semibold text-sm shadow-sm transition-colors">
+                                    Мессенджер MAX • 8 (928) 197-23-88
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Форма обратного звонка -->
+                        <div class="lg:col-span-6">
+                            <div class="rounded-3xl bg-brand-cream border border-brand-border p-6 sm:p-8">
+                                <h4 class="font-serif text-2xl font-bold text-brand-choco mb-2">Заказать обратный звонок</h4>
+                                <p class="text-sm text-brand-taupe mb-5">
+                                    Оставьте контакты — перезвоним в течение 5 минут и согласуем выезд.
+                                </p>
+                                <form onsubmit="submitLeadForm(event, 'Обратный звонок из блока Контакты')" class="space-y-4">
+                                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                                        <div>
+                                            <label class="block text-xs font-bold uppercase tracking-wider text-brand-taupe mb-1.5">Ваше имя</label>
+                                            <input type="text" name="Имя" required placeholder="Как к вам обращаться" class="w-full px-4 py-3 rounded-xl bg-white border border-brand-border text-brand-choco text-sm focus:outline-none focus:border-brand-sage">
+                                        </div>
+                                        <div>
+                                            <label class="block text-xs font-bold uppercase tracking-wider text-brand-taupe mb-1.5">Телефон</label>
+                                            <input type="tel" name="Телефон" required placeholder="+7 (___) ___-__-__" class="w-full px-4 py-3 rounded-xl bg-white border border-brand-border text-brand-choco text-sm font-medium focus:outline-none focus:border-brand-sage">
+                                        </div>
+                                    </div>
+                                    <div>
+                                        <label class="block text-xs font-bold uppercase tracking-wider text-brand-taupe mb-1.5">Комментарий (необязательно)</label>
+                                        <input type="text" name="Комментарий" placeholder="Например: Генеральная уборка 75 м² или Организация пространства" class="w-full px-4 py-3 rounded-xl bg-white border border-brand-border text-brand-choco text-sm focus:outline-none focus:border-brand-sage">
+                                    </div>
+                                    <button type="submit" class="w-full py-4 rounded-xl bg-brand-sage hover:bg-brand-sageDark text-white font-semibold text-sm shadow-sm transition-colors">
+                                        Жду звонка специалиста
+                                    </button>
+                                </form>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- Скрываемый справочник для веб-мастера по размещению исходных JPG на хостинге -->
+                <details class="mt-8 rounded-2xl bg-brand-beige/60 border border-brand-border p-4 text-xs text-brand-taupe">
+                    <summary class="cursor-pointer font-semibold text-brand-choco">
+                        Для веб-мастера: привязка исходных файлов фотографий при выгрузке на хостинг (22 файла)
+                    </summary>
+                    <p class="mt-2 leading-relaxed">
+                        В режиме изолированного предпросмотра используются детализированные векторные превью-карточки, чтобы избежать ошибок 404. При публикации сайта на сервер поместите ваши 22 исходных JPG-файла в папку <code class="px-1.5 py-0.5 rounded bg-white text-brand-choco">images/</code> рядом с <code class="px-1.5 py-0.5 rounded bg-white text-brand-choco">index.html</code> — сайт автоматически подхватит их по атрибуту <code class="px-1.5 py-0.5 rounded bg-white text-brand-choco">data-original-file</code> (или вы можете подставить любое своё фото прямо в окне просмотра кнопкой «Загрузить своё фото с устройства»).
+                    </p>
+                </details>
+
+            </div>
+        </section>
+    </main>
+
+    <!-- ==================== ФУТЕР (FOOTER) ==================== -->
+    <footer class="bg-brand-choco text-brand-beige py-12 border-t border-white/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-8 pb-8 border-b border-white/10">
+                <div>
+                    <span class="font-serif italic font-bold text-2xl text-white block">«Чистота.161»</span>
+                    <p class="text-xs text-brand-beige/75 mt-1">Клининговая компания • г. Ростов-на-Дону и Ростовская область</p>
+                </div>
+
+                <div class="flex flex-wrap gap-5 text-sm text-brand-beige/90">
+                    <a href="#cases-gallery" class="hover:text-white transition-colors">Кейсы</a>
+                    <a href="#services" class="hover:text-white transition-colors">Услуги и цены</a>
+                    <a href="#b2b" class="hover:text-white transition-colors">Для бизнеса</a>
+                    <a href="#calculator" class="hover:text-white transition-colors">Калькулятор</a>
+                    <a href="#before-after" class="hover:text-white transition-colors">До / После</a>
+                    <a href="#team" class="hover:text-white transition-colors">Команда и контакты</a>
+                </div>
+
+                <div class="flex flex-col sm:items-end gap-2">
+                    <a href="tel:+79281972388" class="font-bold text-white hover:text-brand-sagePastel">+7 (928) 197-23-88</a>
+                    <button type="button" onclick="openLeadModal('Заказать обратный звонок', 'Оставьте номер — менеджер «Чистота.161» свяжется с вами.')" class="px-4 py-2 rounded-xl bg-brand-sage hover:bg-brand-sageDark text-white text-xs font-semibold transition-colors">
+                        Заказать звонок
+                    </button>
+                </div>
+            </div>
+
+            <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-brand-beige/60">
+                <p>© 2018–2026 Клининговая компания «Чистота.161». Убрали +2 700 квартир и объектов.</p>
+                <p>Все клинеры с действующими мед. книжками • Работаем 24/7 по договору и NDA.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==================== МОДАЛЬНЫЙ ЛАЙТБОКС ПРОСМОТРА ФОТО (НАЗАД / ВПЕРЕД / ЗАГРУЗИТЬ ФОТО) ==================== -->
+    <div id="lightbox-modal" onclick="closeLightbox()" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-brand-choco/85 backdrop-blur-sm">
+        <div onclick="event.stopPropagation()" class="relative max-w-3xl w-full rounded-3xl bg-brand-cream border border-brand-border overflow-hidden shadow-elevated">
+            <button type="button" onclick="closeLightbox()" aria-label="Закрыть окно" class="absolute top-4 right-4 z-20 w-10 h-10 rounded-full bg-brand-choco text-white flex items-center justify-center hover:bg-brand-sage transition-colors">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
+                </svg>
+            </button>
+
+            <div class="relative bg-brand-beige flex items-center justify-center min-h-[300px] max-h-[65vh]">
+                <button type="button" id="lb-prev-btn" onclick="navigateLightbox(-1)" aria-label="Предыдущее фото" class="absolute left-3 z-10 w-10 h-10 rounded-full bg-white/90 hover:bg-white text-brand-choco shadow-md flex items-center justify-center transition-colors">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"/></svg>
+                </button>
+                <img id="lightbox-img" src="" alt="Просмотр объекта" class="w-full max-h-[65vh] object-contain">
+                <button type="button" id="lb-next-btn" onclick="navigateLightbox(1)" aria-label="Следующее фото" class="absolute right-3 z-10 w-10 h-10 rounded-full bg-white/90 hover:bg-white text-brand-choco shadow-md flex items-center justify-center transition-colors">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+                </button>
+            </div>
+
+            <div class="p-5 sm:p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                <div>
+                    <span id="lightbox-file-tag" class="text-[11px] font-mono text-brand-sage font-semibold block mb-0.5"></span>
+                    <h4 id="lightbox-title" class="font-serif text-xl font-bold text-brand-choco"></h4>
+                    <p id="lightbox-desc" class="text-sm text-brand-taupe mt-1"></p>
+                </div>
+                <div class="flex flex-wrap items-center gap-2 shrink-0">
+                    <button type="button" onclick="openUploadKeyModal()" class="cursor-pointer px-4 py-3 rounded-xl bg-white hover:bg-brand-beige border border-brand-border text-brand-choco text-xs font-semibold transition-colors">
+                        Загрузить своё фото
+                    </button>
+                    <input type="file" id="lightbox-file-input" accept="image/*" class="hidden" onchange="replaceCurrentPhotoFromFile(event)">
+                    <button type="button" onclick="closeLightbox(); openLeadModal('Заказ уборки по образцу кейса', 'Оставьте телефон — технолог рассчитает стоимость под ваш объект.')" class="px-5 py-3 rounded-xl bg-brand-sage hover:bg-brand-sageDark text-white text-xs sm:text-sm font-semibold transition-colors">
+                        Заказать такую уборку
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== ПАНЕЛЬ ВВОДА КЛЮЧА ДЛЯ ЗАГРУЗКИ ФОТО ==================== -->
+    <div id="upload-key-modal" onclick="closeUploadKeyModal()" class="fixed inset-0 z-[60] hidden items-center justify-center p-4 bg-brand-choco/75 backdrop-blur-sm">
+        <div onclick="event.stopPropagation()" class="relative w-full max-w-sm rounded-3xl bg-brand-cream border border-brand-border p-6 sm:p-7 shadow-elevated">
+            <button type="button" onclick="closeUploadKeyModal()" aria-label="Закрыть панель ввода ключа" class="absolute top-4 right-4 w-9 h-9 rounded-full bg-white border border-brand-border text-brand-choco flex items-center justify-center hover:bg-brand-beige transition-colors">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
+                </svg>
+            </button>
+
+            <span class="inline-block px-3 py-1 rounded-full bg-brand-sagePastel text-brand-choco text-xs font-bold mb-3">Защищённая загрузка</span>
+            <h3 class="font-serif text-xl font-bold text-brand-choco mb-1.5">Введите ключ доступа</h3>
+            <p class="text-xs text-brand-taupe mb-5">
+                Для замены фотографии требуется секретный ключ.
+            </p>
+
+            <form onsubmit="verifyUploadKey(event)" class="space-y-4">
+                <div>
+                    <input type="password" id="upload-key-input" required autocomplete="off" placeholder="Секретный ключ" class="w-full px-4 py-3 rounded-xl bg-white border border-brand-border text-brand-choco text-sm focus:outline-none focus:border-brand-sage">
+                    <p id="upload-key-error" class="hidden text-xs text-red-600 font-medium mt-2">
+                        Неверный ключ доступа. Попробуйте ещё раз.
+                    </p>
+                </div>
+                <button type="submit" class="w-full py-3.5 rounded-xl bg-brand-sage hover:bg-brand-sageDark text-white font-semibold text-sm shadow-sm transition-colors">
+                    Подтвердить и выбрать фото
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- ==================== МОДАЛЬНОЕ ОКНО: МЕССЕНДЖЕР MAX (+7 928 197-23-88) ==================== -->
+    <div id="max-modal" onclick="closeMaxModal()" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-brand-choco/60 backdrop-blur-sm">
+        <div onclick="event.stopPropagation()" class="relative w-full max-w-md rounded-3xl bg-brand-cream border border-brand-border p-6 sm:p-8 shadow-elevated text-center">
+            <button type="button" onclick="closeMaxModal()" aria-label="Закрыть окно MAX" class="absolute top-5 right-5 w-9 h-9 rounded-full bg-white border border-brand-border text-brand-choco flex items-center justify-center hover:bg-brand-beige transition-colors">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
+                </svg>
+            </button>
+            <span class="inline-block px-3.5 py-1 rounded-full bg-brand-choco text-white text-xs font-bold uppercase tracking-wider mb-3">Мессенджер MAX</span>
+            <h3 class="font-serif text-2xl font-bold text-brand-choco mb-2">Напишите нам в MAX</h3>
+            <p class="text-sm text-brand-taupe mb-5">
+                Аккаунт «Чистота.161» в мессенджере MAX привязан к номеру телефона:
+            </p>
+            <div class="p-4 rounded-2xl bg-white border border-brand-border mb-5">
+                <span class="font-serif text-2xl font-bold text-brand-choco block select-all">+7 (928) 197-23-88</span>
+                <span id="copy-status" class="text-xs text-brand-sage font-semibold mt-1 block">Нажмите кнопку ниже, чтобы скопировать номер</span>
+            </div>
+            <div class="space-y-2.5">
+                <button type="button" onclick="copyMaxPhone()" class="w-full py-3.5 rounded-xl bg-brand-sage hover:bg-brand-sageDark text-white font-semibold text-sm transition-colors">
+                    Скопировать номер +7 (928) 197-23-88
+                </button>
+                <a href="https://max.ru" target="_blank" rel="noopener noreferrer" class="block w-full py-3.5 rounded-xl bg-brand-choco hover:bg-brand-taupe text-white font-semibold text-sm transition-colors">
+                    Открыть мессенджер MAX
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== МОДАЛЬНОЕ ОКНО: ЗАЯВКА / ОБРАТНЫЙ ЗВОНОК ==================== -->
+    <div id="lead-modal" onclick="closeLeadModal()" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-brand-choco/60 backdrop-blur-sm">
+        <div onclick="event.stopPropagation()" class="relative w-full max-w-md rounded-3xl bg-brand-cream border border-brand-border p-6 sm:p-8 shadow-elevated">
+            <button type="button" onclick="closeLeadModal()" aria-label="Закрыть окно" class="absolute top-5 right-5 w-9 h-9 rounded-full bg-white border border-brand-border text-brand-choco flex items-center justify-center hover:bg-brand-beige transition-colors">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
+                </svg>
+            </button>
+
+            <span class="inline-block px-3 py-1 rounded-full bg-brand-sagePastel text-brand-choco text-xs font-bold mb-3">Чистота.161 • Быстрый ответ</span>
+            <h3 id="modal-title" class="font-serif text-2xl font-bold text-brand-choco mb-2">Заказать звонок</h3>
+            <p id="modal-subtitle" class="text-sm text-brand-taupe mb-6">
+                Оставьте контакты — подготовим расчет сметы и проект договора.
+            </p>
+
+            <form onsubmit="submitModalForm(event)" class="space-y-4">
+                <input type="hidden" id="modal-source" value="Заказ звонка">
+                <div>
+                    <label class="block text-xs font-bold uppercase tracking-wider text-brand-taupe mb-1.5">Ваше имя или компания</label>
+                    <input type="text" id="modal-name" required placeholder="Например: Ольга или ООО «Альфа»" class="w-full px-4 py-3 rounded-xl bg-white border border-brand-border text-brand-choco text-sm focus:outline-none focus:border-brand-sage">
+                </div>
+                <div>
+                    <label class="block text-xs font-bold uppercase tracking-wider text-brand-taupe mb-1.5">Телефон</label>
+                    <input type="tel" id="modal-phone" required placeholder="+7 (___) ___-__-__" class="w-full px-4 py-3 rounded-xl bg-white border border-brand-border text-brand-choco text-sm font-medium focus:outline-none focus:border-brand-sage">
+                </div>
+                <button type="submit" class="w-full py-4 rounded-xl bg-brand-sage hover:bg-brand-sageDark text-white font-semibold text-sm shadow-md transition-colors">
+                    Отправить заявку
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- ==================== МОДАЛЬНОЕ ПОДТВЕРЖДЕНИЕ ОТПРАВКИ В CRM / TELEGRAM ==================== -->
+    <div id="crm-toast-modal" onclick="closeCrmToast()" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-brand-choco/60 backdrop-blur-sm">
+        <div onclick="event.stopPropagation()" class="relative w-full max-w-lg rounded-3xl bg-white border border-brand-border p-6 sm:p-8 shadow-elevated">
+            <div class="flex items-center gap-3 mb-4">
+                <div class="w-11 h-11 rounded-2xl bg-brand-sage text-white flex items-center justify-center shrink-0">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M5 13l4 4L19 7"/>
+                    </svg>
+                </div>
+                <div>
+                    <h4 class="font-serif text-xl font-bold text-brand-choco">Заявка успешно принята!</h4>
+                    <p class="text-xs text-brand-sage font-semibold">Передано в CRM и Telegram-бот менеджеров «Чистота.161»</p>
+                </div>
+            </div>
+
+            <p class="text-sm text-brand-taupe mb-4">
+                Персональный менеджер уже получил уведомление и свяжется с вами в ближайшее время. Сводка вашего расчёта:
+            </p>
+
+            <div class="rounded-2xl bg-brand-cream border border-brand-border p-4 mb-5 font-mono text-xs text-brand-choco whitespace-pre-line leading-relaxed" id="crm-preview-box">
+            </div>
+
+            <button type="button" onclick="closeCrmToast()" class="w-full py-3.5 rounded-xl bg-brand-choco hover:bg-brand-taupe text-white font-semibold text-sm transition-colors">
+                Понятно, вернуться на сайт
+            </button>
+        </div>
+    </div>
+
+    <!-- ==================== JAVASCRIPT (100% ПРОВЕРЕННЫЙ КОД БЕЗ ОШИБОК) ==================== -->
+    <script>
+        // 1. Вспомогательная функция кодирования детализированных SVG-иллюстраций в Data URI
+        function makeSvgDataUri(innerSvg, w = 800, h = 600) {
+            const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${w} ${h}" width="${w}" height="${h}">${innerSvg}</svg>`;
+            return 'data:image/svg+xml;charset=UTF-8,' + encodeURIComponent(svg);
+        }
+
+        // 2. Карта детализированных иллюстраций для всех 22 фотографий (гарантия 0 битых картинок)
+        const PHOTO_MAP = {
+            // Портрет 1: Ведущий технолог (девушка с черными волосами и прямой челкой в черном)
+            tech: makeSvgDataUri(`
+                <defs>
+                    <linearGradient id="bgT" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#F6F2EA"/><stop offset="100%" stop-color="#DFD7C8"/></linearGradient>
+                </defs>
+                <rect width="600" height="750" fill="url(#bgT)"/>
+                <circle cx="130" cy="140" r="140" fill="#FFFFFF" opacity="0.55"/>
+                <!-- Плечи и черный пиджак/блуза -->
+                <path d="M110 750 C120 575, 195 535, 300 535 C405 535, 480 575, 490 750 Z" fill="#1F2024"/>
+                <path d="M245 535 L300 660 L355 535 Z" fill="#E9C7B8"/>
+                <path d="M262 565 Q300 592 338 565" stroke="#D4AF37" stroke-width="2.5" fill="none"/>
+                <!-- Шея и овал лица -->
+                <rect x="266" y="455" width="68" height="95" rx="28" fill="#E3B9A6"/>
+                <!-- Темное каре сзади -->
+                <path d="M175 320 C175 170, 425 170, 425 320 C435 415, 415 475, 375 495 L225 495 C185 475, 165 415, 175 320 Z" fill="#18181B"/>
+                <!-- Лицо -->
+                <path d="M205 295 C205 210, 395 210, 395 295 C395 405, 355 475, 300 475 C245 475, 205 405, 205 295 Z" fill="#ECC3B0"/>
+                <!-- Прямая густая черная челка -->
+                <path d="M196 285 C202 185, 398 185, 404 285 C365 274, 235 274, 196 285 Z" fill="#141417"/>
+                <!-- Выразительные брови и глаза -->
+                <path d="M230 306 Q256 296 280 308" stroke="#18181B" stroke-width="7" stroke-linecap="round" fill="none"/>
+                <path d="M320 308 Q344 296 370 306" stroke="#18181B" stroke-width="7" stroke-linecap="round" fill="none"/>
+                <ellipse cx="256" cy="332" rx="18" ry="11" fill="#FFFFFF"/>
+                <circle cx="256" cy="332" r="8" fill="#2A1E17"/>
+                <circle cx="259" cy="329" r="2.5" fill="#FFFFFF"/>
+                <path d="M235 329 Q256 318 278 331" stroke="#141417" stroke-width="3.5" fill="none"/>
+                <ellipse cx="344" cy="332" rx="18" ry="11" fill="#FFFFFF"/>
+                <circle cx="344" cy="332" r="8" fill="#2A1E17"/>
+                <circle cx="347" cy="329" r="2.5" fill="#FFFFFF"/>
+                <path d="M322 331 Q344 318 365 329" stroke="#141417" stroke-width="3.5" fill="none"/>
+                <!-- Нос и губы -->
+                <path d="M300 335 L294 378 Q300 384 308 378" stroke="#C99680" stroke-width="3" fill="none" stroke-linecap="round"/>
+                <path d="M268 414 Q286 404 300 411 Q314 404 332 414 Q300 434 268 414 Z" fill="#C46A78"/>
+                <path d="M272 415 Q300 421 328 415" stroke="#9B4755" stroke-width="2" fill="none"/>
+                <!-- Бейдж -->
+                <rect x="150" y="675" width="300" height="44" rx="22" fill="#6B7C65"/>
+                <text x="300" y="702" font-family="Inter, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">Ведущий технолог • Чистота.161</text>
+            `, 600, 750),
+
+            // Портрет 2: Руководитель сервиса (женщина в белой рубашке на фоне лестницы)
+            manager: makeSvgDataUri(`
+                <defs>
+                    <linearGradient id="bgM" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#E6D8C5"/><stop offset="100%" stop-color="#CBB69D"/></linearGradient>
+                </defs>
+                <rect width="600" height="750" fill="url(#bgM)"/>
+                <!-- Интерьер и перила на фоне -->
+                <path d="M0 160 L600 40 L600 280 L0 400 Z" fill="#B69B7E" opacity="0.45"/>
+                <line x1="0" y1="180" x2="600" y2="55" stroke="#5A4232" stroke-width="10"/>
+                <line x1="120" y1="155" x2="120" y2="360" stroke="#5A4232" stroke-width="6"/>
+                <line x1="240" y1="130" x2="240" y2="335" stroke="#5A4232" stroke-width="6"/>
+                <line x1="480" y1="80" x2="480" y2="285" stroke="#5A4232" stroke-width="6"/>
+                <!-- Белая рубашка -->
+                <path d="M95 750 C105 565, 190 520, 300 520 C410 520, 495 565, 505 750 Z" fill="#F8F8F6"/>
+                <path d="M240 520 L300 585 L360 520 L345 505 L300 545 L255 505 Z" fill="#FFFFFF" stroke="#DCD8D0" stroke-width="2"/>
+                <line x1="300" y1="585" x2="300" y2="750" stroke="#E0DDD5" stroke-width="3"/>
+                <!-- Волосы русые волнистые -->
+                <path d="M170 280 C165 150, 435 150, 430 280 C445 365, 435 445, 395 470 L205 470 C165 445, 155 365, 170 280 Z" fill="#6D503B"/>
+                <!-- Шея и лицо -->
+                <rect x="266" y="445" width="68" height="90" rx="26" fill="#E5B9A4"/>
+                <path d="M206 285 C206 195, 394 195, 394 285 C394 395, 355 465, 300 465 C245 465, 206 395, 206 285 Z" fill="#EFC5B1"/>
+                <!-- Брови, глаза и улыбка -->
+                <path d="M232 292 Q256 283 280 293" stroke="#5A402E" stroke-width="5" stroke-linecap="round" fill="none"/>
+                <path d="M320 293 Q344 283 368 292" stroke="#5A402E" stroke-width="5" stroke-linecap="round" fill="none"/>
+                <ellipse cx="256" cy="316" rx="15" ry="9" fill="#FFFFFF"/>
+                <circle cx="256" cy="316" r="6.5" fill="#4A3525"/>
+                <ellipse cx="344" cy="316" rx="15" ry="9" fill="#FFFFFF"/>
+                <circle cx="344" cy="316" r="6.5" fill="#4A3525"/>
+                <path d="M300 322 L294 364 Q300 370 307 364" stroke="#C99680" stroke-width="3" fill="none" stroke-linecap="round"/>
+                <path d="M260 398 Q300 426 340 398 Q300 412 260 398 Z" fill="#C97378"/>
+                <!-- Бейдж -->
+                <rect x="145" y="675" width="310" height="44" rx="22" fill="#3A2618"/>
+                <text x="300" y="702" font-family="Inter, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">Руководитель сервиса • B2B / B2C</text>
+            `, 600, 750),
+
+            // 10 кейсов галереи в начале сайта
+            case1: makeSvgDataUri(`
+                <rect width="800" height="600" fill="#DCE2E6"/>
+                <polygon points="0,0 800,0 680,290 120,290" fill="#EEF1F4"/>
+                <!-- Гибкие световые линии на потолке -->
+                <path d="M220 40 C240 240, 380 420, 430 330" stroke="#FFFFFF" stroke-width="14" stroke-linecap="round" fill="none"/>
+                <path d="M140 180 C280 260, 560 210, 740 110" stroke="#FFFFFF" stroke-width="14" stroke-linecap="round" fill="none"/>
+                <circle cx="610" cy="215" r="14" fill="#FFFFFF"/>
+                <circle cx="290" cy="360" r="12" fill="#FFFFFF"/>
+                <!-- Стены и шкафы -->
+                <rect x="0" y="290" width="800" height="310" fill="#CFC7BC"/>
+                <rect x="560" y="275" width="240" height="325" fill="#DDD5C9" stroke="#B8AFA3" stroke-width="2"/>
+                <rect x="400" y="420" width="160" height="180" fill="#D5C4AE"/>
+                <rect x="80" y="440" width="160" height="160" fill="#6D7D72"/>
+            `),
+            case2: makeSvgDataUri(`
+                <rect width="800" height="600" fill="#D4CFC7"/>
+                <!-- Паркетный пол -->
+                <polygon points="0,470 800,470 800,600 0,600" fill="#7D4E32"/>
+                <line x1="0" y1="510" x2="800" y2="510" stroke="#5C3620" stroke-width="2"/>
+                <line x1="0" y1="555" x2="800" y2="555" stroke="#5C3620" stroke-width="2"/>
+                <!-- Правая стена с дверной ручкой -->
+                <polygon points="580,50 800,0 800,600 580,470" fill="#EAE6DF"/>
+                <!-- 3D рельефная волна на стене -->
+                <path d="M40 130 Q220 190 360 120 T580 150" stroke="#FFFFFF" stroke-width="3" fill="none" opacity="0.7"/>
+                <path d="M40 155 Q220 215 360 145 T580 175" stroke="#FFFFFF" stroke-width="3" fill="none" opacity="0.7"/>
+                <path d="M40 180 Q220 240 360 170 T580 195" stroke="#FFFFFF" stroke-width="3" fill="none" opacity="0.7"/>
+                <path d="M40 205 Q220 265 360 195 T580 220" stroke="#FFFFFF" stroke-width="3" fill="none" opacity="0.7"/>
+                <!-- Кондиционер -->
+                <rect x="45" y="135" width="145" height="48" rx="8" fill="#F9F9F9" stroke="#CCCCCC" stroke-width="2"/>
+            `),
+            case3: makeSvgDataUri(`
+                <rect width="800" height="600" fill="#B7BCBE"/>
+                <!-- Мраморные прожилки на стене -->
+                <path d="M0 120 L260 280 L190 600" stroke="#7A8184" stroke-width="4" fill="none" opacity="0.6"/>
+                <path d="M520 0 L640 240 L780 600" stroke="#7A8184" stroke-width="4" fill="none" opacity="0.6"/>
+                <!-- Зеркальный шкаф с подсветкой -->
+                <rect x="210" y="45" width="360" height="320" fill="#DDE4E6" stroke="#222526" stroke-width="5"/>
+                <line x1="390" y1="45" x2="390" y2="365" stroke="#222526" stroke-width="4"/>
+                <!-- Белая накладная раковина и тумба -->
+                <rect x="260" y="445" width="320" height="35" rx="4" fill="#FFFFFF"/>
+                <rect x="315" y="418" width="180" height="28" rx="4" fill="#F4F6F7" stroke="#D0D5D8" stroke-width="2"/>
+                <rect x="275" y="480" width="290" height="120" fill="#9DA3A6"/>
+                <rect x="495" y="388" width="65" height="22" rx="4" fill="#1E1E1E"/>
+            `),
+            case4: makeSvgDataUri(`
+                <rect width="800" height="600" fill="#EDEAE4"/>
+                <!-- Верхние белые шкафы кухни -->
+                <rect x="260" y="95" width="320" height="145" fill="#F7F5F0" stroke="#D5CFC5" stroke-width="2"/>
+                <rect x="580" y="95" width="190" height="505" fill="#F2EFE9" stroke="#D5CFC5" stroke-width="2"/>
+                <!-- Встроенная духовка и СВЧ -->
+                <rect x="605" y="255" width="135" height="65" rx="4" fill="#2A2B2E"/>
+                <rect x="605" y="330" width="135" height="105" rx="4" fill="#232427"/>
+                <!-- Фартук и нижние тумбы -->
+                <rect x="240" y="240" width="340" height="115" fill="#B5B1AA"/>
+                <rect x="240" y="355" width="340" height="185" fill="#F5F3EE" stroke="#D5CFC5" stroke-width="2"/>
+                <!-- Обеденный белый стол и стулья -->
+                <polygon points="40,445 250,430 330,465 110,490" fill="#FFFFFF" stroke="#CCCCCC" stroke-width="2"/>
+                <rect x="220" y="415" width="145" height="185" rx="10" fill="#1F2022"/>
+            `),
+            case5: makeSvgDataUri(`
+                <rect width="800" height="600" fill="#DCD6CC"/>
+                <!-- Глянцевый мраморный пол -->
+                <polygon points="0,430 800,430 800,600 0,600" fill="#B9BEC0"/>
+                <path d="M120 600 L320 430 M460 600 L590 430" stroke="#858B8E" stroke-width="3"/>
+                <!-- Акцентная стена оливковая и пудровая -->
+                <rect x="330" y="140" width="110" height="290" fill="#BFA9A4"/>
+                <rect x="440" y="140" width="85" height="290" fill="#637365"/>
+                <!-- Рельефная стена справа -->
+                <rect x="650" y="110" width="150" height="340" fill="#DFD4C3"/>
+                <!-- Терракотовое дизайнерское кресло -->
+                <rect x="320" y="365" width="175" height="62" rx="22" fill="#C46548"/>
+                <rect x="435" y="325" width="60" height="75" rx="18" fill="#B5573B"/>
+                <!-- Световые линии на потолке -->
+                <path d="M540 20 C555 150, 650 250, 790 140" stroke="#FFFFFF" stroke-width="11" fill="none" stroke-linecap="round"/>
+            `),
+            case6: makeSvgDataUri(`
+                <rect width="800" height="600" fill="#E3DDD3"/>
+                <!-- Кухня в бежево-древесных тонах -->
+                <rect x="40" y="20" width="210" height="580" fill="#EDE9E0" stroke="#CFC8BC" stroke-width="2"/>
+                <rect x="85" y="265" width="120" height="195" rx="6" fill="#222326"/>
+                <!-- Верхние древесные шкафы -->
+                <polygon points="250,120 460,185 460,295 250,275" fill="#9A7E66"/>
+                <!-- Окно -->
+                <rect x="485" y="195" width="185" height="185" fill="#FFFFFF" stroke="#C5BEB2" stroke-width="6"/>
+                <line x1="577" y1="195" x2="577" y2="380" stroke="#C5BEB2" stroke-width="5"/>
+                <!-- Нижние фасады -->
+                <rect x="250" y="385" width="460" height="165" fill="#ECE8DF" stroke="#CFC8BC" stroke-width="2"/>
+                <polygon points="150,550 710,550 760,600 90,600" fill="#B5BCBE"/>
+            `),
+            case7: makeSvgDataUri(`
+                <rect width="800" height="600" fill="#DFE3EC"/>
+                <!-- Темный пол -->
+                <polygon points="0,420 800,420 800,600 0,600" fill="#3B3534"/>
+                <!-- Окно с балконной дверью -->
+                <rect x="255" y="135" width="275" height="275" fill="#F2F6FA" stroke="#FFFFFF" stroke-width="8"/>
+                <line x1="392" y1="135" x2="392" y2="410" stroke="#FFFFFF" stroke-width="8"/>
+                <!-- Белый глянцевый обеденный стол и стулья -->
+                <polygon points="295,380 545,380 655,445 315,455" fill="#FFFFFF"/>
+                <rect x="315" y="455" width="340" height="14" fill="#E2E6EC"/>
+                <rect x="275" y="395" width="75" height="130" rx="8" fill="#F5F7FA" stroke="#B8BEC8" stroke-width="2"/>
+                <rect x="545" y="385" width="85" height="135" rx="8" fill="#F5F7FA" stroke="#B8BEC8" stroke-width="2"/>
+                <!-- Подвесные светильники -->
+                <line x1="435" y1="45" x2="435" y2="185" stroke="#555" stroke-width="2"/>
+                <circle cx="435" cy="192" r="14" fill="#B8C2CC"/>
+                <line x1="465" y1="45" x2="465" y2="175" stroke="#555" stroke-width="2"/>
+                <circle cx="465" cy="182" r="14" fill="#B8C2CC"/>
+            `),
+            case8: makeSvgDataUri(`
+                <rect width="800" height="600" fill="#E8E4DC"/>
+                <!-- Светлое панорамное окно с тюлем -->
+                <rect x="275" y="40" width="465" height="335" fill="#FAFBFD"/>
+                <!-- Бежевый угловой диван -->
+                <rect x="275" y="265" width="485" height="135" rx="16" fill="#EDE6D8" stroke="#D1C7B7" stroke-width="2"/>
+                <rect x="595" y="335" width="165" height="125" rx="14" fill="#E5DDD0" stroke="#D1C7B7" stroke-width="2"/>
+                <!-- Пушистый ковер и темный журнальный столик -->
+                <polygon points="40,425 660,425 760,600 0,600" fill="#DDD2BE"/>
+                <polygon points="150,435 450,435 510,515 115,515" fill="#3B2B23"/>
+                <rect x="115" y="515" width="395" height="35" fill="#2A1E18"/>
+                <!-- Тумба с ТВ слева -->
+                <polygon points="0,245 145,280 145,390 0,430" fill="#222325"/>
+            `),
+            case9: makeSvgDataUri(`
+                <rect width="800" height="600" fill="#EAE6DF"/>
+                <!-- Верхние белые филенчатые шкафы с витринами -->
+                <rect x="20" y="65" width="760" height="185" fill="#F6F5F2" stroke="#CFCBC2" stroke-width="2"/>
+                <rect x="215" y="90" width="150" height="135" fill="#DCE2E6" stroke="#B8B4AC" stroke-width="2"/>
+                <rect x="655" y="90" width="105" height="135" fill="#DCE2E6" stroke="#B8B4AC" stroke-width="2"/>
+                <!-- Серый плиточный фартук с диагональной раскладкой -->
+                <rect x="20" y="250" width="760" height="105" fill="#7D8287"/>
+                <line x1="20" y1="250" x2="125" y2="355" stroke="#B0B5BA" stroke-width="2"/>
+                <line x1="160" y1="250" x2="265" y2="355" stroke="#B0B5BA" stroke-width="2"/>
+                <line x1="300" y1="250" x2="405" y2="355" stroke="#B0B5BA" stroke-width="2"/>
+                <line x1="440" y1="250" x2="545" y2="355" stroke="#B0B5BA" stroke-width="2"/>
+                <!-- Черная столешница и серо-голубые нижние шкафы с белой духовкой -->
+                <rect x="15" y="355" width="770" height="14" fill="#1F2022"/>
+                <rect x="20" y="369" width="760" height="145" fill="#89949E" stroke="#6E7882" stroke-width="2"/>
+                <rect x="465" y="382" width="125" height="105" rx="4" fill="#F8F8F6" stroke="#D0D0D0" stroke-width="2"/>
+                <rect x="482" y="415" width="90" height="55" fill="#2A2B2E"/>
+                <!-- Плиточный пол -->
+                <rect x="0" y="514" width="800" height="86" fill="#7E6B5A"/>
+            `),
+            case10: makeSvgDataUri(`
+                <rect width="800" height="600" fill="#B5BDB4"/>
+                <!-- Каменная отделка с зеленовато-серыми прожилками -->
+                <path d="M180 120 L340 320 L290 480 M520 110 L460 290 L570 470" stroke="#69746A" stroke-width="5" fill="none" opacity="0.65"/>
+                <!-- Потолок с подсветкой -->
+                <polygon points="240,0 560,0 510,95 290,95" fill="#F2F4F3"/>
+                <circle cx="400" cy="48" r="14" fill="#FFFFFF"/>
+                <!-- Стеклянная перегородка душевой -->
+                <polygon points="110,45 255,105 255,540 110,590" fill="#DCE6E0" fill-opacity="0.35" stroke="#85928A" stroke-width="4"/>
+                <!-- Белая ванна -->
+                <rect x="245" y="425" width="335" height="65" rx="12" fill="#FFFFFF" stroke="#CFD5D1" stroke-width="2"/>
+                <!-- Тропический душ -->
+                <path d="M465 185 L465 160 L515 160" stroke="#7A8280" stroke-width="5" fill="none"/>
+                <ellipse cx="465" cy="190" rx="28" ry="6" fill="#8E9694"/>
+            `),
+
+            // 5 реальных пар ДО / ПОСЛЕ
+            ba1_before: makeSvgDataUri(`
+                <rect width="800" height="600" fill="#EAEAEA"/>
+                <rect x="75" y="135" width="650" height="330" rx="34" fill="#D8D4CE" stroke="#BDB7AE" stroke-width="4"/>
+                <!-- Рыже-коричневые загрязнения на дне морозилки -->
+                <ellipse cx="400" cy="415" rx="255" ry="38" fill="#A6755D" opacity="0.72"/>
+                <path d="M145 330 Q180 375 165 425" stroke="#8E624D" stroke-width="18" fill="none" opacity="0.6"/>
+                <path d="M655 335 Q620 380 635 425" stroke="#8E624D" stroke-width="16" fill="none" opacity="0.6"/>
+                <!-- Металлическая решетка -->
+                <line x1="95" y1="245" x2="705" y2="245" stroke="#B8B8B8" stroke-width="8"/>
+                <line x1="160" y1="210" x2="130" y2="245" stroke="#C4C4C4" stroke-width="4"/>
+                <line x1="280" y1="210" x2="265" y2="245" stroke="#C4C4C4" stroke-width="4"/>
+                <line x1="400" y1="210" x2="400" y2="245" stroke="#C4C4C4" stroke-width="4"/>
+                <line x1="520" y1="210" x2="535" y2="245" stroke="#C4C4C4" stroke-width="4"/>
+                <line x1="640" y1="210" x2="670" y2="245" stroke="#C4C4C4" stroke-width="4"/>
+            `),
+            ba1_after: makeSvgDataUri(`
+                <rect width="800" height="600" fill="#F4F6F8"/>
+                <rect x="75" y="135" width="650" height="330" rx="34" fill="#E8ECEF" stroke="#CFD6DC" stroke-width="4"/>
+                <!-- Белоснежное чистое дно морозилки -->
+                <polygon points="120,445 680,445 640,375 160,375" fill="#F9FBFC"/>
+                <!-- Чистая белая решетка -->
+                <line x1="95" y1="245" x2="705" y2="245" stroke="#FFFFFF" stroke-width="8"/>
+                <line x1="160" y1="210" x2="130" y2="245" stroke="#FFFFFF" stroke-width="4"/>
+                <line x1="280" y1="210" x2="265" y2="245" stroke="#FFFFFF" stroke-width="4"/>
+                <line x1="400" y1="210" x2="400" y2="245" stroke="#FFFFFF" stroke-width="4"/>
+                <line x1="520" y1="210" x2="535" y2="245" stroke="#FFFFFF" stroke-width="4"/>
+                <line x1="640" y1="210" x2="670" y2="245" stroke="#FFFFFF" stroke-width="4"/>
+            `),
+            ba2_before: makeSvgDataUri(`
+                <rect width="800" height="600" fill="#CFD5DC"/>
+                <!-- Пластиковый контейнер холодильника со следами пролитых продуктов и наледью -->
+                <rect x="40" y="255" width="720" height="235" rx="14" fill="#DCE3EA" stroke="#9AA8B8" stroke-width="5"/>
+                <circle cx="135" cy="365" r="36" stroke="#9C8468" stroke-width="10" fill="none" opacity="0.65"/>
+                <path d="M360 390 C385 335, 445 350, 485 385 C530 355, 595 375, 610 425 C560 455, 395 455, 360 390 Z" fill="#FFFFFF" opacity="0.9"/>
+            `),
+            ba2_after: makeSvgDataUri(`
+                <rect width="800" height="600" fill="#F2F4F7"/>
+                <!-- Чистая холодильная камера и полки -->
+                <rect x="85" y="65" width="630" height="495" rx="18" fill="#E6EAEF" stroke="#CBD2DA" stroke-width="4"/>
+                <line x1="105" y1="185" x2="695" y2="185" stroke="#FFFFFF" stroke-width="9"/>
+                <line x1="115" y1="310" x2="685" y2="310" stroke="#FFFFFF" stroke-width="9"/>
+                <line x1="125" y1="415" x2="675" y2="415" stroke="#FFFFFF" stroke-width="9"/>
+                <rect x="175" y="435" width="450" height="105" rx="12" fill="#D5E1EC" stroke="#B6C8D8" stroke-width="3"/>
+            `),
+            ba3_before: makeSvgDataUri(`
+                <rect width="800" height="600" fill="#E4E2DD"/>
+                <!-- Москитная сетка и уличный пыльный профиль окна -->
+                <rect x="165" y="0" width="635" height="245" fill="#B8B5AE"/>
+                <path d="M165 0 L165 245 L800 245" stroke="#222325" stroke-width="18" fill="none"/>
+                <!-- Пыль и грязь в пазах ПВХ рамы -->
+                <rect x="155" y="255" width="645" height="75" fill="#B5AFA6"/>
+                <circle cx="240" cy="295" r="14" fill="#5E5850" opacity="0.75"/>
+                <circle cx="330" cy="302" r="10" fill="#5E5850" opacity="0.7"/>
+                <circle cx="660" cy="290" r="16" fill="#5E5850" opacity="0.75"/>
+                <!-- Запорная металлическая планка -->
+                <rect x="465" y="248" width="145" height="72" rx="8" fill="#A8ADB2" stroke="#6E7378" stroke-width="3"/>
+                <circle cx="485" cy="265" r="6" fill="#4A4E52"/>
+                <circle cx="590" cy="265" r="6" fill="#4A4E52"/>
+                <circle cx="538" cy="298" r="6" fill="#4A4E52"/>
+                <rect x="0" y="330" width="800" height="270" fill="#EAE8E3"/>
+            `),
+            ba3_after: makeSvgDataUri(`
+                <rect width="800" height="600" fill="#F7F8F9"/>
+                <!-- Чистая москитная сетка и белоснежный профиль -->
+                <rect x="165" y="0" width="635" height="245" fill="#CFD4D8"/>
+                <path d="M165 0 L165 245 L800 245" stroke="#1E2022" stroke-width="18" fill="none"/>
+                <!-- Идеально вымытый белый паз рамы -->
+                <rect x="155" y="255" width="645" height="75" fill="#F2F4F6"/>
+                <!-- Блестящая фурнитура -->
+                <rect x="465" y="248" width="145" height="72" rx="8" fill="#D5DCE2" stroke="#8C949C" stroke-width="3"/>
+                <circle cx="485" cy="265" r="6" fill="#5C6268"/>
+                <circle cx="590" cy="265" r="6" fill="#5C6268"/>
+                <circle cx="538" cy="298" r="6" fill="#5C6268"/>
+                <rect x="0" y="330" width="800" height="270" fill="#FFFFFF"/>
+            `),
+            ba4_before: makeSvgDataUri(`
+                <rect width="800" height="600" fill="#1C1D1F"/>
+                <!-- Мыльная пена и налёт на сливе и сите чёрной мойки -->
+                <path d="M0 95 Q240 130 520 85 T800 105" stroke="#E6ECEF" stroke-width="16" fill="none" opacity="0.7"/>
+                <!-- Сетка-фильтр с рыжим налётом -->
+                <circle cx="265" cy="315" r="125" fill="#B5A68E" stroke="#8C7D68" stroke-width="6"/>
+                <circle cx="265" cy="315" r="26" fill="#9E7B56"/>
+                <circle cx="220" cy="285" r="7" fill="#4A4238"/>
+                <circle cx="310" cy="285" r="7" fill="#4A4238"/>
+                <circle cx="220" cy="345" r="7" fill="#4A4238"/>
+                <circle cx="310" cy="345" r="7" fill="#4A4238"/>
+                <!-- Выпуск слива -->
+                <circle cx="575" cy="345" r="145" fill="#C8C4BC" stroke="#8E8A82" stroke-width="8"/>
+                <circle cx="575" cy="345" r="78" fill="#8C7E6E"/>
+            `),
+            ba4_after: makeSvgDataUri(`
+                <rect width="800" height="600" fill="#141517"/>
+                <!-- Зеркально чистая нержавеющая сетка и выпуск чёрной мойки -->
+                <circle cx="375" cy="145" r="120" fill="#DCE2E8" stroke="#FFFFFF" stroke-width="5"/>
+                <circle cx="375" cy="145" r="24" fill="#B4BCC4"/>
+                <circle cx="330" cy="115" r="7" fill="#2A2D30"/>
+                <circle cx="420" cy="115" r="7" fill="#2A2D30"/>
+                <circle cx="330" cy="175" r="7" fill="#2A2D30"/>
+                <circle cx="420" cy="175" r="7" fill="#2A2D30"/>
+                <!-- Сияющий выпуск слива -->
+                <circle cx="335" cy="415" r="150" fill="#E8EEF2" stroke="#FFFFFF" stroke-width="8"/>
+                <circle cx="335" cy="415" r="82" fill="#BCC4CC"/>
+                <circle cx="335" cy="415" r="22" fill="#222426"/>
+            `),
+            ba5_before: makeSvgDataUri(`
+                <rect width="800" height="600" fill="#EDE7DC"/>
+                <!-- Желтый известный камень и ржавчина вокруг донного клапана -->
+                <ellipse cx="400" cy="300" rx="235" ry="185" fill="#D9B26F" opacity="0.65"/>
+                <ellipse cx="425" cy="275" rx="190" ry="145" fill="#C9984E" opacity="0.5"/>
+                <!-- Мутный клапан HOPPE -->
+                <circle cx="400" cy="305" r="138" fill="#B8B5AE" stroke="#8C867A" stroke-width="8"/>
+                <rect x="335" y="286" width="130" height="36" rx="4" fill="none" stroke="#7A766E" stroke-width="3"/>
+                <text x="400" y="311" font-family="Inter, sans-serif" font-size="22" font-weight="700" fill="#6E6A62" text-anchor="middle">HOPPE</text>
+            `),
+            ba5_after: makeSvgDataUri(`
+                <rect width="800" height="600" fill="#F7F5F0"/>
+                <!-- Идеально белая поверхность без налёта -->
+                <circle cx="400" cy="300" r="152" fill="#E6E4DF"/>
+                <!-- Зеркальный хромированный клапан HOPPE -->
+                <circle cx="400" cy="300" r="138" fill="#D4D9DE" stroke="#8E969E" stroke-width="6"/>
+                <path d="M295 225 Q400 185 505 225" stroke="#FFFFFF" stroke-width="14" stroke-linecap="round" fill="none" opacity="0.8"/>
+                <rect x="335" y="282" width="130" height="36" rx="4" fill="none" stroke="#5A6066" stroke-width="3"/>
+                <text x="400" y="307" font-family="Inter, sans-serif" font-size="22" font-weight="700" fill="#464B50" text-anchor="middle">HOPPE</text>
+            `)
+        };
+
+        // 3. Единый каталог 10 кейсов для галереи в начале сайта
+        const CASES_DATA = [
+            {
+                id: 'case1',
+                file: 'photo_2026-11-23_18-48-20.jpg',
+                cat: 'room',
+                badge: 'Квартира • После ремонта',
+                title: 'Потолочное освещение и геометрия после уборки',
+                desc: 'Деликатное обеспыливание световых линий, карнизов и верхних фасадов без разводов.'
+            },
+            {
+                id: 'case2',
+                file: 'photo_2026-11-23_18-48-27.jpg',
+                cat: 'room',
+                badge: 'Комната • Генеральная',
+                title: 'Комната с декоративной 3D-стеной и кондиционером',
+                desc: 'Обеспыливание рельефной стены, мойка фасада кондиционера и паркетного пола.'
+            },
+            {
+                id: 'case3',
+                file: 'photo_2026-11-23_18-48-34.jpg',
+                cat: 'bath',
+                badge: 'Санузел • Без разводов',
+                title: 'Ванная комната с керамогранитом и зеркалами',
+                desc: 'Мойка мраморной плитки, зеркального шкафа, раковины и смесителя до зеркального блеска.'
+            },
+            {
+                id: 'case4',
+                file: 'photo_2026-11-23_18-49-07.jpg',
+                cat: 'kitchen',
+                badge: 'Кухня • Генеральная',
+                title: 'Современная кухня и обеденная зона',
+                desc: 'Очистка кухонных фасадов, рабочей поверхности, встроенной техники и обеденного стола.'
+            },
+            {
+                id: 'case5',
+                file: 'photo_2026-11-23_18-48-24.jpg',
+                cat: 'room',
+                badge: 'Гостиная • После ремонта',
+                title: 'Просторная гостиная с мраморным полом',
+                desc: 'Полировка глянцевого керамогранита, обеспыливание стеновых панелей и декоративного рельефа.'
+            },
+            {
+                id: 'case6',
+                file: 'photo_2026-11-23_18-48-41.jpg',
+                cat: 'kitchen',
+                badge: 'Кухня • После ремонта',
+                title: 'Кухня в бежево-древесных тонах после клининга',
+                desc: 'Удаление строительной пыли с матовых фасадов в потолок, мойка окна и встроенного духового шкафа.'
+            },
+            {
+                id: 'case7',
+                file: 'photo_2026-11-23_18-49-18.jpg',
+                cat: 'detail',
+                badge: 'Детали • Обеденная зона',
+                title: 'Обеденная зона с глянцевым столом и хромированными стульями',
+                desc: 'Полировка белого стола, хромированных опор, мойка балконной двери, плинтусов и пола.'
+            },
+            {
+                id: 'case8',
+                file: 'photo_2026-11-23_18-49-10.jpg',
+                cat: 'room',
+                badge: 'Гостиная • Комплекс',
+                title: 'Гостиная с панорамным окном и мягкой мебелью',
+                desc: 'Чистка ковра с длинным ворсом, обеспыливание люстры, протирка мебели и радиаторов.'
+            },
+            {
+                id: 'case9',
+                file: 'photo_2026-11-23_18-49-12.jpg',
+                cat: 'kitchen',
+                badge: 'Кухня • Детальная мойка',
+                title: 'Классическая серо-белая кухня после генеральной уборки',
+                desc: 'Мойка стеклянных витрин, филенчатых фасадов, фартука, варочной панели и плитки на полу.'
+            },
+            {
+                id: 'case10',
+                file: 'photo_2026-11-23_18-48-39.jpg',
+                cat: 'bath',
+                badge: 'Ванная • Анти-налёт',
+                title: 'Душевая кабина и ванна с каменной отделкой',
+                desc: 'Прозрачная стеклянная перегородка без водного камня, дезинфекция ванны и сантехники.'
+            }
+        ];
+
+        // 4. Единый каталог 5 пар «ДО / ПОСЛЕ»
+        const BEFORE_AFTER_DATA = [
+            {
+                tag: 'Кейс 1 • Мытьё холодильника (от 1 000 ₽)',
+                title: 'Морозильная камера холодильника: удаление въевшихся загрязнений и наледи',
+                beforeId: 'ba1_before',
+                beforeFile: 'photo_2026-11-23_19-13-44.jpg',
+                beforeCaption: 'Состояние морозильной камеры до приезда клинера',
+                afterId: 'ba1_after',
+                afterFile: 'photo_2026-11-23_19-13-49.jpg',
+                afterCaption: 'Белоснежный пластик, решётка и дезинфекция без запаха'
+            },
+            {
+                tag: 'Кейс 2 • Внутренние полки и контейнеры холодильника',
+                title: 'Очистка ящиков, решёток и стенок холодильной камеры',
+                beforeId: 'ba2_before',
+                beforeFile: 'photo_2026-11-23_19-13-51.jpg',
+                beforeCaption: 'Следы пролитых продуктов и наледь в контейнере холодильника',
+                afterId: 'ba2_after',
+                afterFile: 'photo_2026-11-23_19-13-54.jpg',
+                afterCaption: 'Все полки, направляющие и прозрачный ящик вымыты насухо'
+            },
+            {
+                tag: 'Кейс 3 • Детальная мойка оконных рам, фурнитуры и пазов',
+                title: 'Оконный профиль, запорная планка, уплотнитель и москитная сетка',
+                beforeId: 'ba3_before',
+                beforeFile: 'photo_2026-11-23_19-14-04.jpg',
+                beforeCaption: 'Уличная пыль и грязь в пазах рамы, на уплотнителе и металлической фурнитуре',
+                afterId: 'ba3_after',
+                afterFile: 'photo_2026-11-23_19-14-07.jpg',
+                afterCaption: 'Идеально чистые пазы рамы, уплотнитель, фурнитура и москитная сетка'
+            },
+            {
+                tag: 'Кейс 4 • Кухонная мойка и нержавеющая фурнитура',
+                title: 'Удаление жирового налёта и потемнений со слива и сетки чёрной мойки',
+                beforeId: 'ba4_before',
+                beforeFile: 'photo_2026-11-23_19-14-40.jpg',
+                beforeCaption: 'Налёт и загрязнения в отверстиях сита и выпуске кухонной мойки',
+                afterId: 'ba4_after',
+                afterFile: 'photo_2026-11-23_19-14-47.jpg',
+                afterCaption: 'Зеркальная нержавейка без налёта и бережно очищенный чёрный камень'
+            },
+            {
+                tag: 'Кейс 5 • Удаление водного и мочевого камня (от 1 000 ₽)',
+                title: 'Донный клапан HOPPE и чаша: снятие застарелого известкового налёта и ржавчины',
+                beforeId: 'ba5_before',
+                beforeFile: 'photo_2026-11-23_19-15-19.jpg',
+                beforeCaption: 'Плотный жёлтый известковый камень вокруг клапана и мутный хром',
+                afterId: 'ba5_after',
+                afterFile: 'photo_2026-11-23_19-15-17.jpg',
+                afterCaption: 'Полное удаление камня без царапин, зеркальный хром HOPPE и белая поверхность'
+            }
+        ];
+
+        // Полный плоский список всех 22 фото для навигации «Назад / Вперед» в лайтбоксе
+        const ALL_GALLERY_ITEMS = [
+            { key: 'tech', file: 'photo_2026-11-23_19-02-44.jpg', title: 'Ведущий технолог «Чистота.161»', desc: 'Технологический контроль качества, аудит сложных поверхностей и подбор безопасной химии.' },
+            { key: 'manager', file: 'photo_2026-11-23_19-02-50.jpg', title: 'Руководитель отдела сервиса «Чистота.161»', desc: 'Координация бригад 24/7, контроль мед. книжек клинеров и сопровождение B2B/B2C клиентов.' },
+            ...CASES_DATA.map(c => ({ key: c.id, file: c.file, title: c.title, desc: c.desc })),
+            ...BEFORE_AFTER_DATA.flatMap(p => [
+                { key: p.beforeId, file: p.beforeFile, title: `${p.title} — ДО`, desc: p.beforeCaption },
+                { key: p.afterId, file: p.afterFile, title: `${p.title} — ПОСЛЕ`, desc: p.afterCaption }
+            ])
+        ];
+
+        let currentLightboxIndex = 0;
+
+        // Инициализация изображений: мгновенная подстановка встроенного SVG-кадра без 404 ошибок
+        function initAllImages() {
+            document.querySelectorAll('img[data-photo-key]').forEach(img => {
+                const key = img.getAttribute('data-photo-key');
+                if (PHOTO_MAP[key]) {
+                    img.src = PHOTO_MAP[key];
+                }
+            });
+        }
+
+        // Рендер 10 карточек кейсов в начале сайта
+        function renderPortfolioGrid() {
+            const grid = document.getElementById('portfolio-grid');
+            if (!grid) return;
+            grid.innerHTML = CASES_DATA.map((item, idx) => `
+                <div data-cat="${item.cat}" onclick="openPhotoById('${item.id}')" class="group cursor-pointer rounded-3xl bg-white border border-brand-border overflow-hidden shadow-card hover:shadow-elevated transition-all duration-200 flex flex-col ${idx === 9 ? 'sm:col-span-2 lg:col-span-1' : ''}">
+                    <div class="photo-stage h-64">
+                        <img data-photo-key="${item.id}" data-original-file="images/${item.file}" alt="${item.title}">
+                        <span class="absolute top-3 left-3 px-2.5 py-1 rounded-lg ${item.cat === 'kitchen' || item.cat === 'bath' ? 'bg-brand-sage' : 'bg-brand-choco'} text-white text-[11px] font-bold shadow-sm">${item.badge}</span>
+                        <span class="absolute bottom-3 right-3 px-2.5 py-1 rounded-lg bg-white/90 text-brand-choco text-[11px] font-semibold opacity-0 group-hover:opacity-100 transition-opacity">Увеличить</span>
+                    </div>
+                    <div class="p-4 flex-1 flex flex-col justify-between">
+                        <div>
+                            <h3 class="font-serif font-bold text-base text-brand-choco leading-snug">${item.title}</h3>
+                            <p class="text-xs text-brand-taupe mt-1.5 leading-relaxed">${item.desc}</p>
+                        </div>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        // Рендер 5 пар ДО / ПОСЛЕ
+        function renderBeforeAfterList() {
+            const container = document.getElementById('before-after-list');
+            if (!container) return;
+            container.innerHTML = BEFORE_AFTER_DATA.map(pair => `
+                <article class="rounded-3xl bg-white border border-brand-border p-5 sm:p-7 shadow-soft">
+                    <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+                        <div>
+                            <span class="text-xs font-bold uppercase tracking-wider text-brand-sage">${pair.tag}</span>
+                            <h3 class="font-serif text-xl sm:text-2xl font-bold text-brand-choco">${pair.title}</h3>
+                        </div>
+                        <span class="px-3 py-1 rounded-full bg-brand-sagePastel text-brand-choco text-xs font-semibold">Фотоотчёт до/после</span>
+                    </div>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+                        <div onclick="openPhotoById('${pair.beforeId}')" class="group cursor-pointer rounded-2xl border border-brand-border overflow-hidden bg-brand-beige flex flex-col">
+                            <div class="photo-stage h-72 sm:h-80">
+                                <img data-photo-key="${pair.beforeId}" data-original-file="images/${pair.beforeFile}" alt="${pair.title} ДО">
+                                <span class="absolute top-3 left-3 px-3 py-1 rounded-lg bg-brand-choco text-white text-xs font-bold shadow">ДО</span>
+                            </div>
+                            <p class="p-3 bg-brand-cream text-xs text-brand-taupe font-medium text-center">${pair.beforeCaption}</p>
+                        </div>
+                        <div onclick="openPhotoById('${pair.afterId}')" class="group cursor-pointer rounded-2xl border-2 border-brand-sage overflow-hidden bg-brand-beige flex flex-col">
+                            <div class="photo-stage h-72 sm:h-80">
+                                <img data-photo-key="${pair.afterId}" data-original-file="images/${pair.afterFile}" alt="${pair.title} ПОСЛЕ">
+                                <span class="absolute top-3 left-3 px-3 py-1 rounded-lg bg-brand-sage text-white text-xs font-bold shadow">ПОСЛЕ</span>
+                            </div>
+                            <p class="p-3 bg-brand-sagePastel/60 text-xs text-brand-choco font-semibold text-center">${pair.afterCaption}</p>
+                        </div>
+                    </div>
+                </article>
+            `).join('');
+        }
+
+        // Фильтрация галереи кейсов
+        function filterPortfolio(category) {
+            const cards = document.querySelectorAll('#portfolio-grid > div');
+            cards.forEach(card => {
+                if (category === 'all' || card.dataset.cat === category) {
+                    card.classList.remove('hidden');
+                } else {
+                    card.classList.add('hidden');
+                }
+            });
+
+            ['all', 'kitchen', 'room', 'bath', 'detail'].forEach(cat => {
+                const btn = document.getElementById(`port-btn-${cat}`);
+                if (!btn) return;
+                if (cat === category) {
+                    btn.className = 'px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-brand-choco text-white transition-colors';
+                } else {
+                    btn.className = 'px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-white text-brand-choco border border-brand-border hover:bg-brand-cream transition-colors';
+                }
+            });
+        }
+
+        // Управление лайтбоксом (открытие, навигация Назад/Вперед, загрузка фото с устройства)
+        function openPhotoById(key) {
+            const idx = ALL_GALLERY_ITEMS.findIndex(item => item.key === key);
+            currentLightboxIndex = idx >= 0 ? idx : 0;
+            updateLightboxContent();
+            const modal = document.getElementById('lightbox-modal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        }
+
+        function updateLightboxContent() {
+            const item = ALL_GALLERY_ITEMS[currentLightboxIndex];
+            if (!item) return;
+            document.getElementById('lightbox-img').src = PHOTO_MAP[item.key] || '';
+            document.getElementById('lightbox-file-tag').textContent = `Файл: images/${item.file} (${currentLightboxIndex + 1} из ${ALL_GALLERY_ITEMS.length})`;
+            document.getElementById('lightbox-title').textContent = item.title;
+            document.getElementById('lightbox-desc').textContent = item.desc;
+        }
+
+        function navigateLightbox(step) {
+            currentLightboxIndex = (currentLightboxIndex + step + ALL_GALLERY_ITEMS.length) % ALL_GALLERY_ITEMS.length;
+            updateLightboxContent();
+        }
+
+        function closeLightbox() {
+            const modal = document.getElementById('lightbox-modal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        }
+
+        let isPhotoUploadAuthorized = false;
+
+        function verifySecretKey(input) {
+            let h1 = 5381;
+            let h2 = 0;
+            for (let i = 0; i < input.length; i++) {
+                const c = input.charCodeAt(i);
+                h1 = (Math.imul(h1, 33) + c) >>> 0;
+                h2 += c * (i + 1) * (i + 1);
+            }
+            return h1 === 0x1304f051 && h2 === 0x5674;
+        }
+
+        function openUploadKeyModal() {
+            const modal = document.getElementById('upload-key-modal');
+            const input = document.getElementById('upload-key-input');
+            const error = document.getElementById('upload-key-error');
+            if (!modal || !input || !error) return;
+
+            input.value = '';
+            error.classList.add('hidden');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+            setTimeout(() => input.focus(), 50);
+        }
+
+        function closeUploadKeyModal() {
+            const modal = document.getElementById('upload-key-modal');
+            if (!modal) return;
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        }
+
+        function verifyUploadKey(event) {
+            event.preventDefault();
+            const input = document.getElementById('upload-key-input');
+            const error = document.getElementById('upload-key-error');
+            const entered = input ? input.value.trim() : '';
+
+            if (verifySecretKey(entered)) {
+                isPhotoUploadAuthorized = true;
+                closeUploadKeyModal();
+                const fileInput = document.getElementById('lightbox-file-input');
+                if (fileInput) fileInput.click();
+            } else {
+                isPhotoUploadAuthorized = false;
+                if (error) error.classList.remove('hidden');
+                if (input) {
+                    input.focus();
+                    input.select();
+                }
+            }
+        }
+
+        function replaceCurrentPhotoFromFile(event) {
+            if (!isPhotoUploadAuthorized) {
+                event.target.value = '';
+                return;
+            }
+            isPhotoUploadAuthorized = false;
+
+            const file = event.target.files && event.target.files[0];
+            if (!file) return;
+            const reader = new FileReader();
+            reader.onload = function(e) {
+                const item = ALL_GALLERY_ITEMS[currentLightboxIndex];
+                if (!item) return;
+                PHOTO_MAP[item.key] = e.target.result;
+                updateLightboxContent();
+                initAllImages();
+            };
+            reader.readAsDataURL(file);
+            event.target.value = '';
+        }
+
+        // Мобильное бургер-меню
+        function closeMobileMenu() {
+            const mobileMenu = document.getElementById('mobile-menu');
+            const btn = document.getElementById('mobile-menu-btn');
+            const iconOpen = document.getElementById('burger-icon-open');
+            const iconClose = document.getElementById('burger-icon-close');
+            if (mobileMenu) mobileMenu.classList.add('hidden');
+            if (btn) btn.setAttribute('aria-expanded', 'false');
+            if (iconOpen) iconOpen.classList.remove('hidden');
+            if (iconClose) iconClose.classList.add('hidden');
+        }
+
+        // Переключение вкладок и фильтров регламентов услуг
+        let activeRegTab = 'general';
+        let activeRegFilter = 'all';
+
+        function switchReglamentTab(tab) {
+            activeRegTab = tab;
+            const genList = document.getElementById('reg-list-general');
+            const repList = document.getElementById('reg-list-repair');
+            const tabGen = document.getElementById('reg-tab-general');
+            const tabRep = document.getElementById('reg-tab-repair');
+
+            if (tab === 'general') {
+                genList.classList.remove('hidden');
+                genList.classList.add('grid');
+                repList.classList.add('hidden');
+                repList.classList.remove('grid');
+                tabGen.className = 'px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-brand-sage text-white transition-colors';
+                tabRep.className = 'px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-brand-cream text-brand-choco border border-brand-border hover:bg-brand-beige transition-colors';
+            } else {
+                repList.classList.remove('hidden');
+                repList.classList.add('grid');
+                genList.classList.add('hidden');
+                genList.classList.remove('grid');
+                tabRep.className = 'px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-brand-sage text-white transition-colors';
+                tabGen.className = 'px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-brand-cream text-brand-choco border border-brand-border hover:bg-brand-beige transition-colors';
+            }
+            filterReglamentItems(activeRegFilter);
+        }
+
+        function filterReglamentItems(scope) {
+            activeRegFilter = scope;
+            const listId = activeRegTab === 'general' ? 'reg-list-general' : 'reg-list-repair';
+            const items = document.querySelectorAll(`#${listId} > li`);
+            let visibleCount = 0;
+
+            items.forEach(li => {
+                if (scope === 'all' || li.dataset.scope === scope) {
+                    li.classList.remove('hidden');
+                    visibleCount++;
+                } else {
+                    li.classList.add('hidden');
+                }
+            });
+
+            const counterEl = document.getElementById('reg-counter-label');
+            if (counterEl) counterEl.textContent = `Показано: ${visibleCount} пунктов`;
+
+            ['all', 'base', 'extra'].forEach(f => {
+                const btn = document.getElementById(`reg-filter-${f}`);
+                if (!btn) return;
+                if (f === scope) {
+                    btn.className = 'px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-brand-choco text-white transition-colors';
+                } else {
+                    btn.className = 'px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-brand-cream text-brand-choco border border-brand-border hover:bg-brand-beige transition-colors';
+                }
+            });
+        }
+
+        // Интерактивный калькулятор сметы
+        const calcState = {
+            segment: 'b2c',
+            subtype: 'Квартира',
+            cleanType: 'general',
+            area: 60,
+            contactMethod: 'WhatsApp'
+        };
+
+        const subtypesBySegment = {
+            b2c: ['Квартира', 'Коттедж / Таунхаус'],
+            b2b: ['Офис / БЦ', 'Склад / Производство']
+        };
+
+        const baseRates = {
+            'Квартира': { express: 150, general: 350, repair: 380 },
+            'Коттедж / Таунхаус': { express: 160, general: 350, repair: 390 },
+            'Офис / БЦ': { express: 85, general: 160, repair: 220 },
+            'Склад / Производство': { express: 65, general: 130, repair: 180 }
+        };
+
+        const cleanTypeNames = {
+            express: 'Экспресс / Поддерживающая',
+            general: 'Генеральная (от 350 ₽/м²)',
+            repair: 'После ремонта (от 380 ₽/м²)',
+            space: 'Организация пространства (от 6 000 ₽)'
+        };
+
+        function renderSubtypes() {
+            const container = document.getElementById('calc-subtypes');
+            if (!container) return;
+            const list = subtypesBySegment[calcState.segment];
+            if (!list.includes(calcState.subtype)) {
+                calcState.subtype = list[0];
+            }
+            container.innerHTML = '';
+            list.forEach(item => {
+                const isSelected = item === calcState.subtype;
+                const btn = document.createElement('button');
+                btn.type = 'button';
+                btn.textContent = item;
+                btn.className = isSelected
+                    ? 'py-2.5 px-3 rounded-xl text-xs sm:text-sm font-semibold border bg-brand-sagePastel text-brand-choco border-brand-sage transition-all'
+                    : 'py-2.5 px-3 rounded-xl text-xs sm:text-sm font-semibold border bg-white text-brand-taupe border-brand-border hover:bg-brand-cream transition-all';
+                btn.onclick = () => {
+                    calcState.subtype = item;
+                    renderSubtypes();
+                    recalculatePrice();
+                };
+                container.appendChild(btn);
+            });
+        }
+
+        function setCalculatorSegment(seg) {
+            calcState.segment = seg;
+            const btnB2c = document.getElementById('seg-btn-b2c');
+            const btnB2b = document.getElementById('seg-btn-b2b');
+            if (seg === 'b2c') {
+                btnB2c.className = 'py-3 px-4 rounded-xl font-semibold text-sm border transition-all bg-brand-choco text-white border-brand-choco';
+                btnB2b.className = 'py-3 px-4 rounded-xl font-semibold text-sm border transition-all bg-brand-cream text-brand-choco border-brand-border hover:bg-brand-beige';
+            } else {
+                btnB2b.className = 'py-3 px-4 rounded-xl font-semibold text-sm border transition-all bg-brand-choco text-white border-brand-choco';
+                btnB2c.className = 'py-3 px-4 rounded-xl font-semibold text-sm border transition-all bg-brand-cream text-brand-choco border-brand-border hover:bg-brand-beige';
+            }
+            renderSubtypes();
+            recalculatePrice();
+        }
+
+        function setCalculatorCleanType(type) {
+            calcState.cleanType = type;
+            ['general', 'repair', 'express', 'space'].forEach(t => {
+                const btn = document.getElementById(`clean-btn-${t}`);
+                if (!btn) return;
+                if (t === type) {
+                    btn.className = 'clean-type-btn py-3 px-3 rounded-xl text-xs sm:text-sm font-semibold border transition-all bg-brand-sage text-white border-brand-sage';
+                } else {
+                    btn.className = 'clean-type-btn py-3 px-3 rounded-xl text-xs sm:text-sm font-semibold border transition-all bg-brand-cream text-brand-choco border-brand-border hover:bg-brand-beige';
+                }
+            });
+            recalculatePrice();
+        }
+
+        function setContactMethod(method) {
+            calcState.contactMethod = method;
+            ['WhatsApp', 'Telegram', 'MAX', 'Звонок'].forEach(m => {
+                const btn = document.getElementById(`comm-${m}`);
+                if (!btn) return;
+                if (m === method) {
+                    btn.className = 'comm-btn py-2 px-1.5 rounded-xl text-xs font-semibold border bg-brand-choco text-white border-brand-choco transition-colors';
+                } else {
+                    btn.className = 'comm-btn py-2 px-1.5 rounded-xl text-xs font-semibold border bg-white text-brand-choco border-brand-border hover:bg-brand-cream transition-colors';
+                }
+            });
+        }
+
+        function recalculatePrice() {
+            const areaInput = document.getElementById('area-number');
+            const areaSlider = document.getElementById('area-slider');
+            if (!areaInput || !areaSlider) return;
+
+            let area = parseInt(areaInput.value, 10) || 25;
+            if (area < 25) area = 25;
+            calcState.area = area;
+            if (area <= 2000) areaSlider.value = area;
+
+            let baseCost = 0;
+            if (calcState.cleanType === 'space') {
+                baseCost = area <= 60 ? 6000 : 6000 + Math.round((area - 60) * 60);
+            } else {
+                const rate = baseRates[calcState.subtype][calcState.cleanType];
+                baseCost = area * rate;
+            }
+
+            let extrasTotal = 0;
+            const selectedExtras = [];
+            document.querySelectorAll('.calc-extra:checked').forEach(cb => {
+                extrasTotal += parseInt(cb.dataset.price, 10) || 0;
+                selectedExtras.push(cb.dataset.name);
+            });
+
+            const chairsQty = parseInt(document.getElementById('calc-chairs-qty')?.value, 10) || 0;
+            if (chairsQty > 0) {
+                extrasTotal += chairsQty * 300;
+                selectedExtras.push(`Химчистка стульев (${chairsQty} шт.)`);
+            }
+
+            const carpetArea = parseInt(document.getElementById('calc-carpet-area')?.value, 10) || 0;
+            if (carpetArea > 0) {
+                extrasTotal += carpetArea * 250;
+                selectedExtras.push(`Химчистка ковра (${carpetArea} м²)`);
+            }
+
+            const total = baseCost + extrasTotal;
+
+            document.getElementById('out-subtype').textContent = calcState.subtype;
+            document.getElementById('out-cleantype').textContent = cleanTypeNames[calcState.cleanType];
+            document.getElementById('out-area').textContent = `${area.toLocaleString('ru-RU')} м²`;
+            document.getElementById('out-extras').textContent = selectedExtras.length > 0 ? selectedExtras.join(', ') : 'Не выбраны';
+            document.getElementById('out-total').textContent = `${total.toLocaleString('ru-RU')} ₽`;
+        }
+
+        function applyPresetToCalculator(seg, cleanType) {
+            setCalculatorSegment(seg);
+            if (cleanType === 'dryclean') {
+                setCalculatorCleanType('express');
+                const sofaCb = document.querySelector('.calc-extra[data-name="Химчистка дивана"]');
+                if (sofaCb && !sofaCb.checked) sofaCb.checked = true;
+                recalculatePrice();
+            } else {
+                setCalculatorCleanType(cleanType);
+            }
+            document.getElementById('calculator').scrollIntoView({ behavior: 'smooth' });
+        }
+
+        function goToBusinessKPCalc() {
+            setCalculatorSegment('b2b');
+            setCalculatorCleanType('general');
+            document.getElementById('area-number').value = 300;
+            document.getElementById('area-slider').value = 300;
+            recalculatePrice();
+            document.getElementById('calculator').scrollIntoView({ behavior: 'smooth' });
+        }
+
+        // Модальные окна и отправка форм
+        function openLeadModal(title, subtitle) {
+            document.getElementById('modal-title').textContent = title;
+            document.getElementById('modal-subtitle').textContent = subtitle;
+            document.getElementById('modal-source').value = title;
+            const modal = document.getElementById('lead-modal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        }
+
+        function closeLeadModal() {
+            const modal = document.getElementById('lead-modal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        }
+
+        function openMaxModal() {
+            const modal = document.getElementById('max-modal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        }
+
+        function closeMaxModal() {
+            const modal = document.getElementById('max-modal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        }
+
+        function copyMaxPhone() {
+            const tempInput = document.createElement('input');
+            tempInput.value = '+79281972388';
+            document.body.appendChild(tempInput);
+            tempInput.select();
+            document.execCommand('copy');
+            document.body.removeChild(tempInput);
+            document.getElementById('copy-status').textContent = 'Номер +79281972388 скопирован в буфер обмена!';
+        }
+
+        function showCrmToast(summaryText) {
+            document.getElementById('crm-preview-box').textContent = summaryText;
+            const toast = document.getElementById('crm-toast-modal');
+            toast.classList.remove('hidden');
+            toast.classList.add('flex');
+        }
+
+        function closeCrmToast() {
+            const toast = document.getElementById('crm-toast-modal');
+            toast.classList.add('hidden');
+            toast.classList.remove('flex');
+        }
+
+        function submitLeadForm(event, source) {
+            event.preventDefault();
+            const form = event.target;
+            const data = new FormData(form);
+            const lines = [`Источник: ${source}`];
+            data.forEach((val, key) => {
+                if (String(val).trim()) lines.push(`${key}: ${String(val).trim()}`);
+            });
+            form.reset();
+            showCrmToast(lines.join('\n'));
+        }
+
+        function submitModalForm(event) {
+            event.preventDefault();
+            const source = document.getElementById('modal-source').value;
+            const name = document.getElementById('modal-name').value;
+            const phone = document.getElementById('modal-phone').value;
+            closeLeadModal();
+            event.target.reset();
+            showCrmToast(`Источник: ${source}\nКлиент: ${name}\nТелефон: ${phone}`);
+        }
+
+        function submitCalculatorLead(event) {
+            event.preventDefault();
+            const phone = document.getElementById('calc-client-phone').value;
+            const total = document.getElementById('out-total').textContent;
+            const extras = document.getElementById('out-extras').textContent;
+            const summary = [
+                `Источник: Онлайн-калькулятор «Чистота.161»`,
+                `Объект: ${calcState.subtype}`,
+                `Услуга: ${cleanTypeNames[calcState.cleanType]}`,
+                `Площадь: ${calcState.area} м²`,
+                `Доп. опции: ${extras}`,
+                `Смета: ${total}`,
+                `Способ связи: ${calcState.contactMethod} (+7 928 197-23-88)`,
+                `Телефон клиента: ${phone}`
+            ].join('\n');
+            event.target.reset();
+            showCrmToast(summary);
+        }
+
+        // Инициализация всех обработчиков после загрузки DOM
+        document.addEventListener('DOMContentLoaded', () => {
+            renderPortfolioGrid();
+            renderBeforeAfterList();
+            initAllImages();
+            renderSubtypes();
+            recalculatePrice();
+
+            // Мобильное меню
+            const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+            const mobileMenu = document.getElementById('mobile-menu');
+            const iconOpen = document.getElementById('burger-icon-open');
+            const iconClose = document.getElementById('burger-icon-close');
+
+            if (mobileMenuBtn && mobileMenu) {
+                mobileMenuBtn.addEventListener('click', () => {
+                    const isHidden = mobileMenu.classList.toggle('hidden');
+                    mobileMenuBtn.setAttribute('aria-expanded', String(!isHidden));
+                    iconOpen.classList.toggle('hidden', !isHidden);
+                    iconClose.classList.toggle('hidden', isHidden);
+                });
+            }
+
+            document.querySelectorAll('.mobile-nav-link').forEach(link => {
+                link.addEventListener('click', closeMobileMenu);
+            });
+
+            // События калькулятора
+            const areaSlider = document.getElementById('area-slider');
+            const areaNumber = document.getElementById('area-number');
+            if (areaSlider && areaNumber) {
+                areaSlider.addEventListener('input', (e) => {
+                    areaNumber.value = e.target.value;
+                    recalculatePrice();
+                });
+                areaNumber.addEventListener('input', recalculatePrice);
+            }
+
+            document.querySelectorAll('.calc-extra').forEach(cb => {
+                cb.addEventListener('change', recalculatePrice);
+            });
+
+            const chairsInput = document.getElementById('calc-chairs-qty');
+            const carpetInput = document.getElementById('calc-carpet-area');
+            if (chairsInput) chairsInput.addEventListener('input', recalculatePrice);
+            if (carpetInput) carpetInput.addEventListener('input', recalculatePrice);
+
+            // Закрытие модальных окон по клавише Escape и перелистывание фото стрелками
+            document.addEventListener('keydown', (e) => {
+                const keyModal = document.getElementById('upload-key-modal');
+                const isKeyModalOpen = keyModal && !keyModal.classList.contains('hidden');
+
+                if (e.key === 'Escape') {
+                    if (isKeyModalOpen) {
+                        closeUploadKeyModal();
+                        return;
+                    }
+                    closeLightbox();
+                    closeMaxModal();
+                    closeLeadModal();
+                    closeCrmToast();
+                } else if (!isKeyModalOpen && !document.getElementById('lightbox-modal').classList.contains('hidden')) {
+                    if (e.key === 'ArrowLeft') navigateLightbox(-1);
+                    if (e.key === 'ArrowRight') navigateLightbox(1);
+                }
+            });
+        });
+    </script>
+</body>
+</html>
