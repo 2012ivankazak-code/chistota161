@@ -777,22 +777,16 @@
         <!-- ==================== ОТЗЫВЫ КЛИЕНТОВ ==================== -->
         <section id="reviews" class="py-16 sm:py-24 bg-brand-beige/55 border-b border-brand-border">
             <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-                <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-10">
-                    <div class="max-w-2xl">
-                        <span class="inline-block px-3.5 py-1 rounded-full bg-brand-sagePastel text-brand-choco text-xs font-bold uppercase tracking-wider mb-3">
-                            Отзывы клиентов • Рейтинг 4.9 / 5
-                        </span>
-                        <h2 class="text-3xl sm:text-4xl font-bold text-brand-choco leading-tight">
-                            Что говорят клиенты «Чистота.161»
-                        </h2>
-                        <p class="text-sm sm:text-base text-brand-taupe mt-2.5">
-                            Реальные впечатления владельцев квартир, коттеджей и руководителей офисов Ростова-на-Дону.
-                        </p>
-                    </div>
-
-                    <button type="button" onclick="openReviewModal()" class="px-5 py-3 rounded-xl bg-white hover:bg-brand-cream border border-brand-border text-brand-choco font-semibold text-xs sm:text-sm shadow-card transition-colors shrink-0">
-                        Оставить отзыв
-                    </button>
+                <div class="max-w-2xl mb-10">
+                    <span class="inline-block px-3.5 py-1 rounded-full bg-brand-sagePastel text-brand-choco text-xs font-bold uppercase tracking-wider mb-3">
+                        Отзывы клиентов • Рейтинг 4.9 / 5
+                    </span>
+                    <h2 class="text-3xl sm:text-4xl font-bold text-brand-choco leading-tight">
+                        Что говорят клиенты «Чистота.161»
+                    </h2>
+                    <p class="text-sm sm:text-base text-brand-taupe mt-2.5">
+                        Реальные впечатления владельцев квартир, коттеджей и руководителей офисов Ростова-на-Дону.
+                    </p>
                 </div>
 
                 <!-- Сетка отзывов -->
@@ -951,26 +945,6 @@
         </div>
     </footer>
 
-    <!-- ==================== МОДАЛЬНОЕ ОКНО: ОСТАВИТЬ ОТЗЫВ ==================== -->
-    <div id="review-modal" onclick="closeReviewModal()" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-brand-choco/65 backdrop-blur-sm">
-        <div onclick="event.stopPropagation()" class="relative w-full max-w-md max-h-[90vh] overflow-y-auto rounded-3xl bg-brand-cream border border-brand-border p-6 sm:p-8 shadow-elevated">
-            <button type="button" onclick="closeReviewModal()" aria-label="Закрыть окно отзыва" class="absolute top-5 right-5 w-9 h-9 rounded-full bg-white border border-brand-border text-brand-choco flex items-center justify-center hover:bg-brand-beige transition-colors">
-                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
-                </svg>
-            </button>
-
-            <span class="inline-block px-3 py-1 rounded-full bg-brand-sagePastel text-brand-choco text-xs font-bold mb-3">Ваш отзыв</span>
-            <h3 class="text-2xl font-bold text-brand-choco mb-2">Поделитесь впечатлением</h3>
-            <p class="text-xs sm:text-sm text-brand-taupe mb-5">
-                Расскажите, какую уборку вы заказывали в «Чистота.161».
-            </p>
-
-            <form onsubmit="submitReviewForm(event)" class="space-y-4">
-                <div>
-                    <label class="block text-xs font-bold uppercase tracking-wider text-brand-taupe mb-1.5">Ваше имя</label>
-                    <input type="text" id="rev-name" required placeholder="Например: Екатерина С." class="w-full px-4 py-3 rounded-xl bg-white border border-brand-border text-brand-choco text-sm focus:outline-none focus:border-brand-sage">
-                </div>
                 <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
                     <div>
                         <label class="block text-xs font-bold uppercase tracking-wider text-brand-taupe mb-1.5">Услуга</label>
@@ -1987,37 +1961,6 @@
             `).join('');
         }
 
-        function openReviewModal() {
-            const modal = document.getElementById('review-modal');
-            modal.classList.remove('hidden');
-            modal.classList.add('flex');
-        }
-
-        function closeReviewModal() {
-            const modal = document.getElementById('review-modal');
-            modal.classList.add('hidden');
-            modal.classList.remove('flex');
-        }
-
-        function submitReviewForm(event) {
-            event.preventDefault();
-            const name = document.getElementById('rev-name').value.trim();
-            const service = document.getElementById('rev-service').value;
-            const rating = parseInt(document.getElementById('rev-rating').value, 10) || 5;
-            const text = document.getElementById('rev-text').value.trim();
-            if (!name || !text) return;
-            REVIEWS_DATA.unshift({
-                name,
-                meta: 'Ростов-на-Дону',
-                service,
-                rating,
-                date: 'Только что',
-                text
-            });
-            renderReviews();
-            event.target.reset();
-            closeReviewModal();
-        }
 
         // Лайтбокс + защищённая загрузка фото по скрытому ключу
         let isPhotoUploadAuthorized = false;
@@ -2507,7 +2450,6 @@
                     }
                     closePrivacyModal();
                     closeCookieSettingsModal();
-                    closeReviewModal();
                     closeLightbox();
                     closeMaxModal();
                     closeLeadModal();
