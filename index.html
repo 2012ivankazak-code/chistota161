@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Чистота.161 — Клининговая компания в Ростове-на-Дону | B2B и Премиум B2C</title>
-    <meta name="description" content="Профессиональная уборка для дома и бизнеса в Ростове-на-Дону с гарантией конфиденциальности (NDA). 15 разделов генеральной уборки от 350 ₽/м², уборка после ремонта от 380 ₽/м², организация пространства от 6 000 ₽. Более 2 700 объектов, отзывы клиентов.">
+    <meta name="description" content="Профессиональная уборка для дома и бизнеса в Ростове-на-Дону с гарантией конфиденциальности (NDA). 15 разделов генеральной уборки от 350 ₽/м², уборка после ремонта от 380 ₽/м², организация пространства от 6 000 ₽. Более 2 700 объектов.">
 
     <!-- Google Fonts: Inter -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -104,18 +104,18 @@
         #cookie-banner {
             padding-bottom: env(safe-area-inset-bottom, 0px);
         }
-        input[type="range"] {
+        #area-slider {
             -webkit-appearance: none;
             appearance: none;
             background: transparent;
             cursor: pointer;
         }
-        input[type="range"]::-webkit-slider-runnable-track {
+        #area-slider::-webkit-slider-runnable-track {
             background: #DFD7C8;
             height: 0.45rem;
             border-radius: 999px;
         }
-        input[type="range"]::-webkit-slider-thumb {
+        #area-slider::-webkit-slider-thumb {
             -webkit-appearance: none;
             appearance: none;
             margin-top: -6px;
@@ -127,22 +127,120 @@
             box-shadow: 0 2px 8px rgba(58, 38, 24, 0.25);
             transition: transform 0.15s ease, background-color 0.15s ease;
         }
-        input[type="range"]::-webkit-slider-thumb:hover {
+        #area-slider::-webkit-slider-thumb:hover {
             transform: scale(1.1);
             background-color: #52614D;
         }
-        input[type="range"]::-moz-range-track {
+        #area-slider::-moz-range-track {
             background: #DFD7C8;
             height: 0.45rem;
             border-radius: 999px;
         }
-        input[type="range"]::-moz-range-thumb {
+        #area-slider::-moz-range-thumb {
             background-color: #6B7C65;
             height: 1.25rem;
             width: 1.25rem;
             border-radius: 999px;
             border: 3px solid #FFFFFF;
             box-shadow: 0 2px 8px rgba(58, 38, 24, 0.25);
+        }
+
+        /* Интерактивный слайдер сравнения ДО / ПОСЛЕ */
+        .ba-slider {
+            position: relative;
+            overflow: hidden;
+            user-select: none;
+            -webkit-user-select: none;
+            touch-action: pan-y;
+            background-color: #EDE6D8;
+            --pos: 50%;
+        }
+        .ba-slider img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+            pointer-events: none;
+        }
+        .ba-before-layer {
+            position: absolute;
+            inset: 0;
+            clip-path: inset(0 calc(100% - var(--pos)) 0 0);
+            -webkit-clip-path: inset(0 calc(100% - var(--pos)) 0 0);
+            will-change: clip-path;
+        }
+        .ba-divider {
+            position: absolute;
+            top: 0;
+            bottom: 0;
+            left: var(--pos);
+            width: 3px;
+            margin-left: -1.5px;
+            background: #FFFFFF;
+            box-shadow: 0 0 12px rgba(58, 38, 24, 0.55);
+            pointer-events: none;
+            z-index: 15;
+        }
+        .ba-handle {
+            position: absolute;
+            top: 50%;
+            left: var(--pos);
+            transform: translate(-50%, -50%);
+            width: 44px;
+            height: 44px;
+            border-radius: 9999px;
+            background: #FFFFFF;
+            color: #3A2618;
+            border: 3px solid #6B7C65;
+            box-shadow: 0 6px 20px rgba(58, 38, 24, 0.35);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            pointer-events: none;
+            z-index: 16;
+            transition: transform 0.12s ease, background-color 0.15s ease, color 0.15s ease;
+        }
+        .ba-slider-sm .ba-handle {
+            width: 34px;
+            height: 34px;
+            border-width: 2px;
+        }
+        .ba-slider:hover .ba-handle,
+        .ba-slider:focus-within .ba-handle {
+            transform: translate(-50%, -50%) scale(1.08);
+            background: #6B7C65;
+            color: #FFFFFF;
+        }
+        .ba-range {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            margin: 0;
+            padding: 0;
+            opacity: 0;
+            cursor: ew-resize;
+            z-index: 20;
+            -webkit-appearance: none;
+            appearance: none;
+            background: transparent;
+        }
+        .ba-range::-webkit-slider-runnable-track {
+            height: 100%;
+        }
+        .ba-range::-webkit-slider-thumb {
+            -webkit-appearance: none;
+            appearance: none;
+            width: 44px;
+            height: 100%;
+        }
+        .ba-range::-moz-range-track {
+            height: 100%;
+        }
+        .ba-range::-moz-range-thumb {
+            width: 44px;
+            height: 100%;
+            border: 0;
         }
         .photo-stage {
             background-color: #EDE6D8;
@@ -194,7 +292,6 @@
                     <a href="#cases" class="hover:text-brand-sage transition-colors py-2 whitespace-nowrap">Кейсы</a>
                     <a href="#services" class="hover:text-brand-sage transition-colors py-2 whitespace-nowrap">Услуги и цены</a>
                     <a href="#calculator" class="hover:text-brand-sage transition-colors py-2 whitespace-nowrap">Калькулятор</a>
-                    <a href="#reviews" class="hover:text-brand-sage transition-colors py-2 whitespace-nowrap">Отзывы</a>
                     <a href="#contacts" class="hover:text-brand-sage transition-colors py-2 whitespace-nowrap">Контакты</a>
                 </nav>
 
@@ -208,9 +305,6 @@
                     </div>
                     <a href="#calculator" class="hidden md:inline-flex items-center justify-center px-3.5 sm:px-4 py-2.5 rounded-xl bg-brand-sage hover:bg-brand-sageDark text-white text-xs sm:text-sm font-semibold shadow-sm transition-colors whitespace-nowrap">
                         Смета онлайн
-                    </a>
-                    <a href="tel:+79281972388" class="md:hidden inline-flex items-center justify-center px-2.5 sm:px-3 py-2 rounded-xl bg-brand-sagePastel text-brand-choco text-[11px] sm:text-xs font-bold whitespace-nowrap">
-                        Позвонить
                     </a>
                     <button type="button" id="mobile-menu-btn" aria-label="Открыть меню" aria-expanded="false" class="xl:hidden p-2 sm:p-2.5 rounded-xl bg-brand-beige text-brand-choco hover:bg-brand-sagePastel transition-colors shrink-0">
                         <svg id="burger-icon-open" class="w-5 h-5 sm:w-6 sm:h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -230,7 +324,6 @@
             <a href="#cases" class="mobile-nav-link block py-2.5 px-3 rounded-xl hover:bg-brand-beige font-semibold text-brand-choco text-sm">Кейсы до и после</a>
             <a href="#services" class="mobile-nav-link block py-2.5 px-3 rounded-xl hover:bg-brand-beige font-semibold text-brand-choco text-sm">Перечень услуг и цены</a>
             <a href="#calculator" class="mobile-nav-link block py-2.5 px-3 rounded-xl hover:bg-brand-beige font-semibold text-brand-choco text-sm">Калькулятор сметы</a>
-            <a href="#reviews" class="mobile-nav-link block py-2.5 px-3 rounded-xl hover:bg-brand-beige font-semibold text-brand-choco text-sm">Отзывы клиентов</a>
             <a href="#contacts" class="mobile-nav-link block py-2.5 px-3 rounded-xl hover:bg-brand-beige font-semibold text-brand-choco text-sm">Контакты</a>
 
             <div class="pt-3 mt-2 border-t border-brand-border space-y-2.5 px-1">
@@ -327,20 +420,21 @@
                                 </div>
                             </div>
 
-                            <!-- Компактная пара до/после (9.jpg -> 10.jpg) -->
-                            <div class="grid grid-cols-2 gap-3">
-                                <div onclick="openPhotoById('ba5_before')" class="group cursor-pointer rounded-xl overflow-hidden border border-white/10">
-                                    <div class="photo-stage h-24 sm:h-28">
-                                        <img data-photo-key="ba5_before" alt="Известковый камень ДО">
-                                        <span class="absolute top-2 left-2 px-2 py-0.5 rounded bg-brand-choco/90 text-white text-[10px] font-bold">ДО</span>
-                                    </div>
+                            <!-- Интерактивный мини-слайдер ДО / ПОСЛЕ (9.jpg ↔ 10.jpg) -->
+                            <div class="ba-slider ba-slider-sm rounded-2xl border border-white/15 h-32 sm:h-36" style="--pos: 50%;">
+                                <img data-photo-key="ba5_after" data-original-file="10.jpg" alt="Налёт убран за 20 мин">
+                                <div class="ba-before-layer">
+                                    <img data-photo-key="ba5_before" data-original-file="9.jpg" alt="Известковый камень ДО">
                                 </div>
-                                <div onclick="openPhotoById('ba5_after')" class="group cursor-pointer rounded-xl overflow-hidden border-2 border-brand-sage">
-                                    <div class="photo-stage h-24 sm:h-28">
-                                        <img data-photo-key="ba5_after" alt="Налёт убран за 20 мин">
-                                        <span class="absolute top-2 left-2 px-2 py-0.5 rounded bg-brand-sage text-white text-[10px] font-bold">ПОСЛЕ</span>
-                                    </div>
+                                <span class="absolute top-2 left-2 z-10 px-2 py-0.5 rounded bg-brand-choco/90 text-white text-[10px] font-bold pointer-events-none">ДО</span>
+                                <span class="absolute top-2 right-2 z-10 px-2 py-0.5 rounded bg-brand-sage text-white text-[10px] font-bold pointer-events-none">ПОСЛЕ</span>
+                                <div class="ba-divider"></div>
+                                <div class="ba-handle" aria-hidden="true">
+                                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M8 9l-3 3 3 3M16 9l3 3-3 3"/>
+                                    </svg>
                                 </div>
+                                <input type="range" min="0" max="100" value="50" class="ba-range" aria-label="Сравнить фото до и после" oninput="updateBeforeAfterSlider(this)">
                             </div>
 
                             <div class="flex flex-wrap items-center justify-between gap-2 pt-1 text-xs">
@@ -436,7 +530,7 @@
                             Реальные кейсы: До и После уборки
                         </h2>
                         <p class="text-sm sm:text-base text-brand-taupe mt-2.5">
-                            Нажмите на любое фото для увеличения. В каждом кейсе — задача, результат и реальный срок выполнения.
+                            Потяните ползунок влево или вправо, чтобы сравнить результат «ДО» и «ПОСЛЕ». В каждом кейсе — задача, результат и реальный срок.
                         </p>
                     </div>
 
@@ -800,27 +894,6 @@
             </div>
         </section>
 
-        <!-- ==================== ОТЗЫВЫ КЛИЕНТОВ ==================== -->
-        <section id="reviews" class="py-16 sm:py-24 bg-brand-beige/55 border-b border-brand-border">
-            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-                <div class="max-w-2xl mb-10">
-                    <span class="inline-block px-3.5 py-1 rounded-full bg-brand-sagePastel text-brand-choco text-xs font-bold uppercase tracking-wider mb-3">
-                        Отзывы клиентов • Рейтинг 4.9 / 5
-                    </span>
-                    <h2 class="text-3xl sm:text-4xl font-bold text-brand-choco leading-tight">
-                        Что говорят клиенты «Чистота.161»
-                    </h2>
-                    <p class="text-sm sm:text-base text-brand-taupe mt-2.5">
-                        Реальные впечатления владельцев квартир, коттеджей и руководителей офисов Ростова-на-Дону.
-                    </p>
-                </div>
-
-                <!-- Сетка отзывов -->
-                <div id="reviews-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-                    <!-- Рендерится скриптом из REVIEWS_DATA -->
-                </div>
-            </div>
-        </section>
 
         <!-- ==================== КОМАНДА (2 РОЛИ) И КОНТАКТЫ ==================== -->
         <section id="contacts" class="py-16 sm:py-24 bg-brand-cream">
@@ -951,7 +1024,6 @@
                     <a href="#cases" class="hover:text-white transition-colors">Кейсы</a>
                     <a href="#services" class="hover:text-white transition-colors">Услуги и цены</a>
                     <a href="#calculator" class="hover:text-white transition-colors">Калькулятор</a>
-                    <a href="#reviews" class="hover:text-white transition-colors">Отзывы</a>
                     <a href="#contacts" class="hover:text-white transition-colors">Контакты</a>
                 </div>
 
@@ -1703,59 +1775,6 @@
             }
         ];
 
-        // 5. Отзывы клиентов
-        const DEFAULT_REVIEWS = [
-            {
-                name: 'Анна К.',
-                meta: 'Квартира 78 м² • ЗЖМ, Ростов-на-Дону',
-                service: 'Уборка после ремонта',
-                rating: 5,
-                date: 'Ноябрь 2026',
-                text: 'Заказывали уборку после капитального ремонта с мраморной плиткой в ванной и 3D-стеной в спальне. Технолог заранее проверила все поверхности, убрали всю строительную пыль и затирку за 5 часов. Ни одной царапины, смета не изменилась ни на рубль.'
-            },
-            {
-                name: 'Дмитрий В.',
-                meta: 'Офис 320 м² • Центр, БЦ (B2B)',
-                service: 'Корпоративный клининг',
-                rating: 5,
-                date: 'Октябрь 2026',
-                text: 'Перевели офис на постоянное обслуживание в «Чистота.161». Подписали договор с NDA, документы приходят вовремя по ЭДО, уборка проходит вечером после 19:00 — сотрудники приходят утром в идеально чистый офис.'
-            },
-            {
-                name: 'Марина Л.',
-                meta: 'Квартира 64 м² • СЖМ',
-                service: 'Генеральная уборка',
-                rating: 5,
-                date: 'Октябрь 2026',
-                text: 'Очень понравился подход по 15 разделам — действительно протёрли даже верх кухонных шкафов, розетки, двери и плинтусы вручную. Отдельно заказывали удаление известкового камня в душевой: клапан стал как новый за 20 минут!'
-            },
-            {
-                name: 'Ольга Т.',
-                meta: 'Коттедж 180 м² • Аксай',
-                service: 'Организация пространства',
-                rating: 5,
-                date: 'Сентябрь 2026',
-                text: 'Заказывали организацию гардеробной и кухонных шкафов вместе с генеральной уборкой. Наконец-то в доме порядок, который легко поддерживать. Бригада приехала вовремя, с мед. книжками и своей эко-химией без резкого запаха.'
-            },
-            {
-                name: 'Сергей Н.',
-                meta: 'Квартира 55 м² • Нахичевань',
-                service: 'Химчистка мебели + кухня',
-                rating: 5,
-                date: 'Сентябрь 2026',
-                text: 'Делали химчистку светлого углового дивана и мойку холодильника внутри. Ушли все старые пятна и запахи, диван высох к вечеру. Удобно, что сразу в калькуляторе видно честную цену.'
-            },
-            {
-                name: 'Елена М.',
-                meta: 'Квартира 92 м² • Александровка',
-                service: 'Генеральная уборка',
-                rating: 5,
-                date: 'Август 2026',
-                text: 'Убирали перед приездом гостей, пока мы были на работе. Менеджер прислала подробный фотоотчёт до и после каждой комнаты — кухня и санузел сияют. Однозначно будем обращаться снова.'
-            }
-        ];
-
-        let REVIEWS_DATA = [...DEFAULT_REVIEWS];
 
         const ALL_GALLERY_ITEMS = [
             { key: 'tech', file: '1.jpg', title: 'Технолог «Чистота.161» — контроль качества', desc: 'Подбор безопасной химии, аудит сложных поверхностей и приёмка объекта по чек-листу.' },
@@ -1846,35 +1865,59 @@
             }
         }
 
+        function updateBeforeAfterSlider(rangeInput) {
+            const slider = rangeInput && rangeInput.closest('.ba-slider');
+            if (!slider) return;
+            slider.style.setProperty('--pos', rangeInput.value + '%');
+        }
+
         function renderBeforeAfterList() {
             const container = document.getElementById('cases-panel-ba');
             if (!container) return;
             container.innerHTML = BEFORE_AFTER_DATA.map(pair => `
-                <article class="rounded-3xl bg-white border border-brand-border p-5 sm:p-6 shadow-soft">
+                <article class="rounded-3xl bg-white border border-brand-border p-4 sm:p-6 shadow-soft">
                     <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
                         <div>
                             <span class="text-xs font-bold uppercase tracking-wider text-brand-sage">${pair.tag}</span>
-                            <h3 class="text-xl sm:text-2xl font-bold text-brand-choco">${pair.title}</h3>
+                            <h3 class="text-lg sm:text-2xl font-bold text-brand-choco">${pair.title}</h3>
                         </div>
                         <span class="px-3.5 py-1 rounded-full bg-brand-sagePastel text-brand-choco text-xs font-bold">
                             Срок: ${pair.duration}
                         </span>
                     </div>
 
-                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-4">
-                        <div onclick="openPhotoById('${pair.beforeId}')" class="group cursor-pointer rounded-2xl border border-brand-border overflow-hidden bg-brand-beige flex flex-col">
-                            <div class="photo-stage h-56 sm:h-64">
+                    <!-- Объединённый интерактивный слайдер ДО / ПОСЛЕ -->
+                    <div class="rounded-2xl overflow-hidden border border-brand-border bg-brand-beige mb-4">
+                        <div class="ba-slider h-64 sm:h-80 lg:h-[420px]" style="--pos: 50%;">
+                            <img data-photo-key="${pair.afterId}" data-original-file="${pair.afterFile}" alt="${pair.afterBadge}">
+                            <div class="ba-before-layer">
                                 <img data-photo-key="${pair.beforeId}" data-original-file="${pair.beforeFile}" alt="${pair.title} ДО">
-                                <span class="absolute top-3 left-3 px-3 py-1 rounded-lg bg-brand-choco text-white text-xs font-bold shadow">ДО</span>
                             </div>
-                            <p class="p-2.5 bg-brand-cream text-xs text-brand-taupe font-medium text-center">${pair.beforeCaption}</p>
+                            <span class="absolute top-3 left-3 z-10 px-2.5 sm:px-3 py-1 rounded-lg bg-brand-choco/90 text-white text-[11px] sm:text-xs font-bold shadow pointer-events-none">ДО</span>
+                            <span class="absolute top-3 right-3 z-10 max-w-[65%] px-2.5 sm:px-3 py-1 rounded-lg bg-brand-sage text-white text-[11px] sm:text-xs font-bold leading-snug text-right shadow pointer-events-none">${pair.afterBadge}</span>
+                            <div class="ba-divider"></div>
+                            <div class="ba-handle" aria-hidden="true">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M8 9l-3 3 3 3M16 9l3 3-3 3"/>
+                                </svg>
+                            </div>
+                            <input type="range" min="0" max="100" value="50" class="ba-range" aria-label="Сравнение до и после: ${pair.title}" oninput="updateBeforeAfterSlider(this)">
                         </div>
-                        <div onclick="openPhotoById('${pair.afterId}')" class="group cursor-pointer rounded-2xl border-2 border-brand-sage overflow-hidden bg-brand-beige flex flex-col">
-                            <div class="photo-stage h-56 sm:h-64">
-                                <img data-photo-key="${pair.afterId}" data-original-file="${pair.afterFile}" alt="${pair.afterBadge}">
-                                <span class="absolute top-3 left-3 max-w-[calc(100%-1.5rem)] px-2.5 sm:px-3 py-1 rounded-lg bg-brand-sage text-white text-[11px] sm:text-xs font-bold leading-snug shadow">${pair.afterBadge}</span>
+
+                        <!-- Подписи к фото и кнопки открытия оригиналов ДО / ПОСЛЕ -->
+                        <div class="p-3 sm:p-3.5 bg-brand-cream border-t border-brand-border flex flex-col sm:flex-row sm:items-center justify-between gap-2.5 text-xs">
+                            <div class="space-y-0.5 text-brand-taupe min-w-0">
+                                <p><strong class="text-brand-choco">ДО:</strong> ${pair.beforeCaption}</p>
+                                <p><strong class="text-brand-sage">ПОСЛЕ:</strong> ${pair.afterCaption}</p>
                             </div>
-                            <p class="p-2.5 bg-brand-sagePastel/60 text-xs text-brand-choco font-bold text-center">${pair.afterCaption}</p>
+                            <div class="grid grid-cols-2 sm:flex items-center gap-2 shrink-0">
+                                <button type="button" onclick="openPhotoById('${pair.beforeId}')" class="px-3 py-2 rounded-xl bg-white hover:bg-brand-beige border border-brand-border text-brand-choco font-semibold text-[11px] sm:text-xs text-center transition-colors">
+                                    Открыть ДО
+                                </button>
+                                <button type="button" onclick="openPhotoById('${pair.afterId}')" class="px-3 py-2 rounded-xl bg-brand-sagePastel/70 hover:bg-brand-sage hover:text-white border border-brand-border text-brand-choco font-semibold text-[11px] sm:text-xs text-center transition-colors">
+                                    Открыть ПОСЛЕ
+                                </button>
+                            </div>
                         </div>
                     </div>
 
@@ -1933,29 +1976,6 @@
             });
         }
 
-        // Отзывы
-        function renderReviews() {
-            const grid = document.getElementById('reviews-grid');
-            if (!grid) return;
-            grid.innerHTML = REVIEWS_DATA.map(r => `
-                <article class="rounded-3xl bg-white border border-brand-border p-6 shadow-card flex flex-col justify-between gap-4">
-                    <div class="space-y-3">
-                        <div class="flex flex-wrap items-center justify-between gap-2">
-                            <span class="text-amber-500 text-sm tracking-widest" aria-label="Оценка ${r.rating} из 5">${'★'.repeat(r.rating)}${'☆'.repeat(5 - r.rating)}</span>
-                            <span class="px-2.5 py-1 rounded-lg bg-brand-sagePastel text-brand-choco text-[11px] font-bold">${r.service}</span>
-                        </div>
-                        <p class="text-sm text-brand-choco leading-relaxed">«${r.text}»</p>
-                    </div>
-                    <div class="pt-3 border-t border-brand-border flex items-center justify-between gap-2 text-xs">
-                        <div>
-                            <p class="font-bold text-brand-choco">${r.name}</p>
-                            <p class="text-brand-taupe">${r.meta}</p>
-                        </div>
-                        <span class="text-brand-taupe shrink-0">${r.date}</span>
-                    </div>
-                </article>
-            `).join('');
-        }
 
 
         // Лайтбокс + защищённая загрузка фото по скрытому ключу
@@ -2430,7 +2450,6 @@
         document.addEventListener('DOMContentLoaded', () => {
             renderBeforeAfterList();
             renderPortfolioGrid();
-            renderReviews();
             initAllImages();
             renderSubtypes();
             recalculatePrice();
