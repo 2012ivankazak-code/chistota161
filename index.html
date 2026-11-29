@@ -540,7 +540,7 @@
                             До и После (5 кейсов)
                         </button>
                         <button type="button" id="cases-mode-objects" onclick="switchCasesMode('objects')" class="w-full lg:w-auto px-4 sm:px-5 py-3 sm:py-2.5 rounded-xl text-xs sm:text-sm font-semibold text-center bg-white text-brand-choco border border-brand-border hover:bg-brand-cream transition-colors">
-                            Готовые объекты (10 фото)
+                            Готовые объекты (15 фото)
                         </button>
                     </div>
                 </div>
@@ -551,11 +551,11 @@
                 <!-- Вкладка 2: 10 готовых объектов (с подфильтрами внутри того же блока) -->
                 <div id="cases-panel-objects" class="hidden space-y-6">
                     <div class="flex flex-wrap gap-2">
-                        <button type="button" onclick="filterPortfolio('all')" id="port-btn-all" class="px-3.5 py-2 rounded-xl text-xs font-semibold bg-brand-sage text-white transition-colors">Все (10)</button>
-                        <button type="button" onclick="filterPortfolio('kitchen')" id="port-btn-kitchen" class="px-3.5 py-2 rounded-xl text-xs font-semibold bg-white text-brand-choco border border-brand-border hover:bg-brand-cream transition-colors">Кухни (3)</button>
-                        <button type="button" onclick="filterPortfolio('room')" id="port-btn-room" class="px-3.5 py-2 rounded-xl text-xs font-semibold bg-white text-brand-choco border border-brand-border hover:bg-brand-cream transition-colors">Комнаты и гостиные (4)</button>
-                        <button type="button" onclick="filterPortfolio('bath')" id="port-btn-bath" class="px-3.5 py-2 rounded-xl text-xs font-semibold bg-white text-brand-choco border border-brand-border hover:bg-brand-cream transition-colors">Санузлы (2)</button>
-                        <button type="button" onclick="filterPortfolio('detail')" id="port-btn-detail" class="px-3.5 py-2 rounded-xl text-xs font-semibold bg-white text-brand-choco border border-brand-border hover:bg-brand-cream transition-colors">Детали (1)</button>
+                        <button type="button" onclick="filterPortfolio('all')" id="port-btn-all" class="px-3.5 py-2 rounded-xl text-xs font-semibold bg-brand-sage text-white transition-colors">Все (15)</button>
+                        <button type="button" onclick="filterPortfolio('kitchen')" id="port-btn-kitchen" class="px-3.5 py-2 rounded-xl text-xs font-semibold bg-white text-brand-choco border border-brand-border hover:bg-brand-cream transition-colors">Кухни (5)</button>
+                        <button type="button" onclick="filterPortfolio('room')" id="port-btn-room" class="px-3.5 py-2 rounded-xl text-xs font-semibold bg-white text-brand-choco border border-brand-border hover:bg-brand-cream transition-colors">Комнаты и гостиные (5)</button>
+                        <button type="button" onclick="filterPortfolio('bath')" id="port-btn-bath" class="px-3.5 py-2 rounded-xl text-xs font-semibold bg-white text-brand-choco border border-brand-border hover:bg-brand-cream transition-colors">Санузлы (3)</button>
+                        <button type="button" onclick="filterPortfolio('detail')" id="port-btn-detail" class="px-3.5 py-2 rounded-xl text-xs font-semibold bg-white text-brand-choco border border-brand-border hover:bg-brand-cream transition-colors">Детали (2)</button>
                     </div>
                     <div id="portfolio-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
                 </div>
@@ -1489,6 +1489,45 @@
                 <path d="M465 185 L465 160 L515 160" stroke="#7A8280" stroke-width="5" fill="none"/>
                 <ellipse cx="465" cy="190" rx="28" ry="6" fill="#8E9694"/>
             `),
+            case11: makeSvgDataUri(`
+                <rect width="800" height="600" fill="#D9CBB8"/>
+                <rect x="0" y="380" width="800" height="220" fill="#C4B29D"/>
+                <ellipse cx="400" cy="340" rx="290" ry="130" fill="#F8F4EC" stroke="#D5C8B5" stroke-width="6"/>
+                <ellipse cx="400" cy="310" rx="250" ry="80" fill="#EDE6D8"/>
+                <rect x="260" y="210" width="45" height="60" rx="8" fill="#A6AAB0"/>
+            `),
+            case12: makeSvgDataUri(`
+                <rect width="800" height="600" fill="#2A3E48"/>
+                <polygon points="0,390 800,390 800,600 0,600" fill="#B8B6B2"/>
+                <polygon points="80,290 400,70 720,290" fill="#F5F8FA" stroke="#FFFFFF" stroke-width="10"/>
+                <rect x="120" y="315" width="250" height="58" rx="4" fill="#9DA5AA"/>
+                <rect x="430" y="315" width="250" height="58" rx="4" fill="#9DA5AA"/>
+            `),
+            case13: makeSvgDataUri(`
+                <rect width="800" height="600" fill="#D8DCE2"/>
+                <polygon points="0,430 800,430 800,600 0,600" fill="#2F2622"/>
+                <rect x="90" y="135" width="510" height="125" fill="#F6F7F9" stroke="#D2D6DC" stroke-width="2"/>
+                <rect x="600" y="105" width="160" height="365" fill="#F2F4F7" stroke="#D2D6DC" stroke-width="2"/>
+                <rect x="90" y="260" width="510" height="80" fill="#E3E6EC"/>
+                <rect x="90" y="340" width="510" height="115" fill="#F4F6F8" stroke="#D2D6DC" stroke-width="2"/>
+            `),
+            case14: makeSvgDataUri(`
+                <rect width="800" height="600" fill="#DCE2EC"/>
+                <polygon points="0,420 800,420 800,600 0,600" fill="#2C2726"/>
+                <rect x="255" y="125" width="270" height="275" fill="#F4F7FA" stroke="#FFFFFF" stroke-width="8"/>
+                <polygon points="270,390 545,390 645,455 295,465" fill="#FFFFFF"/>
+                <rect x="295" y="465" width="350" height="14" fill="#DFE4EC"/>
+                <circle cx="440" cy="195" r="14" fill="#BCC6D0"/>
+            `),
+            case15: makeSvgDataUri(`
+                <rect width="800" height="600" fill="#EAE4DB"/>
+                <polygon points="0,450 800,450 800,600 0,600" fill="#D2C7B5"/>
+                <rect x="240" y="110" width="340" height="135" fill="#F5F2EC" stroke="#D2C9BC" stroke-width="2"/>
+                <rect x="580" y="100" width="190" height="370" fill="#F2EFE8" stroke="#D2C9BC" stroke-width="2"/>
+                <rect x="605" y="280" width="135" height="95" rx="4" fill="#232427"/>
+                <rect x="240" y="245" width="340" height="95" fill="#ACA7A0"/>
+                <rect x="240" y="340" width="340" height="130" fill="#F5F2EC" stroke="#D2C9BC" stroke-width="2"/>
+            `),
 
             // 5 реальных пар ДО / ПОСЛЕ
             ba1_before: makeSvgDataUri(`
@@ -1691,8 +1730,48 @@
             }
         ];
 
-        // 4. 10 готовых объектов (внутри того же блока Кейсов)
+        // 4. 15 готовых объектов (внутри того же блока Кейсов)
         const CASES_DATA = [
+            {
+                id: 'case11', file: '23.jpg', cat: 'bath',
+                resultLabel: 'Классическая ванна и хром до блеска',
+                title: 'Ванная комната с отдельно стоящей ванной на ножках',
+                task: 'Деликатно очистить акриловую ванну, ретро-смеситель, плитку и межплиточные швы.',
+                result: 'Белоснежная чаша ванны, сияющий хром и идеально чистая плитка без налёта.',
+                duration: '2 часа'
+            },
+            {
+                id: 'case12', file: '24.jpg', cat: 'room',
+                resultLabel: 'Фигурное окно и ламинат без пыли',
+                title: 'Мансардная комната с панорамным окном и радиаторами',
+                task: 'Вымыть сложное фигурное окно с двух сторон, радиаторы отопления и светлый ламинат.',
+                result: 'Кристально чистые стёкла, обеспыленные батареи и пол без единого развода.',
+                duration: '3 часа'
+            },
+            {
+                id: 'case13', file: '25.jpg', cat: 'kitchen',
+                resultLabel: 'Белая кухня сияет без отпечатков',
+                title: 'Белая глянцевая кухня со встроенной техникой',
+                task: 'Обезжирить глянцевые фасады, варочную панель, фартук, мойку и вымыть тёмный пол.',
+                result: 'Кухня готова к приёму гостей — идеальный глянец без отпечатков и разводов.',
+                duration: '4 часа'
+            },
+            {
+                id: 'case14', file: '26.jpg', cat: 'detail',
+                resultLabel: 'Столовая зона готова к приёму гостей',
+                title: 'Обеденная зона с белым столом и подвесными светильниками',
+                task: 'Отполировать белый стол, хромированные опоры, светильники, настенный декор и окно.',
+                result: 'Безупречная полировка, чистые стёкла балконной группы и блестящий тёмный пол.',
+                duration: '2,5 часа'
+            },
+            {
+                id: 'case15', file: '27.jpg', cat: 'kitchen',
+                resultLabel: 'Кухня готова к приёму гостей',
+                title: 'Угловая кухня со встроенной техникой и обеденной группой',
+                task: 'Очистить матовые фасады, рабочую зону с подсветкой, духовку, СВЧ и обеденную группу.',
+                result: 'Свежая и чистая кухня, техника без следов готовки, порядок на всех поверхностях.',
+                duration: '4 часа'
+            },
             {
                 id: 'case6', file: '6.jpg', cat: 'kitchen',
                 resultLabel: 'Кухня готова к приёму гостей',
@@ -1946,7 +2025,7 @@
             const grid = document.getElementById('portfolio-grid');
             if (!grid) return;
             grid.innerHTML = CASES_DATA.map((item, idx) => `
-                <article data-cat="${item.cat}" onclick="openPhotoById('${item.id}')" class="group cursor-pointer rounded-3xl bg-white border border-brand-border overflow-hidden shadow-card hover:shadow-elevated transition-all duration-200 flex flex-col ${idx === 9 ? 'sm:col-span-2 lg:col-span-1' : ''}">
+                <article data-cat="${item.cat}" onclick="openPhotoById('${item.id}')" class="group cursor-pointer rounded-3xl bg-white border border-brand-border overflow-hidden shadow-card hover:shadow-elevated transition-all duration-200 flex flex-col ${idx === CASES_DATA.length - 1 ? 'sm:col-span-2 lg:col-span-1' : ''}">
                     <div class="photo-stage h-56 sm:h-60">
                         <img data-photo-key="${item.id}" data-original-file="${item.file}" alt="${item.resultLabel}">
                         <span class="absolute top-3 left-3 max-w-[calc(100%-1.5rem)] px-2.5 sm:px-3 py-1 rounded-lg bg-brand-sage text-white text-[11px] font-bold leading-snug shadow-sm">${item.resultLabel}</span>
