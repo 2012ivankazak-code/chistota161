@@ -540,7 +540,7 @@
                             До и После (5 кейсов)
                         </button>
                         <button type="button" id="cases-mode-objects" onclick="switchCasesMode('objects')" class="w-full lg:w-auto px-4 sm:px-5 py-3 sm:py-2.5 rounded-xl text-xs sm:text-sm font-semibold text-center bg-white text-brand-choco border border-brand-border hover:bg-brand-cream transition-colors">
-                            Готовые объекты (15 фото)
+                            Готовые объекты (10 фото)
                         </button>
                     </div>
                 </div>
@@ -551,14 +551,40 @@
                 <!-- Вкладка 2: 10 готовых объектов (с подфильтрами внутри того же блока) -->
                 <div id="cases-panel-objects" class="hidden space-y-6">
                     <div class="flex flex-wrap gap-2">
-                        <button type="button" onclick="filterPortfolio('all')" id="port-btn-all" class="px-3.5 py-2 rounded-xl text-xs font-semibold bg-brand-sage text-white transition-colors">Все (15)</button>
-                        <button type="button" onclick="filterPortfolio('kitchen')" id="port-btn-kitchen" class="px-3.5 py-2 rounded-xl text-xs font-semibold bg-white text-brand-choco border border-brand-border hover:bg-brand-cream transition-colors">Кухни (5)</button>
-                        <button type="button" onclick="filterPortfolio('room')" id="port-btn-room" class="px-3.5 py-2 rounded-xl text-xs font-semibold bg-white text-brand-choco border border-brand-border hover:bg-brand-cream transition-colors">Комнаты и гостиные (5)</button>
-                        <button type="button" onclick="filterPortfolio('bath')" id="port-btn-bath" class="px-3.5 py-2 rounded-xl text-xs font-semibold bg-white text-brand-choco border border-brand-border hover:bg-brand-cream transition-colors">Санузлы (3)</button>
-                        <button type="button" onclick="filterPortfolio('detail')" id="port-btn-detail" class="px-3.5 py-2 rounded-xl text-xs font-semibold bg-white text-brand-choco border border-brand-border hover:bg-brand-cream transition-colors">Детали (2)</button>
+                        <button type="button" onclick="filterPortfolio('all')" id="port-btn-all" class="px-3.5 py-2 rounded-xl text-xs font-semibold bg-brand-sage text-white transition-colors">Все (10)</button>
+                        <button type="button" onclick="filterPortfolio('kitchen')" id="port-btn-kitchen" class="px-3.5 py-2 rounded-xl text-xs font-semibold bg-white text-brand-choco border border-brand-border hover:bg-brand-cream transition-colors">Кухни (3)</button>
+                        <button type="button" onclick="filterPortfolio('room')" id="port-btn-room" class="px-3.5 py-2 rounded-xl text-xs font-semibold bg-white text-brand-choco border border-brand-border hover:bg-brand-cream transition-colors">Комнаты и гостиные (4)</button>
+                        <button type="button" onclick="filterPortfolio('bath')" id="port-btn-bath" class="px-3.5 py-2 rounded-xl text-xs font-semibold bg-white text-brand-choco border border-brand-border hover:bg-brand-cream transition-colors">Санузлы (2)</button>
+                        <button type="button" onclick="filterPortfolio('detail')" id="port-btn-detail" class="px-3.5 py-2 rounded-xl text-xs font-semibold bg-white text-brand-choco border border-brand-border hover:bg-brand-cream transition-colors">Детали (1)</button>
                     </div>
                     <div id="portfolio-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
                 </div>
+            </div>
+        </section>
+
+
+        <!-- ==================== ОТДЕЛЬНЫЙ БЛОК КЕЙСОВ (23.jpg – 27.jpg) ==================== -->
+        <section id="featured-cases" class="py-16 sm:py-24 bg-white border-b border-brand-border">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-10">
+                    <div class="max-w-2xl">
+                        <span class="inline-block px-3.5 py-1 rounded-full bg-brand-sagePastel text-brand-choco text-xs font-bold uppercase tracking-wider mb-3">
+                            Новые кейсы • Реальные объекты
+                        </span>
+                        <h2 class="text-3xl sm:text-4xl font-bold text-brand-choco leading-tight">
+                            Выполненные кейсы наших бригад
+                        </h2>
+                        <p class="text-sm sm:text-base text-brand-taupe mt-2.5">
+                            Свежие примеры уборки квартир, кухонь, санузлов и комнат в Ростове-на-Дону. Нажмите на любую карточку, чтобы открыть фото на весь экран.
+                        </p>
+                    </div>
+                    <a href="#calculator" class="w-full sm:w-auto px-5 py-3 rounded-xl bg-brand-sage hover:bg-brand-sageDark text-white font-semibold text-xs sm:text-sm text-center shadow-sm transition-colors shrink-0">
+                        Рассчитать стоимость уборки
+                    </a>
+                </div>
+
+                <!-- Сетка 5 кейсов (23.jpg – 27.jpg): 3 карточки в первом ряду + 2 широкие во втором на ПК -->
+                <div id="featured-cases-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-6 gap-6"></div>
             </div>
         </section>
 
@@ -1730,10 +1756,10 @@
             }
         ];
 
-        // 4. 15 готовых объектов (внутри того же блока Кейсов)
-        const CASES_DATA = [
+        // 4. Отдельный видимый блок из 5 кейсов (23.jpg – 27.jpg)
+        const FEATURED_CASES_DATA = [
             {
-                id: 'case11', file: '23.jpg', cat: 'bath',
+                id: 'case11', file: '23.jpg', tag: 'Кейс 1 • Санузел',
                 resultLabel: 'Классическая ванна и хром до блеска',
                 title: 'Ванная комната с отдельно стоящей ванной на ножках',
                 task: 'Деликатно очистить акриловую ванну, ретро-смеситель, плитку и межплиточные швы.',
@@ -1741,7 +1767,7 @@
                 duration: '2 часа'
             },
             {
-                id: 'case12', file: '24.jpg', cat: 'room',
+                id: 'case12', file: '24.jpg', tag: 'Кейс 2 • Комната после ремонта',
                 resultLabel: 'Фигурное окно и ламинат без пыли',
                 title: 'Мансардная комната с панорамным окном и радиаторами',
                 task: 'Вымыть сложное фигурное окно с двух сторон, радиаторы отопления и светлый ламинат.',
@@ -1749,7 +1775,7 @@
                 duration: '3 часа'
             },
             {
-                id: 'case13', file: '25.jpg', cat: 'kitchen',
+                id: 'case13', file: '25.jpg', tag: 'Кейс 3 • Кухня',
                 resultLabel: 'Белая кухня сияет без отпечатков',
                 title: 'Белая глянцевая кухня со встроенной техникой',
                 task: 'Обезжирить глянцевые фасады, варочную панель, фартук, мойку и вымыть тёмный пол.',
@@ -1757,7 +1783,7 @@
                 duration: '4 часа'
             },
             {
-                id: 'case14', file: '26.jpg', cat: 'detail',
+                id: 'case14', file: '26.jpg', tag: 'Кейс 4 • Обеденная зона',
                 resultLabel: 'Столовая зона готова к приёму гостей',
                 title: 'Обеденная зона с белым столом и подвесными светильниками',
                 task: 'Отполировать белый стол, хромированные опоры, светильники, настенный декор и окно.',
@@ -1765,13 +1791,17 @@
                 duration: '2,5 часа'
             },
             {
-                id: 'case15', file: '27.jpg', cat: 'kitchen',
+                id: 'case15', file: '27.jpg', tag: 'Кейс 5 • Угловая кухня',
                 resultLabel: 'Кухня готова к приёму гостей',
                 title: 'Угловая кухня со встроенной техникой и обеденной группой',
                 task: 'Очистить матовые фасады, рабочую зону с подсветкой, духовку, СВЧ и обеденную группу.',
                 result: 'Свежая и чистая кухня, техника без следов готовки, порядок на всех поверхностях.',
                 duration: '4 часа'
-            },
+            }
+        ];
+
+        // 5. 10 готовых объектов (вкладка «Готовые объекты» в блоке Кейсов)
+        const CASES_DATA = [
             {
                 id: 'case6', file: '6.jpg', cat: 'kitchen',
                 resultLabel: 'Кухня готова к приёму гостей',
@@ -1858,6 +1888,7 @@
         const ALL_GALLERY_ITEMS = [
             { key: 'tech', file: '1.jpg', title: 'Технолог «Чистота.161» — контроль качества', desc: 'Подбор безопасной химии, аудит сложных поверхностей и приёмка объекта по чек-листу.' },
             { key: 'manager', file: '2.jpg', title: 'Менеджер сервиса «Чистота.161» — координация', desc: 'Координация бригад 24/7, контроль мед. книжек, договоры и NDA.' },
+            ...FEATURED_CASES_DATA.map(c => ({ key: c.id, file: c.file, title: `${c.title} (${c.duration})`, desc: `${c.resultLabel}. ${c.result}` })),
             ...CASES_DATA.map(c => ({ key: c.id, file: c.file, title: `${c.title} (${c.duration})`, desc: `${c.resultLabel}. ${c.result}` })),
             ...BEFORE_AFTER_DATA.flatMap(p => [
                 { key: p.beforeId, file: p.beforeFile, title: `${p.title} — ДО`, desc: p.beforeCaption },
@@ -2019,6 +2050,40 @@
                     </div>
                 </article>
             `).join('');
+        }
+
+        function renderFeaturedCases() {
+            const grid = document.getElementById('featured-cases-grid');
+            if (!grid) return;
+            grid.innerHTML = FEATURED_CASES_DATA.map((item, idx) => {
+                const colSpanClass = idx < 3
+                    ? 'lg:col-span-2'
+                    : (idx === 4 ? 'sm:col-span-2 lg:col-span-3' : 'lg:col-span-3');
+                const photoHeightClass = idx < 3 ? 'h-60 sm:h-64' : 'h-60 sm:h-72';
+                return `
+                    <article onclick="openPhotoById('${item.id}')" class="group cursor-pointer rounded-3xl bg-brand-cream border border-brand-border overflow-hidden shadow-card hover:shadow-elevated transition-all duration-200 flex flex-col ${colSpanClass}">
+                        <div class="photo-stage ${photoHeightClass}">
+                            <img data-photo-key="${item.id}" data-original-file="${item.file}" alt="${item.resultLabel}">
+                            <span class="absolute top-3 left-3 max-w-[calc(100%-1.5rem)] px-2.5 sm:px-3 py-1 rounded-lg bg-brand-sage text-white text-[11px] font-bold leading-snug shadow-sm">${item.resultLabel}</span>
+                            <span class="absolute bottom-3 right-3 px-2.5 py-1 rounded-lg bg-brand-choco/85 text-white text-[11px] font-semibold">Срок: ${item.duration}</span>
+                        </div>
+                        <div class="p-5 flex-1 flex flex-col justify-between gap-4 bg-white">
+                            <div class="space-y-2">
+                                <span class="inline-block text-[11px] font-bold uppercase tracking-wider text-brand-sage">${item.tag}</span>
+                                <h3 class="font-bold text-base sm:text-lg text-brand-choco leading-snug">${item.title}</h3>
+                                <div class="space-y-1.5 text-xs sm:text-sm text-brand-taupe leading-relaxed pt-1">
+                                    <p><strong class="text-brand-choco">Задача:</strong> ${item.task}</p>
+                                    <p><strong class="text-brand-sage">Результат:</strong> ${item.result}</p>
+                                </div>
+                            </div>
+                            <div class="pt-3 border-t border-brand-border flex items-center justify-between gap-2 text-xs">
+                                <span class="font-semibold text-brand-choco">Срок: ${item.duration}</span>
+                                <span class="font-semibold text-brand-sage group-hover:text-brand-choco underline underline-offset-4 transition-colors">Открыть фото →</span>
+                            </div>
+                        </div>
+                    </article>
+                `;
+            }).join('');
         }
 
         function renderPortfolioGrid() {
@@ -2528,6 +2593,7 @@
         // Инициализация
         document.addEventListener('DOMContentLoaded', () => {
             renderBeforeAfterList();
+            renderFeaturedCases();
             renderPortfolioGrid();
             initAllImages();
             renderSubtypes();
