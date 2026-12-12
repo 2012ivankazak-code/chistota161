@@ -354,7 +354,7 @@
                         </h1>
 
                         <p class="text-base sm:text-lg text-brand-taupe max-w-2xl leading-relaxed">
-                            Генеральная уборка <strong class="text-brand-choco">от 350 ₽/м²</strong>, после ремонта <strong class="text-brand-choco">от 380 ₽/м²</strong>, организация пространства <strong class="text-brand-choco">от 6 000 ₽</strong> и B2B-обслуживание офисов и складов. Фиксированная смета, мед. книжки у всех клинеров и строгий договор NDA.
+                            B2B-обслуживание офисов и складов. Фиксированная смета, мед. книжки у всех клинеров и строгий договор NDA.
                         </p>
 
                         <!-- Один главный CTA + вторичные ссылки -->
@@ -373,31 +373,6 @@
                             </div>
                         </div>
 
-                        <!-- 2 ключевые гарантии (как в лаконичном дизайне прошлого варианта) -->
-                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-4 border-t border-brand-border">
-                            <div class="flex items-start gap-3">
-                                <div class="w-9 h-9 rounded-xl bg-brand-sagePastel text-brand-choco flex items-center justify-center shrink-0 mt-0.5">
-                                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"/>
-                                    </svg>
-                                </div>
-                                <p class="text-xs sm:text-sm text-brand-taupe leading-snug">
-                                    <strong class="text-brand-choco block mb-0.5">Строгий NDA и мед. книжки:</strong>
-                                    Штатные проверенные клинеры и защита приватности
-                                </p>
-                            </div>
-                            <div class="flex items-start gap-3">
-                                <div class="w-9 h-9 rounded-xl bg-brand-sagePastel text-brand-choco flex items-center justify-center shrink-0 mt-0.5">
-                                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
-                                    </svg>
-                                </div>
-                                <p class="text-xs sm:text-sm text-brand-taupe leading-snug">
-                                    <strong class="text-brand-choco block mb-0.5">Фиксированная смета:</strong>
-                                    Цена на старте = цене в конце, без доплат на месте
-                                </p>
-                            </div>
-                        </div>
                     </div>
 
                     <!-- Правая колонка: Чистая карточка стандарта с реальным фото результата -->
@@ -414,7 +389,7 @@
                             <div onclick="openPhotoById('case6')" class="group cursor-pointer rounded-2xl overflow-hidden border border-white/10 bg-brand-beige">
                                 <div class="photo-stage h-52 sm:h-60">
                                     <img data-photo-key="case6" alt="Кухня готова к приёму гостей">
-                                    <span class="absolute top-3 left-3 px-3 py-1 rounded-lg bg-brand-sage text-white text-xs font-bold shadow">
+                                    <span id="hero-case6-badge" class="absolute top-3 left-3 px-3 py-1 rounded-lg bg-brand-sage text-white text-xs font-bold shadow">
                                         Кухня готова к приёму гостей
                                     </span>
                                 </div>
@@ -438,7 +413,7 @@
                             </div>
 
                             <div class="flex flex-wrap items-center justify-between gap-2 pt-1 text-xs">
-                                <span class="font-semibold text-white">Налёт убран за 20 мин</span>
+                                <span id="hero-ba5-caption" class="font-semibold text-white">Налёт убран за 20 мин</span>
                                 <span class="text-brand-sagePastel font-semibold">100% материальная ответственность</span>
                             </div>
                         </div>
@@ -563,19 +538,19 @@
         </section>
 
 
-        <!-- ==================== ОТДЕЛЬНЫЙ БЛОК КЕЙСОВ (23.jpg – 27.jpg) ==================== -->
+        <!-- ==================== ГОТОВЫЕ КЕЙСЫ (23.jpg – 31.jpg) ==================== -->
         <section id="featured-cases" class="py-16 sm:py-24 bg-white border-b border-brand-border">
             <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                 <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-10">
                     <div class="max-w-2xl">
                         <span class="inline-block px-3.5 py-1 rounded-full bg-brand-sagePastel text-brand-choco text-xs font-bold uppercase tracking-wider mb-3">
-                            Новые кейсы • Реальные объекты
+                            Готовые кейсы • Реальные объекты
                         </span>
                         <h2 class="text-3xl sm:text-4xl font-bold text-brand-choco leading-tight">
-                            Выполненные кейсы наших бригад
+                            Готовые кейсы наших бригад
                         </h2>
                         <p class="text-sm sm:text-base text-brand-taupe mt-2.5">
-                            Свежие примеры уборки квартир, кухонь, санузлов и комнат в Ростове-на-Дону. Нажмите на любую карточку, чтобы открыть фото на весь экран.
+                            Примеры выполненной уборки квартир, кухонь, санузлов и комнат в Ростове-на-Дону. Нажмите на любую карточку, чтобы открыть фото на весь экран.
                         </p>
                     </div>
                     <a href="#calculator" class="w-full sm:w-auto px-5 py-3 rounded-xl bg-brand-sage hover:bg-brand-sageDark text-white font-semibold text-xs sm:text-sm text-center shadow-sm transition-colors shrink-0">
@@ -583,8 +558,8 @@
                     </a>
                 </div>
 
-                <!-- Сетка 5 кейсов (23.jpg – 27.jpg): 3 карточки в первом ряду + 2 широкие во втором на ПК -->
-                <div id="featured-cases-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-6 gap-6"></div>
+                <!-- Сетка 9 готовых кейсов (23.jpg – 31.jpg): 3x3 на ПК -->
+                <div id="featured-cases-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
             </div>
         </section>
 
@@ -944,9 +919,9 @@
                                 </div>
                             </div>
                             <div class="space-y-2 text-center sm:text-left">
-                                <span class="inline-block px-3 py-1 rounded-full bg-brand-sagePastel text-brand-choco text-xs font-bold">Контроль качества</span>
-                                <h3 class="text-2xl font-bold text-brand-choco">Технолог</h3>
-                                <p class="text-sm text-brand-taupe leading-relaxed">
+                                <span id="team-tag-tech" class="inline-block px-3 py-1 rounded-full bg-brand-sagePastel text-brand-choco text-xs font-bold">Контроль качества</span>
+                                <h3 id="team-title-tech" class="text-2xl font-bold text-brand-choco">Технолог</h3>
+                                <p id="team-desc-tech" class="text-sm text-brand-taupe leading-relaxed">
                                     Подбирает безопасную химию под мрамор, паркет и деликатные материалы, проверяет сложные пятна и принимает работу бригады по чек-листу.
                                 </p>
                             </div>
@@ -959,9 +934,9 @@
                                 </div>
                             </div>
                             <div class="space-y-2 text-center sm:text-left">
-                                <span class="inline-block px-3 py-1 rounded-full bg-brand-beige text-brand-choco text-xs font-bold">Координация</span>
-                                <h3 class="text-2xl font-bold text-brand-choco">Менеджер сервиса</h3>
-                                <p class="text-sm text-brand-taupe leading-relaxed">
+                                <span id="team-tag-manager" class="inline-block px-3 py-1 rounded-full bg-brand-beige text-brand-choco text-xs font-bold">Координация</span>
+                                <h3 id="team-title-manager" class="text-2xl font-bold text-brand-choco">Менеджер сервиса</h3>
+                                <p id="team-desc-manager" class="text-sm text-brand-taupe leading-relaxed">
                                     Координирует выезд бригад 24/7, контролирует действующие мед. книжки персонала, оформляет договоры, NDA и закрывающие документы.
                                 </p>
                             </div>
@@ -969,10 +944,10 @@
                     </div>
                 </div>
 
-                <!-- Контакты и форма обратного звонка -->
+                <!-- Контакты -->
                 <div class="rounded-3xl bg-white border border-brand-border p-6 sm:p-10 shadow-soft">
-                    <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
-                        <div class="lg:col-span-6 space-y-6">
+                    <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-8">
+                        <div class="space-y-4 max-w-2xl">
                             <span class="inline-block px-3.5 py-1 rounded-full bg-brand-sagePastel text-brand-choco text-xs font-bold uppercase tracking-wider">Контакты «Чистота.161»</span>
                             <h3 class="text-3xl sm:text-4xl font-bold text-brand-choco leading-tight">
                                 Свяжитесь с нами удобным способом
@@ -980,7 +955,9 @@
                             <p class="text-brand-taupe text-sm sm:text-base leading-relaxed">
                                 Ростов-на-Дону, Батайск, Аксай и выезды по Ростовской области. Приём заявок ежедневно, выезд бригад — 24/7.
                             </p>
+                        </div>
 
+                        <div class="space-y-5 shrink-0">
                             <div class="space-y-2">
                                 <span class="block text-xs text-brand-taupe font-medium">Телефоны для связи:</span>
                                 <div class="flex flex-col sm:flex-row sm:items-center gap-2 sm:gap-6">
@@ -989,45 +966,16 @@
                                 </div>
                             </div>
 
-                            <div class="grid grid-cols-1 sm:flex sm:flex-wrap gap-2.5 sm:gap-3 pt-1">
+                            <div class="grid grid-cols-1 sm:flex sm:flex-wrap gap-2.5 sm:gap-3">
                                 <a href="https://wa.me/79281972388?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%98%D0%BD%D1%82%D0%B5%D1%80%D0%B5%D1%81%D1%83%D0%B5%D1%82%20%D1%80%D0%B0%D1%81%D1%87%D0%B5%D1%82%20%D1%83%D0%B1%D0%BE%D1%80%D0%BA%D0%B8%20%D0%B2%20%D0%A7%D0%B8%D1%81%D1%82%D0%BE%D1%82%D0%B0.161" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 w-full sm:w-auto px-5 py-3 rounded-xl bg-brand-sage hover:bg-brand-sageDark text-white font-semibold text-sm transition-colors text-center">
                                     WhatsApp • 8 (928) 197-23-88
                                 </a>
                                 <a href="https://t.me/+79281972388" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 w-full sm:w-auto px-5 py-3 rounded-xl bg-brand-cream hover:bg-brand-beige border border-brand-border text-brand-choco font-semibold text-sm transition-colors text-center">
                                     Telegram
                                 </a>
-                                <button type="button" onclick="openMaxModal()" class="inline-flex items-center justify-center gap-2 w-full sm:w-auto px-5 py-3 rounded-xl bg-brand-choco hover:bg-brand-taupe text-white font-semibold text-sm transition-colors text-center">
+                                <a href="https://max.ru/u/f9LHodD0cOLfBOUBLmv2Vxt6GH-z8V9y2sWsyhGjkWTzBIPQE0ieXeFaQd4" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 w-full sm:w-auto px-5 py-3 rounded-xl bg-brand-choco hover:bg-brand-taupe text-white font-semibold text-sm transition-colors text-center">
                                     MAX
-                                </button>
-                            </div>
-                        </div>
-
-                        <div class="lg:col-span-6">
-                            <div class="rounded-3xl bg-brand-cream border border-brand-border p-6 sm:p-8">
-                                <h4 class="text-2xl font-bold text-brand-choco mb-1.5">Заказать обратный звонок</h4>
-                                <p class="text-sm text-brand-taupe mb-5">Перезвоним за 5 минут и согласуем удобное время.</p>
-                                <form onsubmit="submitLeadForm(event, 'Обратный звонок из блока Контакты')" class="space-y-4">
-                                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                                        <div>
-                                            <label class="block text-xs font-bold uppercase tracking-wider text-brand-taupe mb-1.5">Ваше имя</label>
-                                            <input type="text" name="Имя" required placeholder="Как к вам обращаться" class="w-full px-4 py-3 rounded-xl bg-white border border-brand-border text-brand-choco text-sm focus:outline-none focus:border-brand-sage">
-                                        </div>
-                                        <div>
-                                            <label class="block text-xs font-bold uppercase tracking-wider text-brand-taupe mb-1.5">Телефон</label>
-                                            <input type="tel" name="Телефон" required placeholder="+7 (___) ___-__-__" class="w-full px-4 py-3 rounded-xl bg-white border border-brand-border text-brand-choco text-sm font-medium focus:outline-none focus:border-brand-sage">
-                                        </div>
-                                    </div>
-                                    <div>
-                                        <label class="block text-xs font-bold uppercase tracking-wider text-brand-taupe mb-1.5">Комментарий (необязательно)</label>
-                                        <input type="text" name="Комментарий" placeholder="Например: Генеральная уборка 70 м² или уборка офиса" class="w-full px-4 py-3 rounded-xl bg-white border border-brand-border text-brand-choco text-sm focus:outline-none focus:border-brand-sage">
-                                    </div>
-                                    <button type="submit" class="w-full py-4 rounded-xl bg-brand-sage hover:bg-brand-sageDark text-white font-semibold text-sm shadow-sm transition-colors">
-                                        Жду звонка специалиста
-                                    </button>
-                                    <p class="text-[11px] text-brand-taupe text-center leading-snug pt-1">
-                                        Нажимая кнопку, вы соглашаетесь с <button type="button" onclick="openPrivacyModal()" class="underline hover:text-brand-choco font-medium">Политикой конфиденциальности</button>.
-                                    </p>
-                                </form>
+                                </a>
                             </div>
                         </div>
                     </div>
@@ -1066,6 +1014,10 @@
                     <button type="button" onclick="openCookieSettingsModal()" class="underline hover:text-white transition-colors">Настройки cookie</button>
                 </div>
             </div>
+
+            <div class="pt-5 mt-5 border-t border-white/10 text-center text-xs text-brand-beige/80">
+                Сайт делала <a href="https://cehneza.ru/" target="_blank" rel="noopener noreferrer" class="font-semibold text-white hover:text-brand-sagePastel underline underline-offset-4 transition-colors">команда ЦЕХ</a> — <a href="https://cehneza.ru/" target="_blank" rel="noopener noreferrer" class="hover:text-white underline underline-offset-4 transition-colors">cehneza.ru</a>
+            </div>
         </div>
     </footer>
 
@@ -1096,7 +1048,7 @@
                 </div>
                 <div class="grid grid-cols-1 sm:flex sm:flex-wrap items-center gap-2 w-full sm:w-auto shrink-0">
                     <button type="button" onclick="openUploadKeyModal()" class="w-full sm:w-auto cursor-pointer px-4 py-3 rounded-xl bg-white hover:bg-brand-beige border border-brand-border text-brand-choco text-xs font-semibold text-center transition-colors">
-                        Загрузить своё фото
+                        Редактировать фото и текст
                     </button>
                     <input type="file" id="lightbox-file-input" accept="image/*" class="hidden" onchange="replaceCurrentPhotoFromFile(event)">
                     <button type="button" onclick="closeLightbox(); openLeadModal('Заказ уборки по образцу кейса', 'Оставьте телефон — технолог рассчитает стоимость под ваш объект.')" class="w-full sm:w-auto px-5 py-3 rounded-xl bg-brand-sage hover:bg-brand-sageDark text-white text-xs sm:text-sm font-semibold text-center transition-colors">
@@ -1107,54 +1059,68 @@
         </div>
     </div>
 
-    <!-- ==================== ПАНЕЛЬ ВВОДА СЕКРЕТНОГО КЛЮЧА ==================== -->
+    <!-- ==================== ПАНЕЛЬ РЕДАКТИРОВАНИЯ ФОТО И ТЕКСТА ПО КЛЮЧУ ==================== -->
     <div id="upload-key-modal" onclick="closeUploadKeyModal()" class="fixed inset-0 z-[60] hidden items-center justify-center p-4 bg-brand-choco/75 backdrop-blur-sm">
-        <div onclick="event.stopPropagation()" class="relative w-full max-w-sm modal-scroll rounded-2xl sm:rounded-3xl bg-brand-cream border border-brand-border p-5 sm:p-7 shadow-elevated">
-            <button type="button" onclick="closeUploadKeyModal()" aria-label="Закрыть панель ввода ключа" class="absolute top-4 right-4 w-9 h-9 rounded-full bg-white border border-brand-border text-brand-choco flex items-center justify-center hover:bg-brand-beige transition-colors">
+        <div onclick="event.stopPropagation()" class="relative w-full max-w-lg modal-scroll rounded-2xl sm:rounded-3xl bg-brand-cream border border-brand-border p-5 sm:p-7 shadow-elevated">
+            <button type="button" onclick="closeUploadKeyModal()" aria-label="Закрыть панель редактирования" class="absolute top-4 right-4 w-9 h-9 rounded-full bg-white border border-brand-border text-brand-choco flex items-center justify-center hover:bg-brand-beige transition-colors">
                 <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
                 </svg>
             </button>
 
-            <span class="inline-block px-3 py-1 rounded-full bg-brand-sagePastel text-brand-choco text-xs font-bold mb-3">Защищённая загрузка</span>
-            <h3 class="text-xl font-bold text-brand-choco mb-1.5">Введите ключ доступа</h3>
-            <p class="text-xs text-brand-taupe mb-5">Для замены фотографии требуется секретный ключ.</p>
+            <!-- Шаг 1: Ввод секретного ключа -->
+            <div id="upload-step-auth">
+                <span class="inline-block px-3 py-1 rounded-full bg-brand-sagePastel text-brand-choco text-xs font-bold mb-3">Защищённое редактирование</span>
+                <h3 class="text-xl font-bold text-brand-choco mb-1.5">Введите ключ доступа</h3>
+                <p class="text-xs text-brand-taupe mb-5">Для замены фотографии и редактирования текста карточки требуется секретный ключ.</p>
 
-            <form onsubmit="verifyUploadKey(event)" class="space-y-4">
-                <div>
-                    <input type="password" id="upload-key-input" required autocomplete="off" placeholder="Секретный ключ" class="w-full px-4 py-3 rounded-xl bg-white border border-brand-border text-brand-choco text-sm focus:outline-none focus:border-brand-sage">
-                    <p id="upload-key-error" class="hidden text-xs text-red-600 font-medium mt-2">
-                        Неверный ключ доступа. Попробуйте ещё раз.
-                    </p>
+                <form onsubmit="verifyUploadKey(event)" class="space-y-4">
+                    <div>
+                        <input type="password" id="upload-key-input" required autocomplete="off" placeholder="Секретный ключ" class="w-full px-4 py-3 rounded-xl bg-white border border-brand-border text-brand-choco text-sm focus:outline-none focus:border-brand-sage">
+                        <p id="upload-key-error" class="hidden text-xs text-red-600 font-medium mt-2">
+                            Неверный ключ доступа. Попробуйте ещё раз.
+                        </p>
+                    </div>
+                    <button type="submit" class="w-full py-3.5 rounded-xl bg-brand-sage hover:bg-brand-sageDark text-white font-semibold text-sm shadow-sm transition-colors">
+                        Подтвердить ключ
+                    </button>
+                </form>
+            </div>
+
+            <!-- Шаг 2: Замена фото + редактирование текста карточки (для всех пользователей через upload.php) -->
+            <div id="upload-step-publish" class="hidden space-y-5">
+                <div class="pr-8">
+                    <span class="inline-block px-3 py-1 rounded-full bg-brand-sage text-white text-xs font-bold mb-2">Доступ открыт • Для всех пользователей</span>
+                    <h3 class="text-xl font-bold text-brand-choco leading-snug">Редактирование карточки</h3>
+                    <p id="upload-target-file-label" class="text-xs text-brand-taupe mt-1">Файл: 1.jpg</p>
                 </div>
-                <button type="submit" class="w-full py-3.5 rounded-xl bg-brand-sage hover:bg-brand-sageDark text-white font-semibold text-sm shadow-sm transition-colors">
-                    Подтвердить и выбрать фото
-                </button>
-            </form>
+
+                <!-- Блок 1: Замена фото -->
+                <div class="rounded-2xl bg-white border border-brand-border p-4 space-y-3">
+                    <div class="flex items-center justify-between gap-2">
+                        <span class="text-xs font-bold uppercase tracking-wider text-brand-taupe">1. Фотография карточки</span>
+                        <span id="upload-file-badge" class="text-[11px] font-semibold text-brand-sage">1.jpg</span>
+                    </div>
+                    <button type="button" id="upload-pick-btn" onclick="triggerGlobalPhotoPicker()" class="w-full py-3 rounded-xl bg-brand-choco hover:bg-brand-taupe text-white font-semibold text-xs sm:text-sm shadow-sm transition-colors disabled:opacity-60 disabled:cursor-not-allowed">
+                        Выбрать новое фото и сохранить для всех
+                    </button>
+                </div>
+
+                <!-- Блок 2: Редактирование текста карточки -->
+                <form id="card-text-edit-form" onsubmit="saveCardTextChanges(event)" class="rounded-2xl bg-white border border-brand-border p-4 space-y-3">
+                    <span class="block text-xs font-bold uppercase tracking-wider text-brand-taupe">2. Текст карточки</span>
+                    <div id="card-text-fields-container" class="space-y-3"></div>
+                    <button type="submit" id="save-text-btn" class="w-full py-3.5 rounded-xl bg-brand-sage hover:bg-brand-sageDark text-white font-semibold text-xs sm:text-sm shadow-sm transition-colors disabled:opacity-60 disabled:cursor-not-allowed">
+                        Сохранить текст для всех пользователей
+                    </button>
+                </form>
+
+                <!-- Сообщение о статусе -->
+                <div id="upload-status-box" class="hidden rounded-2xl p-3.5 text-xs leading-relaxed border"></div>
+            </div>
         </div>
     </div>
 
-    <!-- ==================== МЕССЕНДЖЕР MAX ==================== -->
-    <div id="max-modal" onclick="closeMaxModal()" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-brand-choco/60 backdrop-blur-sm">
-        <div onclick="event.stopPropagation()" class="relative w-full max-w-md modal-scroll rounded-2xl sm:rounded-3xl bg-brand-cream border border-brand-border p-5 sm:p-8 shadow-elevated text-center">
-            <button type="button" onclick="closeMaxModal()" aria-label="Закрыть окно MAX" class="absolute top-5 right-5 w-9 h-9 rounded-full bg-white border border-brand-border text-brand-choco flex items-center justify-center hover:bg-brand-beige transition-colors">
-                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
-                </svg>
-            </button>
-            <span class="inline-block px-3.5 py-1 rounded-full bg-brand-choco text-white text-xs font-bold uppercase tracking-wider mb-3">Мессенджер MAX</span>
-            <h3 class="text-2xl font-bold text-brand-choco mb-2">Напишите нам в MAX</h3>
-            <p class="text-sm text-brand-taupe mb-5">Аккаунт «Чистота.161» в MAX привязан к номеру:</p>
-            <div class="p-4 rounded-2xl bg-white border border-brand-border mb-5">
-                <span class="text-2xl font-bold text-brand-choco block select-all">+7 (928) 197-23-88</span>
-                <span id="copy-status" class="text-xs text-brand-sage font-semibold mt-1 block">Нажмите кнопку ниже, чтобы скопировать номер</span>
-            </div>
-            <div class="space-y-2.5">
-                <button type="button" onclick="copyMaxPhone()" class="w-full py-3.5 rounded-xl bg-brand-sage hover:bg-brand-sageDark text-white font-semibold text-sm transition-colors">Скопировать номер +7 (928) 197-23-88</button>
-                <a href="https://max.ru" target="_blank" rel="noopener noreferrer" class="block w-full py-3.5 rounded-xl bg-brand-choco hover:bg-brand-taupe text-white font-semibold text-sm transition-colors">Открыть мессенджер MAX</a>
-            </div>
-        </div>
-    </div>
 
     <!-- ==================== ЗАЯВКА / ОБРАТНЫЙ ЗВОНОК ==================== -->
     <div id="lead-modal" onclick="closeLeadModal()" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-brand-choco/60 backdrop-blur-sm">
@@ -1554,6 +1520,36 @@
                 <rect x="240" y="245" width="340" height="95" fill="#ACA7A0"/>
                 <rect x="240" y="340" width="340" height="130" fill="#F5F2EC" stroke="#D2C9BC" stroke-width="2"/>
             `),
+            case16: makeSvgDataUri(`
+                <rect width="800" height="600" fill="#D4C9B8"/>
+                <rect x="40" y="210" width="720" height="190" rx="14" fill="#F9F9F8" stroke="#DCD7CE" stroke-width="4"/>
+                <rect x="55" y="400" width="690" height="185" fill="#F2F1EE" stroke="#D5D0C7" stroke-width="3"/>
+                <rect x="378" y="135" width="44" height="95" rx="8" fill="#8C8983"/>
+                <rect x="358" y="315" width="84" height="36" rx="4" fill="#EAEAE6" stroke="#C5C2BC" stroke-width="2"/>
+            `),
+            case17: makeSvgDataUri(`
+                <rect width="800" height="600" fill="#C9C9C5"/>
+                <polygon points="0,330 800,330 800,600 0,600" fill="#9E9589"/>
+                <rect x="275" y="20" width="250" height="205" fill="#EEF4F8" stroke="#FFFFFF" stroke-width="10"/>
+                <line x1="400" y1="20" x2="400" y2="225" stroke="#FFFFFF" stroke-width="8"/>
+                <rect x="330" y="242" width="140" height="72" rx="6" fill="#E8E8E6" stroke="#C0C0BC" stroke-width="2"/>
+            `),
+            case18: makeSvgDataUri(`
+                <rect width="800" height="600" fill="#C8CCC9"/>
+                <polygon points="0,395 800,395 800,600 0,600" fill="#E6EAEB"/>
+                <rect x="115" y="65" width="215" height="325" fill="#2B3036" stroke="#FFFFFF" stroke-width="10"/>
+                <rect x="340" y="65" width="145" height="205" fill="#2B3036" stroke="#FFFFFF" stroke-width="10"/>
+                <rect x="345" y="290" width="165" height="95" rx="6" fill="#ECEEEB" stroke="#C4C8C5" stroke-width="2"/>
+            `),
+            case19: makeSvgDataUri(`
+                <rect width="800" height="600" fill="#E5E4DE"/>
+                <polygon points="440,0 590,0 680,145 535,145" fill="#6F5E45"/>
+                <rect x="320" y="285" width="460" height="315" fill="#F2F2EE" stroke="#CFD0CA" stroke-width="3"/>
+                <circle cx="235" cy="260" r="65" fill="#DFB89E"/>
+                <path d="M90 600 C110 385, 220 350, 315 390 L380 510 L260 600 Z" fill="#23252A"/>
+                <line x1="510" y1="420" x2="665" y2="170" stroke="#FFFFFF" stroke-width="10" stroke-linecap="round"/>
+                <ellipse cx="675" cy="155" rx="34" ry="52" transform="rotate(32 675 155)" fill="#5CC8D7"/>
+            `),
 
             // 5 реальных пар ДО / ПОСЛЕ
             ba1_before: makeSvgDataUri(`
@@ -1797,6 +1793,38 @@
                 task: 'Очистить матовые фасады, рабочую зону с подсветкой, духовку, СВЧ и обеденную группу.',
                 result: 'Свежая и чистая кухня, техника без следов готовки, порядок на всех поверхностях.',
                 duration: '4 часа'
+            },
+            {
+                id: 'case16', file: '28.jpg', tag: 'Кейс 6 • Санузел',
+                resultLabel: 'Раковина и смеситель до блеска',
+                title: 'Литая белая раковина и глянцевая тумба в ванной',
+                task: 'Убрать известковый налёт со смесителя, отмыть чашу раковины, перелив и белые фасады тумбы.',
+                result: 'Белоснежная раковина без разводов, сияющий смеситель и идеально чистая плитка.',
+                duration: '1,5 часа'
+            },
+            {
+                id: 'case17', file: '29.jpg', tag: 'Кейс 7 • После ремонта',
+                resultLabel: 'Глянцевый пол сияет без разводов',
+                title: 'Светлая комната после ремонта: пол, окно и радиатор',
+                task: 'Удалить строительную пыль со стен, плинтусов и батареи, вымыть окно и отполировать пол.',
+                result: 'Зеркальный блеск пола с отражением света, чистые стёкла и свежая комната к заселению.',
+                duration: '3 часа'
+            },
+            {
+                id: 'case18', file: '30.jpg', tag: 'Кейс 8 • После ремонта',
+                resultLabel: 'Керамогранит и стёкла без пыли',
+                title: 'Комната с мраморным полом и балконным блоком',
+                task: 'Очистить светлый керамогранит от строительной пыли и затирки, вымыть балконную дверь и радиатор.',
+                result: 'Идеально чистый пол под мрамор, прозрачные стёкла балконной группы и чистые плинтусы.',
+                duration: '3,5 часа'
+            },
+            {
+                id: 'case19', file: '31.jpg', tag: 'Кейс 9 • Работа бригады',
+                resultLabel: 'Чистота даже на верхних фасадах',
+                title: 'Детальное обеспыливание верхних шкафов, карнизов и балок',
+                task: 'Бережно обеспылить высокие кухонные фасады, стеклянные витрины, потолочные балки и светильник.',
+                result: 'Безупречная чистота в самых труднодоступных верхних зонах без единой пылинки.',
+                duration: '2 часа'
             }
         ];
 
@@ -1885,22 +1913,150 @@
         ];
 
 
-        const ALL_GALLERY_ITEMS = [
-            { key: 'tech', file: '1.jpg', title: 'Технолог «Чистота.161» — контроль качества', desc: 'Подбор безопасной химии, аудит сложных поверхностей и приёмка объекта по чек-листу.' },
-            { key: 'manager', file: '2.jpg', title: 'Менеджер сервиса «Чистота.161» — координация', desc: 'Координация бригад 24/7, контроль мед. книжек, договоры и NDA.' },
-            ...FEATURED_CASES_DATA.map(c => ({ key: c.id, file: c.file, title: `${c.title} (${c.duration})`, desc: `${c.resultLabel}. ${c.result}` })),
-            ...CASES_DATA.map(c => ({ key: c.id, file: c.file, title: `${c.title} (${c.duration})`, desc: `${c.resultLabel}. ${c.result}` })),
-            ...BEFORE_AFTER_DATA.flatMap(p => [
-                { key: p.beforeId, file: p.beforeFile, title: `${p.title} — ДО`, desc: p.beforeCaption },
-                { key: p.afterId, file: p.afterFile, title: `${p.title} — ПОСЛЕ (${p.duration})`, desc: p.afterCaption }
-            ])
-        ];
+        // 6. Данные карточек команды (также доступны для редактирования текста по ключу)
+        const TEAM_DATA = {
+            tech: {
+                file: '1.jpg',
+                tag: 'Контроль качества',
+                title: 'Технолог',
+                desc: 'Подбирает безопасную химию под мрамор, паркет и деликатные материалы, проверяет сложные пятна и принимает работу бригады по чек-листу.'
+            },
+            manager: {
+                file: '2.jpg',
+                tag: 'Координация',
+                title: 'Менеджер сервиса',
+                desc: 'Координирует выезд бригад 24/7, контролирует действующие мед. книжки персонала, оформляет договоры, NDA и закрывающие документы.'
+            }
+        };
+
+        function escapeHtml(str) {
+            return String(str == null ? '' : str)
+                .replace(/&/g, '&amp;')
+                .replace(/</g, '&lt;')
+                .replace(/>/g, '&gt;')
+                .replace(/\x22/g, '&quot;')
+                .replace(/\x27/g, '&#39;');
+        }
+
+        function buildGalleryItems() {
+            return [
+                { key: 'tech', file: TEAM_DATA.tech.file, title: `${TEAM_DATA.tech.title} — ${TEAM_DATA.tech.tag}`, desc: TEAM_DATA.tech.desc },
+                { key: 'manager', file: TEAM_DATA.manager.file, title: `${TEAM_DATA.manager.title} — ${TEAM_DATA.manager.tag}`, desc: TEAM_DATA.manager.desc },
+                ...FEATURED_CASES_DATA.map(c => ({ key: c.id, file: c.file, title: `${c.title} (${c.duration})`, desc: `${c.resultLabel}. ${c.result}` })),
+                ...CASES_DATA.map(c => ({ key: c.id, file: c.file, title: `${c.title} (${c.duration})`, desc: `${c.resultLabel}. ${c.result}` })),
+                ...BEFORE_AFTER_DATA.flatMap(p => [
+                    { key: p.beforeId, file: p.beforeFile, title: `${p.title} — ДО`, desc: p.beforeCaption },
+                    { key: p.afterId, file: p.afterFile, title: `${p.title} — ПОСЛЕ (${p.duration})`, desc: p.afterCaption }
+                ])
+            ];
+        }
+
+        let ALL_GALLERY_ITEMS = buildGalleryItems();
+        let activePortfolioCategory = 'all';
 
         const PHOTO_FILES = Object.fromEntries(ALL_GALLERY_ITEMS.map(item => [item.key, item.file]));
         const PHOTO_OVERRIDES = {};
+        let PHOTO_VERSIONS = {};
         let currentLightboxIndex = 0;
 
-        // Автоподстановка 1.jpg – 22.jpg рядом с index.html
+        // Загрузка версий фото (photos-ver.json), чтобы все посетители сразу видели обновлённые картинки без старого кэша
+        async function loadPhotoVersions() {
+            if (window.location.protocol === 'file:') return;
+            try {
+                const res = await fetch('./photos-ver.json?t=' + Date.now(), { cache: 'no-store' });
+                if (!res.ok) return;
+                const data = await res.json();
+                if (data && typeof data === 'object' && Object.keys(data).length > 0) {
+                    PHOTO_VERSIONS = data;
+                    initAllImages();
+                    const lbModal = document.getElementById('lightbox-modal');
+                    if (lbModal && !lbModal.classList.contains('hidden')) {
+                        updateLightboxContent();
+                    }
+                }
+            } catch (e) {}
+        }
+
+        function renderTeamAndHeroText() {
+            const setTxt = (id, val) => {
+                const el = document.getElementById(id);
+                if (el && val != null) el.textContent = val;
+            };
+            setTxt('team-tag-tech', TEAM_DATA.tech.tag);
+            setTxt('team-title-tech', TEAM_DATA.tech.title);
+            setTxt('team-desc-tech', TEAM_DATA.tech.desc);
+            setTxt('team-tag-manager', TEAM_DATA.manager.tag);
+            setTxt('team-title-manager', TEAM_DATA.manager.title);
+            setTxt('team-desc-manager', TEAM_DATA.manager.desc);
+
+            const case6 = CASES_DATA.find(c => c.id === 'case6');
+            if (case6) setTxt('hero-case6-badge', case6.resultLabel);
+            const ba5 = BEFORE_AFTER_DATA.find(p => p.afterId === 'ba5_after');
+            if (ba5) setTxt('hero-ba5-caption', ba5.afterBadge);
+        }
+
+        function applySavedCardTextMap(map) {
+            if (!map || typeof map !== 'object') return;
+            Object.entries(map).forEach(([cardId, fields]) => {
+                if (!fields || typeof fields !== 'object') return;
+                if (TEAM_DATA[cardId]) {
+                    ['tag', 'title', 'desc'].forEach(k => {
+                        if (typeof fields[k] === 'string' && fields[k].trim() !== '') TEAM_DATA[cardId][k] = fields[k].trim();
+                    });
+                    return;
+                }
+                const feat = FEATURED_CASES_DATA.find(c => c.id === cardId);
+                if (feat) {
+                    ['tag', 'resultLabel', 'title', 'task', 'result', 'duration'].forEach(k => {
+                        if (typeof fields[k] === 'string' && fields[k].trim() !== '') feat[k] = fields[k].trim();
+                    });
+                    return;
+                }
+                const port = CASES_DATA.find(c => c.id === cardId);
+                if (port) {
+                    ['resultLabel', 'title', 'task', 'result', 'duration'].forEach(k => {
+                        if (typeof fields[k] === 'string' && fields[k].trim() !== '') port[k] = fields[k].trim();
+                    });
+                    return;
+                }
+                const ba = BEFORE_AFTER_DATA.find(p => p.beforeId.split('_')[0] === cardId || p.beforeId === cardId || p.afterId === cardId);
+                if (ba) {
+                    ['tag', 'title', 'task', 'result', 'duration', 'beforeCaption', 'afterBadge', 'afterCaption'].forEach(k => {
+                        if (typeof fields[k] === 'string' && fields[k].trim() !== '') ba[k] = fields[k].trim();
+                    });
+                }
+            });
+            refreshAllCardViews();
+        }
+
+        function refreshAllCardViews() {
+            ALL_GALLERY_ITEMS = buildGalleryItems();
+            renderBeforeAfterList();
+            renderFeaturedCases();
+            renderPortfolioGrid();
+            filterPortfolio(activePortfolioCategory);
+            renderTeamAndHeroText();
+            initAllImages();
+            const lbModal = document.getElementById('lightbox-modal');
+            if (lbModal && !lbModal.classList.contains('hidden')) {
+                updateLightboxContent();
+            }
+        }
+
+        // Загрузка сохранённых текстов карточек (cards-text.json) для всех посетителей
+        async function loadCardsText() {
+            if (window.location.protocol === 'file:') return;
+            try {
+                const res = await fetch('./cards-text.json?t=' + Date.now(), { cache: 'no-store' });
+                if (!res.ok) return;
+                const data = await res.json();
+                if (data && typeof data === 'object' && Object.keys(data).length > 0) {
+                    applySavedCardTextMap(data);
+                }
+            } catch (e) {}
+        }
+
+        // Автоподстановка 1.jpg – 27.jpg рядом с index.html с учётом версии
         function applyPhotoSource(img, key) {
             if (!img) return;
             if (PHOTO_OVERRIDES[key]) {
@@ -1914,7 +2070,8 @@
                 img.src = PHOTO_MAP[key] || '';
                 return;
             }
-            const candidates = ['./' + fileName, 'images/' + fileName, PHOTO_MAP[key] || ''];
+            const verQuery = PHOTO_VERSIONS[fileName] ? ('?v=' + encodeURIComponent(PHOTO_VERSIONS[fileName])) : '';
+            const candidates = ['./' + fileName + verQuery, 'images/' + fileName + verQuery, PHOTO_MAP[key] || ''];
             let step = 0;
             img.onerror = function() {
                 step += 1;
@@ -1988,37 +2145,37 @@
                 <article class="rounded-3xl bg-white border border-brand-border p-4 sm:p-6 shadow-soft">
                     <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
                         <div>
-                            <span class="text-xs font-bold uppercase tracking-wider text-brand-sage">${pair.tag}</span>
-                            <h3 class="text-lg sm:text-2xl font-bold text-brand-choco">${pair.title}</h3>
+                            <span class="text-xs font-bold uppercase tracking-wider text-brand-sage">${escapeHtml(pair.tag)}</span>
+                            <h3 class="text-lg sm:text-2xl font-bold text-brand-choco">${escapeHtml(pair.title)}</h3>
                         </div>
                         <span class="px-3.5 py-1 rounded-full bg-brand-sagePastel text-brand-choco text-xs font-bold">
-                            Срок: ${pair.duration}
+                            Срок: ${escapeHtml(pair.duration)}
                         </span>
                     </div>
 
                     <!-- Объединённый интерактивный слайдер ДО / ПОСЛЕ -->
                     <div class="rounded-2xl overflow-hidden border border-brand-border bg-brand-beige mb-4">
                         <div class="ba-slider h-64 sm:h-80 lg:h-[420px]" style="--pos: 50%;">
-                            <img data-photo-key="${pair.afterId}" data-original-file="${pair.afterFile}" alt="${pair.afterBadge}">
+                            <img data-photo-key="${pair.afterId}" data-original-file="${pair.afterFile}" alt="${escapeHtml(pair.afterBadge)}">
                             <div class="ba-before-layer">
-                                <img data-photo-key="${pair.beforeId}" data-original-file="${pair.beforeFile}" alt="${pair.title} ДО">
+                                <img data-photo-key="${pair.beforeId}" data-original-file="${pair.beforeFile}" alt="${escapeHtml(pair.title)} ДО">
                             </div>
                             <span class="absolute top-3 left-3 z-10 px-2.5 sm:px-3 py-1 rounded-lg bg-brand-choco/90 text-white text-[11px] sm:text-xs font-bold shadow pointer-events-none">ДО</span>
-                            <span class="absolute top-3 right-3 z-10 max-w-[65%] px-2.5 sm:px-3 py-1 rounded-lg bg-brand-sage text-white text-[11px] sm:text-xs font-bold leading-snug text-right shadow pointer-events-none">${pair.afterBadge}</span>
+                            <span class="absolute top-3 right-3 z-10 max-w-[65%] px-2.5 sm:px-3 py-1 rounded-lg bg-brand-sage text-white text-[11px] sm:text-xs font-bold leading-snug text-right shadow pointer-events-none">${escapeHtml(pair.afterBadge)}</span>
                             <div class="ba-divider"></div>
                             <div class="ba-handle" aria-hidden="true">
                                 <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M8 9l-3 3 3 3M16 9l3 3-3 3"/>
                                 </svg>
                             </div>
-                            <input type="range" min="0" max="100" value="50" class="ba-range" aria-label="Сравнение до и после: ${pair.title}" oninput="updateBeforeAfterSlider(this)">
+                            <input type="range" min="0" max="100" value="50" class="ba-range" aria-label="Сравнение до и после: ${escapeHtml(pair.title)}" oninput="updateBeforeAfterSlider(this)">
                         </div>
 
                         <!-- Подписи к фото и кнопки открытия оригиналов ДО / ПОСЛЕ -->
                         <div class="p-3 sm:p-3.5 bg-brand-cream border-t border-brand-border flex flex-col sm:flex-row sm:items-center justify-between gap-2.5 text-xs">
                             <div class="space-y-0.5 text-brand-taupe min-w-0">
-                                <p><strong class="text-brand-choco">ДО:</strong> ${pair.beforeCaption}</p>
-                                <p><strong class="text-brand-sage">ПОСЛЕ:</strong> ${pair.afterCaption}</p>
+                                <p><strong class="text-brand-choco">ДО:</strong> ${escapeHtml(pair.beforeCaption)}</p>
+                                <p><strong class="text-brand-sage">ПОСЛЕ:</strong> ${escapeHtml(pair.afterCaption)}</p>
                             </div>
                             <div class="grid grid-cols-2 sm:flex items-center gap-2 shrink-0">
                                 <button type="button" onclick="openPhotoById('${pair.beforeId}')" class="px-3 py-2 rounded-xl bg-white hover:bg-brand-beige border border-brand-border text-brand-choco font-semibold text-[11px] sm:text-xs text-center transition-colors">
@@ -2034,16 +2191,16 @@
                     <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 text-xs sm:text-sm">
                         <div class="p-3.5 rounded-2xl bg-brand-cream border border-brand-border">
                             <span class="block text-[11px] font-bold uppercase tracking-wider text-brand-taupe mb-1">Задача</span>
-                            <p class="text-brand-choco leading-snug">${pair.task}</p>
+                            <p class="text-brand-choco leading-snug">${escapeHtml(pair.task)}</p>
                         </div>
                         <div class="p-3.5 rounded-2xl bg-brand-sagePastel/45 border border-brand-border">
                             <span class="block text-[11px] font-bold uppercase tracking-wider text-brand-sage mb-1">Результат</span>
-                            <p class="text-brand-choco font-medium leading-snug">${pair.result}</p>
+                            <p class="text-brand-choco font-medium leading-snug">${escapeHtml(pair.result)}</p>
                         </div>
                         <div class="p-3.5 rounded-2xl bg-brand-cream border border-brand-border flex flex-col justify-between">
                             <div>
                                 <span class="block text-[11px] font-bold uppercase tracking-wider text-brand-taupe mb-1">Срок</span>
-                                <p class="text-xl font-bold text-brand-choco">${pair.duration}</p>
+                                <p class="text-xl font-bold text-brand-choco">${escapeHtml(pair.duration)}</p>
                             </div>
                             <a href="#calculator" class="text-xs font-semibold text-brand-sage underline underline-offset-4 mt-1.5">Рассчитать мой объект →</a>
                         </div>
@@ -2056,28 +2213,26 @@
             const grid = document.getElementById('featured-cases-grid');
             if (!grid) return;
             grid.innerHTML = FEATURED_CASES_DATA.map((item, idx) => {
-                const colSpanClass = idx < 3
-                    ? 'lg:col-span-2'
-                    : (idx === 4 ? 'sm:col-span-2 lg:col-span-3' : 'lg:col-span-3');
-                const photoHeightClass = idx < 3 ? 'h-60 sm:h-64' : 'h-60 sm:h-72';
+                const isLastOddOnTablet = (FEATURED_CASES_DATA.length % 2 === 1) && (idx === FEATURED_CASES_DATA.length - 1);
+                const colSpanClass = isLastOddOnTablet ? 'sm:col-span-2 lg:col-span-1' : '';
                 return `
                     <article onclick="openPhotoById('${item.id}')" class="group cursor-pointer rounded-3xl bg-brand-cream border border-brand-border overflow-hidden shadow-card hover:shadow-elevated transition-all duration-200 flex flex-col ${colSpanClass}">
-                        <div class="photo-stage ${photoHeightClass}">
-                            <img data-photo-key="${item.id}" data-original-file="${item.file}" alt="${item.resultLabel}">
-                            <span class="absolute top-3 left-3 max-w-[calc(100%-1.5rem)] px-2.5 sm:px-3 py-1 rounded-lg bg-brand-sage text-white text-[11px] font-bold leading-snug shadow-sm">${item.resultLabel}</span>
-                            <span class="absolute bottom-3 right-3 px-2.5 py-1 rounded-lg bg-brand-choco/85 text-white text-[11px] font-semibold">Срок: ${item.duration}</span>
+                        <div class="photo-stage h-60 sm:h-64">
+                            <img data-photo-key="${item.id}" data-original-file="${item.file}" alt="${escapeHtml(item.resultLabel)}">
+                            <span class="absolute top-3 left-3 max-w-[calc(100%-1.5rem)] px-2.5 sm:px-3 py-1 rounded-lg bg-brand-sage text-white text-[11px] font-bold leading-snug shadow-sm">${escapeHtml(item.resultLabel)}</span>
+                            <span class="absolute bottom-3 right-3 px-2.5 py-1 rounded-lg bg-brand-choco/85 text-white text-[11px] font-semibold">Срок: ${escapeHtml(item.duration)}</span>
                         </div>
                         <div class="p-5 flex-1 flex flex-col justify-between gap-4 bg-white">
                             <div class="space-y-2">
-                                <span class="inline-block text-[11px] font-bold uppercase tracking-wider text-brand-sage">${item.tag}</span>
-                                <h3 class="font-bold text-base sm:text-lg text-brand-choco leading-snug">${item.title}</h3>
+                                <span class="inline-block text-[11px] font-bold uppercase tracking-wider text-brand-sage">${escapeHtml(item.tag)}</span>
+                                <h3 class="font-bold text-base sm:text-lg text-brand-choco leading-snug">${escapeHtml(item.title)}</h3>
                                 <div class="space-y-1.5 text-xs sm:text-sm text-brand-taupe leading-relaxed pt-1">
-                                    <p><strong class="text-brand-choco">Задача:</strong> ${item.task}</p>
-                                    <p><strong class="text-brand-sage">Результат:</strong> ${item.result}</p>
+                                    <p><strong class="text-brand-choco">Задача:</strong> ${escapeHtml(item.task)}</p>
+                                    <p><strong class="text-brand-sage">Результат:</strong> ${escapeHtml(item.result)}</p>
                                 </div>
                             </div>
                             <div class="pt-3 border-t border-brand-border flex items-center justify-between gap-2 text-xs">
-                                <span class="font-semibold text-brand-choco">Срок: ${item.duration}</span>
+                                <span class="font-semibold text-brand-choco">Срок: ${escapeHtml(item.duration)}</span>
                                 <span class="font-semibold text-brand-sage group-hover:text-brand-choco underline underline-offset-4 transition-colors">Открыть фото →</span>
                             </div>
                         </div>
@@ -2092,15 +2247,15 @@
             grid.innerHTML = CASES_DATA.map((item, idx) => `
                 <article data-cat="${item.cat}" onclick="openPhotoById('${item.id}')" class="group cursor-pointer rounded-3xl bg-white border border-brand-border overflow-hidden shadow-card hover:shadow-elevated transition-all duration-200 flex flex-col ${idx === CASES_DATA.length - 1 ? 'sm:col-span-2 lg:col-span-1' : ''}">
                     <div class="photo-stage h-56 sm:h-60">
-                        <img data-photo-key="${item.id}" data-original-file="${item.file}" alt="${item.resultLabel}">
-                        <span class="absolute top-3 left-3 max-w-[calc(100%-1.5rem)] px-2.5 sm:px-3 py-1 rounded-lg bg-brand-sage text-white text-[11px] font-bold leading-snug shadow-sm">${item.resultLabel}</span>
-                        <span class="absolute bottom-3 right-3 px-2.5 py-1 rounded-lg bg-brand-choco/85 text-white text-[11px] font-semibold">Срок: ${item.duration}</span>
+                        <img data-photo-key="${item.id}" data-original-file="${item.file}" alt="${escapeHtml(item.resultLabel)}">
+                        <span class="absolute top-3 left-3 max-w-[calc(100%-1.5rem)] px-2.5 sm:px-3 py-1 rounded-lg bg-brand-sage text-white text-[11px] font-bold leading-snug shadow-sm">${escapeHtml(item.resultLabel)}</span>
+                        <span class="absolute bottom-3 right-3 px-2.5 py-1 rounded-lg bg-brand-choco/85 text-white text-[11px] font-semibold">Срок: ${escapeHtml(item.duration)}</span>
                     </div>
                     <div class="p-4 sm:p-5 flex-1 flex flex-col justify-between space-y-2.5">
-                        <h3 class="font-bold text-base text-brand-choco leading-snug">${item.title}</h3>
+                        <h3 class="font-bold text-base text-brand-choco leading-snug">${escapeHtml(item.title)}</h3>
                         <div class="space-y-1 text-xs text-brand-taupe leading-relaxed">
-                            <p><strong class="text-brand-choco">Задача:</strong> ${item.task}</p>
-                            <p><strong class="text-brand-sage">Результат:</strong> ${item.result}</p>
+                            <p><strong class="text-brand-choco">Задача:</strong> ${escapeHtml(item.task)}</p>
+                            <p><strong class="text-brand-sage">Результат:</strong> ${escapeHtml(item.result)}</p>
                         </div>
                     </div>
                 </article>
@@ -2108,6 +2263,7 @@
         }
 
         function filterPortfolio(category) {
+            activePortfolioCategory = category;
             document.querySelectorAll('#portfolio-grid > article').forEach(card => {
                 card.classList.toggle('hidden', category !== 'all' && card.dataset.cat !== category);
             });
@@ -2122,8 +2278,9 @@
 
 
 
-        // Лайтбокс + защищённая загрузка фото по скрытому ключу
+        // Лайтбокс + защищённое редактирование фото и текста карточки по ключу (через upload.php)
         let isPhotoUploadAuthorized = false;
+        let authorizedSecretKey = '';
 
         function verifySecretKey(input) {
             let h1 = 5381;
@@ -2165,13 +2322,132 @@
             modal.classList.remove('flex');
         }
 
+        function setUploadStatus(type, message) {
+            const box = document.getElementById('upload-status-box');
+            if (!box) return;
+            if (!message) {
+                box.className = 'hidden rounded-2xl p-3.5 text-xs leading-relaxed border';
+                box.textContent = '';
+                return;
+            }
+            const styles = {
+                info: 'bg-white border-brand-border text-brand-choco',
+                success: 'bg-brand-sagePastel/80 border-brand-sage text-brand-choco font-semibold',
+                error: 'bg-red-50 border-red-200 text-red-700 font-medium'
+            };
+            box.className = `rounded-2xl p-3.5 text-xs leading-relaxed border ${styles[type] || styles.info}`;
+            box.textContent = message;
+        }
+
+        // Определяет редактируемые текстовые поля для текущей открытой карточки
+        function getEditableCardContext(key) {
+            if (TEAM_DATA[key]) {
+                return {
+                    cardId: key,
+                    target: TEAM_DATA[key],
+                    fields: [
+                        { name: 'tag', label: 'Плашка / роль', type: 'input' },
+                        { name: 'title', label: 'Заголовок карточки', type: 'input' },
+                        { name: 'desc', label: 'Описание', type: 'textarea' }
+                    ]
+                };
+            }
+            const feat = FEATURED_CASES_DATA.find(c => c.id === key);
+            if (feat) {
+                return {
+                    cardId: feat.id,
+                    target: feat,
+                    fields: [
+                        { name: 'tag', label: 'Подпись кейса (тег)', type: 'input' },
+                        { name: 'title', label: 'Заголовок карточки', type: 'input' },
+                        { name: 'resultLabel', label: 'Плашка на фото', type: 'input' },
+                        { name: 'duration', label: 'Срок выполнения', type: 'input' },
+                        { name: 'task', label: 'Задача', type: 'textarea' },
+                        { name: 'result', label: 'Результат', type: 'textarea' }
+                    ]
+                };
+            }
+            const port = CASES_DATA.find(c => c.id === key);
+            if (port) {
+                return {
+                    cardId: port.id,
+                    target: port,
+                    fields: [
+                        { name: 'title', label: 'Заголовок карточки', type: 'input' },
+                        { name: 'resultLabel', label: 'Плашка на фото', type: 'input' },
+                        { name: 'duration', label: 'Срок выполнения', type: 'input' },
+                        { name: 'task', label: 'Задача', type: 'textarea' },
+                        { name: 'result', label: 'Результат', type: 'textarea' }
+                    ]
+                };
+            }
+            const ba = BEFORE_AFTER_DATA.find(p => p.beforeId === key || p.afterId === key);
+            if (ba) {
+                return {
+                    cardId: ba.beforeId.split('_')[0],
+                    target: ba,
+                    fields: [
+                        { name: 'tag', label: 'Категория кейса', type: 'input' },
+                        { name: 'title', label: 'Заголовок кейса', type: 'input' },
+                        { name: 'duration', label: 'Срок выполнения', type: 'input' },
+                        { name: 'afterBadge', label: 'Плашка на фото «ПОСЛЕ»', type: 'input' },
+                        { name: 'beforeCaption', label: 'Подпись «ДО»', type: 'input' },
+                        { name: 'afterCaption', label: 'Подпись «ПОСЛЕ»', type: 'input' },
+                        { name: 'task', label: 'Задача', type: 'textarea' },
+                        { name: 'result', label: 'Результат', type: 'textarea' }
+                    ]
+                };
+            }
+            return null;
+        }
+
+        function renderCardTextEditorFields() {
+            const container = document.getElementById('card-text-fields-container');
+            const item = ALL_GALLERY_ITEMS[currentLightboxIndex];
+            if (!container || !item) return;
+
+            const ctx = getEditableCardContext(item.key);
+            if (!ctx) {
+                container.innerHTML = '';
+                return;
+            }
+
+            container.innerHTML = ctx.fields.map(f => {
+                const val = escapeHtml(ctx.target[f.name] || '');
+                const fieldId = `edit-field-${f.name}`;
+                if (f.type === 'textarea') {
+                    return `
+                        <div>
+                            <label for="${fieldId}" class="block text-[11px] font-bold uppercase tracking-wider text-brand-taupe mb-1">${f.label}</label>
+                            <textarea id="${fieldId}" data-field-name="${f.name}" rows="2" required class="w-full px-3.5 py-2.5 rounded-xl bg-brand-cream border border-brand-border text-brand-choco text-xs sm:text-sm focus:outline-none focus:border-brand-sage">${val}</textarea>
+                        </div>
+                    `;
+                }
+                return `
+                    <div>
+                        <label for="${fieldId}" class="block text-[11px] font-bold uppercase tracking-wider text-brand-taupe mb-1">${f.label}</label>
+                        <input type="text" id="${fieldId}" data-field-name="${f.name}" value="${val}" required class="w-full px-3.5 py-2.5 rounded-xl bg-brand-cream border border-brand-border text-brand-choco text-xs sm:text-sm focus:outline-none focus:border-brand-sage">
+                    </div>
+                `;
+            }).join('');
+        }
+
         function openUploadKeyModal() {
             const modal = document.getElementById('upload-key-modal');
+            const stepAuth = document.getElementById('upload-step-auth');
+            const stepPublish = document.getElementById('upload-step-publish');
             const input = document.getElementById('upload-key-input');
             const error = document.getElementById('upload-key-error');
             if (!modal || !input || !error) return;
+
+            isPhotoUploadAuthorized = false;
+            authorizedSecretKey = '';
             input.value = '';
             error.classList.add('hidden');
+            setUploadStatus('', '');
+            if (stepAuth) stepAuth.classList.remove('hidden');
+            if (stepPublish) stepPublish.classList.add('hidden');
+
             modal.classList.remove('hidden');
             modal.classList.add('flex');
             setTimeout(() => input.focus(), 50);
@@ -2179,6 +2455,8 @@
 
         function closeUploadKeyModal() {
             const modal = document.getElementById('upload-key-modal');
+            isPhotoUploadAuthorized = false;
+            authorizedSecretKey = '';
             if (!modal) return;
             modal.classList.add('hidden');
             modal.classList.remove('flex');
@@ -2192,11 +2470,30 @@
 
             if (verifySecretKey(entered)) {
                 isPhotoUploadAuthorized = true;
-                closeUploadKeyModal();
-                const fileInput = document.getElementById('lightbox-file-input');
-                if (fileInput) fileInput.click();
+                authorizedSecretKey = entered;
+                if (error) error.classList.add('hidden');
+
+                const stepAuth = document.getElementById('upload-step-auth');
+                const stepPublish = document.getElementById('upload-step-publish');
+                const targetLabel = document.getElementById('upload-target-file-label');
+                const fileBadge = document.getElementById('upload-file-badge');
+
+                const item = ALL_GALLERY_ITEMS[currentLightboxIndex];
+                if (targetLabel && item) {
+                    targetLabel.textContent = `Карточка: ${item.title}`;
+                }
+                if (fileBadge && item) {
+                    fileBadge.textContent = item.file;
+                }
+
+                renderCardTextEditorFields();
+                setUploadStatus('', '');
+
+                if (stepAuth) stepAuth.classList.add('hidden');
+                if (stepPublish) stepPublish.classList.remove('hidden');
             } else {
                 isPhotoUploadAuthorized = false;
+                authorizedSecretKey = '';
                 if (error) error.classList.remove('hidden');
                 if (input) {
                     input.focus();
@@ -2205,26 +2502,160 @@
             }
         }
 
-        function replaceCurrentPhotoFromFile(event) {
+        function triggerGlobalPhotoPicker() {
+            if (!isPhotoUploadAuthorized) return;
+            const fileInput = document.getElementById('lightbox-file-input');
+            if (fileInput) fileInput.click();
+        }
+
+        // Конвертация и сжатие любого выбранного изображения в оптимизированный JPEG
+        function compressImageToJpeg(file, maxSide = 1600, quality = 0.86) {
+            return new Promise((resolve, reject) => {
+                const reader = new FileReader();
+                reader.onerror = () => reject(new Error('Не удалось прочитать файл.'));
+                reader.onload = (ev) => {
+                    const img = new Image();
+                    img.onerror = () => reject(new Error('Файл не является корректным изображением.'));
+                    img.onload = () => {
+                        let w = img.naturalWidth || img.width;
+                        let h = img.naturalHeight || img.height;
+                        if (w > maxSide || h > maxSide) {
+                            const scale = maxSide / Math.max(w, h);
+                            w = Math.round(w * scale);
+                            h = Math.round(h * scale);
+                        }
+                        const canvas = document.createElement('canvas');
+                        canvas.width = w;
+                        canvas.height = h;
+                        const ctx = canvas.getContext('2d');
+                        ctx.fillStyle = '#FFFFFF';
+                        ctx.fillRect(0, 0, w, h);
+                        ctx.drawImage(img, 0, 0, w, h);
+                        const dataUrl = canvas.toDataURL('image/jpeg', quality);
+                        canvas.toBlob((blob) => {
+                            if (!blob) return reject(new Error('Ошибка сжатия JPEG.'));
+                            resolve({ dataUrl, blob });
+                        }, 'image/jpeg', quality);
+                    };
+                    img.src = ev.target.result;
+                };
+                reader.readAsDataURL(file);
+            });
+        }
+
+        async function publishPhotoToPhp(fileName, blob) {
+            const formData = new FormData();
+            formData.append('action', 'upload_photo');
+            formData.append('key', authorizedSecretKey);
+            formData.append('filename', fileName);
+            formData.append('photo', blob, fileName);
+
+            const res = await fetch('./upload.php', {
+                method: 'POST',
+                body: formData
+            });
+
+            if (res.status === 404 || res.status === 405) {
+                throw new Error('Серверный файл upload.php недоступен. Разместите сайт на PHP-хостинге (например, РЕГ.РУ) вместе с upload.php.');
+            }
+            const data = await res.json().catch(() => null);
+            if (!res.ok || !data || !data.ok) {
+                throw new Error((data && data.error) ? data.error : `Ошибка сервера при сохранении фото (${res.status}).`);
+            }
+            if (data.v) PHOTO_VERSIONS[fileName] = data.v;
+        }
+
+        async function replaceCurrentPhotoFromFile(event) {
             if (!isPhotoUploadAuthorized) {
                 event.target.value = '';
                 return;
             }
-            isPhotoUploadAuthorized = false;
             const file = event.target.files && event.target.files[0];
+            event.target.value = '';
             if (!file) return;
-            const reader = new FileReader();
-            reader.onload = function(e) {
-                const item = ALL_GALLERY_ITEMS[currentLightboxIndex];
-                if (!item) return;
-                PHOTO_OVERRIDES[item.key] = e.target.result;
+
+            const item = ALL_GALLERY_ITEMS[currentLightboxIndex];
+            if (!item) return;
+
+            const pickBtn = document.getElementById('upload-pick-btn');
+            if (pickBtn) pickBtn.disabled = true;
+
+            try {
+                setUploadStatus('info', 'Оптимизация изображения в JPEG...');
+                const { dataUrl, blob } = await compressImageToJpeg(file, 1600, 0.86);
+
+                // Сразу обновляем предпросмотр на текущей странице
+                PHOTO_OVERRIDES[item.key] = dataUrl;
                 updateLightboxContent();
                 initAllImages();
-            };
-            reader.readAsDataURL(file);
-            event.target.value = '';
+
+                setUploadStatus('info', `Сохранение ${item.file} на сервер...`);
+                await publishPhotoToPhp(item.file, blob);
+                setUploadStatus('success', `Готово! Фото ${item.file} сохранено на сервере и уже видно всем пользователям.`);
+            } catch (err) {
+                setUploadStatus('error', err && err.message ? err.message : 'Не удалось опубликовать фото.');
+            } finally {
+                if (pickBtn) pickBtn.disabled = false;
+            }
         }
 
+        async function saveCardTextChanges(event) {
+            event.preventDefault();
+            if (!isPhotoUploadAuthorized) return;
+
+            const item = ALL_GALLERY_ITEMS[currentLightboxIndex];
+            if (!item) return;
+            const ctx = getEditableCardContext(item.key);
+            if (!ctx) return;
+
+            const updatedFields = {};
+            document.querySelectorAll('#card-text-fields-container [data-field-name]').forEach(el => {
+                const name = el.getAttribute('data-field-name');
+                const val = (el.value || '').trim();
+                if (name && val) {
+                    updatedFields[name] = val;
+                    ctx.target[name] = val;
+                }
+            });
+
+            // Сразу обновляем карточку и лайтбокс на странице
+            refreshAllCardViews();
+            const targetLabel = document.getElementById('upload-target-file-label');
+            const refreshedItem = ALL_GALLERY_ITEMS[currentLightboxIndex];
+            if (targetLabel && refreshedItem) {
+                targetLabel.textContent = `Карточка: ${refreshedItem.title}`;
+            }
+
+            const saveBtn = document.getElementById('save-text-btn');
+            if (saveBtn) saveBtn.disabled = true;
+
+            try {
+                setUploadStatus('info', 'Сохранение текста карточки на сервер...');
+                const formData = new FormData();
+                formData.append('action', 'save_text');
+                formData.append('key', authorizedSecretKey);
+                formData.append('card_id', ctx.cardId);
+                formData.append('fields', JSON.stringify(updatedFields));
+
+                const res = await fetch('./upload.php', {
+                    method: 'POST',
+                    body: formData
+                });
+
+                if (res.status === 404 || res.status === 405) {
+                    throw new Error('Текст обновлён на текущей странице, но upload.php недоступен на сервере. Для сохранения для всех пользователей нужен PHP-хостинг с файлом upload.php.');
+                }
+                const data = await res.json().catch(() => null);
+                if (!res.ok || !data || !data.ok) {
+                    throw new Error((data && data.error) ? data.error : `Ошибка сервера при сохранении текста (${res.status}).`);
+                }
+                setUploadStatus('success', 'Готово! Текст карточки сохранён на сервере и уже виден всем пользователям.');
+            } catch (err) {
+                setUploadStatus('error', err && err.message ? err.message : 'Не удалось сохранить текст на сервере.');
+            } finally {
+                if (saveBtn) saveBtn.disabled = false;
+            }
+        }
         // Мобильное меню
         function closeMobileMenu() {
             const mobileMenu = document.getElementById('mobile-menu');
@@ -2414,44 +2845,6 @@
             modal.classList.remove('flex');
         }
 
-        function openMaxModal() {
-            const modal = document.getElementById('max-modal');
-            modal.classList.remove('hidden');
-            modal.classList.add('flex');
-        }
-
-        function closeMaxModal() {
-            const modal = document.getElementById('max-modal');
-            modal.classList.add('hidden');
-            modal.classList.remove('flex');
-        }
-
-        function copyMaxPhone() {
-            const phoneText = '+79281972388';
-            const statusEl = document.getElementById('copy-status');
-            const doneMsg = 'Номер +79281972388 скопирован в буфер обмена!';
-            const fallbackCopy = () => {
-                const tempInput = document.createElement('input');
-                tempInput.value = phoneText;
-                tempInput.setAttribute('readonly', '');
-                tempInput.style.position = 'fixed';
-                tempInput.style.opacity = '0';
-                document.body.appendChild(tempInput);
-                tempInput.focus();
-                tempInput.select();
-                try { document.execCommand('copy'); } catch (e) {}
-                document.body.removeChild(tempInput);
-                if (statusEl) statusEl.textContent = doneMsg;
-            };
-            if (navigator.clipboard && navigator.clipboard.writeText) {
-                navigator.clipboard.writeText(phoneText)
-                    .then(() => { if (statusEl) statusEl.textContent = doneMsg; })
-                    .catch(fallbackCopy);
-            } else {
-                fallbackCopy();
-            }
-        }
-
         function showCrmToast(summaryText) {
             document.getElementById('crm-preview-box').textContent = summaryText;
             const toast = document.getElementById('crm-toast-modal');
@@ -2463,18 +2856,6 @@
             const toast = document.getElementById('crm-toast-modal');
             toast.classList.add('hidden');
             toast.classList.remove('flex');
-        }
-
-        function submitLeadForm(event, source) {
-            event.preventDefault();
-            const form = event.target;
-            const data = new FormData(form);
-            const lines = [`Источник: ${source}`];
-            data.forEach((val, key) => {
-                if (String(val).trim()) lines.push(`${key}: ${String(val).trim()}`);
-            });
-            form.reset();
-            showCrmToast(lines.join('\n'));
         }
 
         function submitModalForm(event) {
@@ -2575,7 +2956,6 @@
         const MODAL_IDS = [
             'lightbox-modal',
             'upload-key-modal',
-            'max-modal',
             'lead-modal',
             'crm-toast-modal',
             'privacy-modal',
@@ -2595,7 +2975,10 @@
             renderBeforeAfterList();
             renderFeaturedCases();
             renderPortfolioGrid();
+            renderTeamAndHeroText();
             initAllImages();
+            loadPhotoVersions();
+            loadCardsText();
             renderSubtypes();
             recalculatePrice();
             initCookieBanner();
@@ -2646,7 +3029,6 @@
                     closePrivacyModal();
                     closeCookieSettingsModal();
                     closeLightbox();
-                    closeMaxModal();
                     closeLeadModal();
                     closeCrmToast();
                 } else if (!isKeyModalOpen && !document.getElementById('lightbox-modal').classList.contains('hidden')) {
